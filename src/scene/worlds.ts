@@ -38,7 +38,7 @@ export const WORLD_CATEGORIES: WorldCategory[] = [
   { id: 'night', name: 'Night',
     worlds: ['moonlit-glade', 'night-valley'] },
   { id: 'realistic', name: 'Realistic',
-    worlds: ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend'],
+    worlds: ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background'],
     note: 'Photographic woodland and water worlds.' },
 ];
 

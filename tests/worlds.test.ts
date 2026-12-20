@@ -38,7 +38,7 @@ describe('world categories', () => {
   });
 
   it('ships native 2.7K master plates for upgraded photographic worlds', () => {
-    for (const id of ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-river', 'clearwater-bird', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend']) {
+    for (const id of ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-river', 'clearwater-bird', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background']) {
       const plate = lib.get(`realistic.background.${id}`);
       expect(plate, `${id} missing`).toBeTruthy();
       expect(plate!.width).toBe(2720);
@@ -52,13 +52,13 @@ describe('world categories', () => {
     expect(realistic!.worlds).toEqual([
       'clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river',
       'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river',
-      'rocky-highland-lake', 'woodland-river-bend',
+      'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background',
     ]);
     const realisticWorlds = listWorlds(lib).filter((w) => w.categoryId === 'realistic').map((w) => w.id);
     expect(realisticWorlds.sort()).toEqual([
       'alpine-lake', 'clearwater-bird', 'clearwater-lake', 'clearwater-river', 'clearwater-waterfall',
-      'forest-pond', 'forest-stream', 'mountain-river', 'ocean-cove', 'rocky-highland-lake',
-      'woodland-river-bend', 'woodland-waterfall',
+      'forest-pond', 'forest-stream', 'mountain-river', 'ocean-cove', 'quiet-coastal-cove',
+      'rocky-highland-lake', 'temple-garden-background', 'woodland-river-bend', 'woodland-waterfall',
     ]);
   });
 

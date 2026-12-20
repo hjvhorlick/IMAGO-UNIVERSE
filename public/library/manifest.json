@@ -17317,6 +17317,521 @@
       "variants": [],
       "notes": "2720×1530 photoreal woodland river bend with clear water and fern-lined banks.",
       "bytes": 1563888
+    },
+    {
+      "id": "realistic.middle.meditation-kneeling-pose",
+      "name": "Meditation Kneeling Pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Meditation, kneeling, yoga",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "meditation",
+        "kneeling",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/meditation-kneeling-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-meditation-kneeling-pose.webp",
+      "format": "image/webp",
+      "width": 792,
+      "height": 1397,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal kneeling meditation pose, full-body cutout keyed from native 2720×1530 artwork.",
+      "bytes": 124400
+    },
+    {
+      "id": "realistic.middle.meditation-lotus-pose-man",
+      "name": "Meditation Lotus Pose Man",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Meditation, seated, yoga",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "meditation",
+        "lotus",
+        "pose",
+        "man"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/meditation-lotus-pose-man.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-meditation-lotus-pose-man.webp",
+      "format": "image/webp",
+      "width": 1237,
+      "height": 1393,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal seated lotus meditation pose, cutout keyed from native 2720×1530 artwork.",
+      "bytes": 185454
+    },
+    {
+      "id": "realistic.middle.yoga-warrior-one",
+      "name": "Yoga Warrior One",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, warrior",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "yoga",
+        "warrior",
+        "one"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-warrior-one.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-warrior-one.webp",
+      "format": "image/webp",
+      "width": 957,
+      "height": 1400,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal full-body Warrior I pose, cutout keyed from native 2720×1530 artwork.",
+      "bytes": 97354
+    },
+    {
+      "id": "realistic.middle.yoga-warrior-two",
+      "name": "Yoga Warrior Two",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, warrior",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "yoga",
+        "warrior",
+        "two"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-warrior-two.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-warrior-two.webp",
+      "format": "image/webp",
+      "width": 1582,
+      "height": 1382,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal full-body Warrior II pose, cutout keyed from native 2720×1530 artwork.",
+      "bytes": 114180
+    },
+    {
+      "id": "realistic.middle.yoga-child-pose",
+      "name": "Yoga Child Pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, kneeling, rest",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "yoga",
+        "child",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-child-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-child-pose.webp",
+      "format": "image/webp",
+      "width": 2227,
+      "height": 783,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal Child’s Pose figure, cutout keyed from native 2720×1530 artwork.",
+      "bytes": 188440
+    },
+    {
+      "id": "realistic.foreground.meditation-zafu-set",
+      "name": "Meditation Zafu Set",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, cushion, interior",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "meditation",
+        "zafu",
+        "set"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/meditation-zafu-set.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-meditation-zafu-set.webp",
+      "format": "image/webp",
+      "width": 1619,
+      "height": 1164,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal rust linen zafu cushion with woven texture and transparent cutout.",
+      "bytes": 487344
+    },
+    {
+      "id": "realistic.foreground.meditation-alabaster-statue",
+      "name": "Meditation Alabaster Statue",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, statue, interior",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "meditation",
+        "alabaster",
+        "statue"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/meditation-alabaster-statue.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-meditation-alabaster-statue.webp",
+      "format": "image/webp",
+      "width": 856,
+      "height": 1304,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal alabaster meditation statue with stone detail, transparent cutout.",
+      "bytes": 97286
+    },
+    {
+      "id": "realistic.foreground.meditation-ceramic-vase",
+      "name": "Meditation Ceramic Vase",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, ceramic, vase",
+      "themes": [
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "meditation",
+        "ceramic",
+        "vase"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/meditation-ceramic-vase.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-meditation-ceramic-vase.webp",
+      "format": "image/webp",
+      "width": 543,
+      "height": 1154,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal handmade ivory ceramic vase, transparent cutout.",
+      "bytes": 62970
+    },
+    {
+      "id": "realistic.background.quiet-coastal-cove",
+      "name": "Quiet Coastal Cove",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "coast",
+        "cove",
+        "sunrise",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/quiet-coastal-cove.webp",
+      "thumb": "realistic/background/thumbs/quiet-coastal-cove.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal rocky cove and calm sea at sunrise.",
+      "bytes": 730744
+    },
+    {
+      "id": "realistic.background.temple-garden-background",
+      "name": "Temple Garden",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "garden",
+        "temple",
+        "moss",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/temple-garden-background.webp",
+      "thumb": "realistic/background/thumbs/temple-garden-background.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal Japanese temple garden with pond and mossy path.",
+      "bytes": 1417680
     }
   ]
 }
