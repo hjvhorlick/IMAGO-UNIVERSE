@@ -20300,6 +20300,521 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal pine forest pavilion beside a stream.",
       "bytes": 1338622
+    },
+    {
+      "id": "realistic.middle.yoga-chair-pose",
+      "name": "Yoga chair pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, strength",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "chair",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-chair-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-chair-pose.webp",
+      "format": "image/webp",
+      "width": 554,
+      "height": 1392,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal chair pose cutout from native 2720×1530 source.",
+      "bytes": 68672
+    },
+    {
+      "id": "realistic.middle.yoga-side-plank",
+      "name": "Yoga side plank",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, balance, strength",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "side",
+        "plank"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-side-plank.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-side-plank.webp",
+      "format": "image/webp",
+      "width": 1421,
+      "height": 1398,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal side plank cutout from native 2720×1530 source.",
+      "bytes": 125690
+    },
+    {
+      "id": "realistic.middle.yoga-lizard-lunge",
+      "name": "Yoga lizard lunge",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, floor, lunge",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "lizard",
+        "lunge"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-lizard-lunge.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-lizard-lunge.webp",
+      "format": "image/webp",
+      "width": 1645,
+      "height": 1285,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal lizard lunge cutout from native 2720×1530 source.",
+      "bytes": 139694
+    },
+    {
+      "id": "realistic.middle.yoga-wide-angle-seat",
+      "name": "Yoga wide-angle seated fold",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, seated, forward-fold",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "wide",
+        "angle",
+        "seat"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-wide-angle-seat.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-wide-angle-seat.webp",
+      "format": "image/webp",
+      "width": 2167,
+      "height": 1128,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal wide-angle seated fold cutout from native 2720×1530 source.",
+      "bytes": 181274
+    },
+    {
+      "id": "realistic.foreground.woven-meditation-mat",
+      "name": "Woven meditation mat",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, cotton, mat",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "woven",
+        "meditation",
+        "mat"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/woven-meditation-mat.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-woven-meditation-mat.webp",
+      "format": "image/webp",
+      "width": 2320,
+      "height": 1106,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal handwoven cotton mat with fringed ends, keyed cutout.",
+      "bytes": 1003088
+    },
+    {
+      "id": "realistic.foreground.sandalwood-bead-garland",
+      "name": "Sandalwood meditation beads",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, sandalwood, beads",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "sandalwood",
+        "bead",
+        "garland"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/sandalwood-bead-garland.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-sandalwood-bead-garland.webp",
+      "format": "image/webp",
+      "width": 970,
+      "height": 1310,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal natural sandalwood beads with cotton tassel, transparent cutout.",
+      "bytes": 110196
+    },
+    {
+      "id": "realistic.foreground.handblown-oil-lamp",
+      "name": "Handblown oil lamp",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, glass, lamp",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "handblown",
+        "oil",
+        "lamp"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/handblown-oil-lamp.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-handblown-oil-lamp.webp",
+      "format": "image/webp",
+      "width": 794,
+      "height": 1245,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal amber glass oil lamp, clean transparent cutout.",
+      "bytes": 95402
+    },
+    {
+      "id": "realistic.foreground.brass-sand-timer",
+      "name": "Brass sand timer",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, brass, timer",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "brass",
+        "sand",
+        "timer"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/brass-sand-timer.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-brass-sand-timer.webp",
+      "format": "image/webp",
+      "width": 725,
+      "height": 1344,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal brass-framed glass sand timer, keyed cutout.",
+      "bytes": 165320
+    },
+    {
+      "id": "realistic.background.waterfall-garden-world",
+      "name": "Waterfall Garden",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "waterfall",
+        "garden",
+        "fern",
+        "stream"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/waterfall-garden-world.webp",
+      "thumb": "realistic/background/thumbs/waterfall-garden-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal tropical waterfall garden and fern-lined pool.",
+      "bytes": 1354270
+    },
+    {
+      "id": "realistic.background.alpine-meadow-retreat",
+      "name": "Alpine Meadow Retreat",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "alpine",
+        "meadow",
+        "mountain",
+        "stream"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/alpine-meadow-retreat.webp",
+      "thumb": "realistic/background/thumbs/alpine-meadow-retreat.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.52,
+          1,
+          0.48
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal alpine meadow with a quiet timber retreat deck.",
+      "bytes": 979384
     }
   ]
 }
