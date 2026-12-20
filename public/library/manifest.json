@@ -19272,6 +19272,518 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal grassy coastal cliff retreat above a quiet sea.",
       "bytes": 796528
+    },
+    {
+      "id": "realistic.middle.yoga-eagle-pose",
+      "name": "Yoga eagle pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, balance, standing",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "eagle",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-eagle-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-eagle-pose.webp",
+      "format": "image/webp",
+      "width": 375,
+      "height": 1391,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal eagle pose cutout keyed from native 2720×1530 source.",
+      "bytes": 66114
+    },
+    {
+      "id": "realistic.middle.yoga-boat-pose",
+      "name": "Yoga boat pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, seated, balance",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "boat",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-boat-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-boat-pose.webp",
+      "format": "image/webp",
+      "width": 1342,
+      "height": 1136,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal boat pose cutout keyed from native 2720×1530 source.",
+      "bytes": 145050
+    },
+    {
+      "id": "realistic.middle.yoga-pigeon-pose",
+      "name": "Yoga pigeon pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, seated, stretch",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "pigeon",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-pigeon-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-pigeon-pose.webp",
+      "format": "image/webp",
+      "width": 1631,
+      "height": 1346,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal upright pigeon pose cutout keyed from native 2720×1530 source.",
+      "bytes": 141084
+    },
+    {
+      "id": "realistic.middle.yoga-half-moon",
+      "name": "Yoga half-moon pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, balance, standing",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "half",
+        "moon"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-half-moon.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-half-moon.webp",
+      "format": "image/webp",
+      "width": 1379,
+      "height": 1398,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal half-moon balance pose cutout keyed from native 2720×1530 source.",
+      "bytes": 117076
+    },
+    {
+      "id": "realistic.foreground.wooden-meditation-stool",
+      "name": "Walnut meditation stool",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, walnut, stool",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "wooden",
+        "meditation",
+        "stool"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/wooden-meditation-stool.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-wooden-meditation-stool.webp",
+      "format": "image/webp",
+      "width": 1630,
+      "height": 1130,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal handcrafted low walnut stool with visible grain and transparent cutout.",
+      "bytes": 202014
+    },
+    {
+      "id": "realistic.foreground.ceramic-candle-vessel",
+      "name": "Ceramic candle vessel",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, ceramic, candle",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "ceramic",
+        "candle",
+        "vessel"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/ceramic-candle-vessel.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-ceramic-candle-vessel.webp",
+      "format": "image/webp",
+      "width": 924,
+      "height": 983,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal matte ceramic candle vessel with flame, clean keyed edge.",
+      "bytes": 100816
+    },
+    {
+      "id": "realistic.foreground.stoneware-tea-cup",
+      "name": "Stoneware tea cup",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, tea, ceramic",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "stoneware",
+        "tea",
+        "cup"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/stoneware-tea-cup.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-stoneware-tea-cup.webp",
+      "format": "image/webp",
+      "width": 783,
+      "height": 861,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal hand-thrown stoneware tea cup, keyed cutout.",
+      "bytes": 88916
+    },
+    {
+      "id": "realistic.foreground.woven-floor-pouf",
+      "name": "Woven cotton floor pouf",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, cotton, pouf",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "woven",
+        "floor",
+        "pouf"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/woven-floor-pouf.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-woven-floor-pouf.webp",
+      "format": "image/webp",
+      "width": 1904,
+      "height": 1087,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal chunky handwoven cotton floor pouf, keyed cutout.",
+      "bytes": 510168
+    },
+    {
+      "id": "realistic.background.bamboo-pavilion-retreat",
+      "name": "Bamboo Pavilion Retreat",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "bamboo",
+        "pavilion",
+        "stream"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/bamboo-pavilion-retreat.webp",
+      "thumb": "realistic/background/thumbs/bamboo-pavilion-retreat.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal bamboo forest pavilion beside a stream.",
+      "bytes": 1262090
+    },
+    {
+      "id": "realistic.background.mountain-lake-sanctuary",
+      "name": "Mountain Lake Sanctuary",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "mountain",
+        "lake",
+        "mist"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/mountain-lake-sanctuary.webp",
+      "thumb": "realistic/background/thumbs/mountain-lake-sanctuary.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.52,
+          1,
+          0.48
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal mountain lake with retreat deck and morning mist.",
+      "bytes": 788364
     }
   ]
 }

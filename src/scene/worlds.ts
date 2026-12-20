@@ -38,7 +38,7 @@ export const WORLD_CATEGORIES: WorldCategory[] = [
   { id: 'night', name: 'Night',
     worlds: ['moonlit-glade', 'night-valley'] },
   { id: 'realistic', name: 'Realistic',
-    worlds: ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background', 'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck', 'autumn-zen-garden', 'coastal-cliff-retreat'],
+    worlds: ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background', 'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck', 'autumn-zen-garden', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary'],
     note: 'Photographic woodland and water worlds.' },
 ];
 
