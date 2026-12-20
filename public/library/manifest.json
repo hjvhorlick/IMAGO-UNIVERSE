@@ -19784,6 +19784,522 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal mountain lake with retreat deck and morning mist.",
       "bytes": 788364
+    },
+    {
+      "id": "realistic.middle.yoga-goddess-pose",
+      "name": "Yoga goddess pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, grounded",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "goddess",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-goddess-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-goddess-pose.webp",
+      "format": "image/webp",
+      "width": 1068,
+      "height": 1271,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal goddess squat pose cutout from native 2720×1530 source.",
+      "bytes": 111874
+    },
+    {
+      "id": "realistic.middle.yoga-hand-to-toe-pose",
+      "name": "Yoga hand-to-toe pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, balance",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "hand",
+        "to",
+        "toe",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-hand-to-toe-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-hand-to-toe-pose.webp",
+      "format": "image/webp",
+      "width": 963,
+      "height": 1400,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal standing hand-to-toe balance cutout from native 2720×1530 source.",
+      "bytes": 94778
+    },
+    {
+      "id": "realistic.middle.yoga-camel-pose",
+      "name": "Yoga camel pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, kneeling, backbend",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "camel",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-camel-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-camel-pose.webp",
+      "format": "image/webp",
+      "width": 896,
+      "height": 1321,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal kneeling camel pose cutout from native 2720×1530 source.",
+      "bytes": 104288
+    },
+    {
+      "id": "realistic.middle.yoga-pyramid-pose",
+      "name": "Yoga pyramid pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, forward-fold",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "pyramid",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-pyramid-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-pyramid-pose.webp",
+      "format": "image/webp",
+      "width": 1337,
+      "height": 1127,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal pyramid pose cutout from native 2720×1530 source.",
+      "bytes": 139140
+    },
+    {
+      "id": "realistic.foreground.linen-eye-pillow",
+      "name": "Linen meditation eye pillow",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, linen, pillow",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "linen",
+        "eye",
+        "pillow"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/linen-eye-pillow.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-linen-eye-pillow.webp",
+      "format": "image/webp",
+      "width": 1883,
+      "height": 722,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal indigo linen eye pillow with woven texture, transparent cutout.",
+      "bytes": 440970
+    },
+    {
+      "id": "realistic.foreground.terracotta-water-carafe",
+      "name": "Terracotta water carafe",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, terracotta, vessel",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "terracotta",
+        "water",
+        "carafe"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/terracotta-water-carafe.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-terracotta-water-carafe.webp",
+      "format": "image/webp",
+      "width": 790,
+      "height": 1190,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal handmade terracotta carafe, clean keyed edge.",
+      "bytes": 143062
+    },
+    {
+      "id": "realistic.foreground.walnut-wall-shelf",
+      "name": "Walnut floating shelf",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, walnut, shelf",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "walnut",
+        "wall",
+        "shelf"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/walnut-wall-shelf.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-walnut-wall-shelf.webp",
+      "format": "image/webp",
+      "width": 2180,
+      "height": 571,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal walnut floating shelf with visible grain, transparent cutout.",
+      "bytes": 158422
+    },
+    {
+      "id": "realistic.foreground.wooden-incense-holder",
+      "name": "Walnut incense holder",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, walnut, incense",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "wooden",
+        "incense",
+        "holder"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/wooden-incense-holder.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-wooden-incense-holder.webp",
+      "format": "image/webp",
+      "width": 1871,
+      "height": 640,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal walnut incense holder with unlit stick, keyed cutout.",
+      "bytes": 146438
+    },
+    {
+      "id": "realistic.background.rainy-moss-garden",
+      "name": "Rainy Moss Garden",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "rain",
+        "moss",
+        "garden",
+        "stream"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/rainy-moss-garden.webp",
+      "thumb": "realistic/background/thumbs/rainy-moss-garden.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal moss garden after rain with stepping stones and pond.",
+      "bytes": 1445180
+    },
+    {
+      "id": "realistic.background.pine-forest-retreat",
+      "name": "Pine Forest Retreat",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "pine",
+        "forest",
+        "retreat",
+        "stream"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/pine-forest-retreat.webp",
+      "thumb": "realistic/background/thumbs/pine-forest-retreat.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal pine forest pavilion beside a stream.",
+      "bytes": 1338622
     }
   ]
 }
