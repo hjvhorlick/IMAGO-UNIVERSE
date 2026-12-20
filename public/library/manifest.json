@@ -18758,6 +18758,520 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal woodland retreat deck beside a stream.",
       "bytes": 1367726
+    },
+    {
+      "id": "realistic.middle.yoga-crow-pose",
+      "name": "Yoga crow pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, balance, arm-balance",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "crow",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-crow-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-crow-pose.webp",
+      "format": "image/webp",
+      "width": 1383,
+      "height": 1150,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal crow pose cutout from native 2720×1530 source.",
+      "bytes": 144916
+    },
+    {
+      "id": "realistic.middle.yoga-forward-fold",
+      "name": "Yoga forward fold",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, forward-fold",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "forward",
+        "fold"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-forward-fold.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-forward-fold.webp",
+      "format": "image/webp",
+      "width": 949,
+      "height": 1313,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal standing forward fold cutout from native 2720×1530 source.",
+      "bytes": 149736
+    },
+    {
+      "id": "realistic.middle.yoga-side-stretch",
+      "name": "Yoga side stretch",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, stretch",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "side",
+        "stretch"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-side-stretch.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-side-stretch.webp",
+      "format": "image/webp",
+      "width": 553,
+      "height": 1396,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal standing side stretch cutout from native 2720×1530 source.",
+      "bytes": 67984
+    },
+    {
+      "id": "realistic.middle.yoga-supported-fish",
+      "name": "Supported fish pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, restorative, supported",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "supported",
+        "fish"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-supported-fish.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-supported-fish.webp",
+      "format": "image/webp",
+      "width": 2413,
+      "height": 969,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal supported fish pose cutout from native 2720×1530 source.",
+      "bytes": 246780
+    },
+    {
+      "id": "realistic.foreground.linen-yoga-bolster",
+      "name": "Linen yoga bolster",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Yoga, linen, bolster",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "linen",
+        "yoga",
+        "bolster"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/linen-yoga-bolster.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-linen-yoga-bolster.webp",
+      "format": "image/webp",
+      "width": 1968,
+      "height": 715,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal natural linen bolster with fine weave, clean transparent cutout.",
+      "bytes": 416764
+    },
+    {
+      "id": "realistic.foreground.folded-wool-blanket",
+      "name": "Folded wool blanket",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Yoga, wool, textile",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "folded",
+        "wool",
+        "blanket"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/folded-wool-blanket.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-folded-wool-blanket.webp",
+      "format": "image/webp",
+      "width": 2073,
+      "height": 1081,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal folded wool blanket with visible woven texture, keyed cutout.",
+      "bytes": 397408
+    },
+    {
+      "id": "realistic.foreground.stone-aromatherapy-diffuser",
+      "name": "Stone aromatherapy diffuser",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, stone, diffuser",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "stone",
+        "aromatherapy",
+        "diffuser"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/stone-aromatherapy-diffuser.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-stone-aromatherapy-diffuser.webp",
+      "format": "image/webp",
+      "width": 874,
+      "height": 1175,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal pale sandstone diffuser with crisp vents, clean transparent cutout.",
+      "bytes": 230210
+    },
+    {
+      "id": "realistic.foreground.brass-floor-lantern",
+      "name": "Brass floor lantern",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, brass, lantern",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "brass",
+        "floor",
+        "lantern"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/brass-floor-lantern.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-brass-floor-lantern.webp",
+      "format": "image/webp",
+      "width": 686,
+      "height": 1394,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal brass-and-glass candle lantern, clean transparent cutout.",
+      "bytes": 93512
+    },
+    {
+      "id": "realistic.background.autumn-zen-garden",
+      "name": "Autumn Zen Garden",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "autumn",
+        "japanese",
+        "garden",
+        "pond"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/autumn-zen-garden.webp",
+      "thumb": "realistic/background/thumbs/autumn-zen-garden.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal autumn Japanese garden with pond and tea pavilion.",
+      "bytes": 1565050
+    },
+    {
+      "id": "realistic.background.coastal-cliff-retreat",
+      "name": "Coastal Cliff Retreat",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "coast",
+        "cliff",
+        "ocean",
+        "retreat"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/coastal-cliff-retreat.webp",
+      "thumb": "realistic/background/thumbs/coastal-cliff-retreat.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.52,
+          1,
+          0.48
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal grassy coastal cliff retreat above a quiet sea.",
+      "bytes": 796528
     }
   ]
 }
