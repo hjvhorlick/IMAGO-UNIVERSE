@@ -70,11 +70,10 @@ export class Compositor {
     ctx.globalAlpha = 1;
     ctx.globalCompositeOperation = 'source-over';
     ctx.filter = 'none';
-    // Preserve fine edges when raster plates are scaled to export resolutions.
-    // Preview uses medium to keep redraws responsive; final still/video output
-    // asks the browser for its highest-quality Canvas2D resampling path.
-    ctx.imageSmoothingEnabled = true;
-    ctx.imageSmoothingQuality = opts.quality === 'export' ? 'high' : 'medium';
+    // Never synthesize intermediate raster colours during transforms. Exports
+    // separately reject any raster layer that would need enlargement; nearest
+    // source pixels are therefore preserved exactly at 1:1 or when reduced.
+    ctx.imageSmoothingEnabled = false;
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = scene.canvas.backdrop;
     ctx.fillRect(0, 0, W, H);
@@ -464,6 +463,7 @@ export class Compositor {
       ? new OffscreenCanvas(W, H)
       : Object.assign(document.createElement('canvas'), { width: W, height: H });
     const c = canvas.getContext('2d') as CanvasRenderingContext2D;
+    c.imageSmoothingEnabled = false;
     c.fillStyle = fullX ? '#fff' : '#000';
     c.fillRect(0, 0, W, H);
     if (!fullX) {

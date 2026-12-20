@@ -7,7 +7,7 @@
 - 206 automated tests pass (19 test files); strict TypeScript check and production build pass.
 - Still rendering, scene composition, loop analysis, project ZIP round trips, and many pixel-level animation/render properties are exercised in automated tests.
 - Video export's frame plan and tiling logic are unit-tested, but this environment cannot run a browser encoder or play back an exported file. A passing test suite is **not** proof of a valid MP4, actual 4K detail, real-time export speed, hardware encoding, or browser storage behavior.
-- The app emits 4K UHD dimensions (3840×2160 for 16:9), which is 8.29 MP and within the renderer's 12 MP guard. That proves only output raster size. Artwork is raster-based and may be upscaled; neither a 4K file nor a 4K canvas creates detail absent from the source art.
+- The app's single master output is 2.7K (2720×1530 at 16:9). Native-pixel export disables image smoothing and blocks output when any visible raster asset would have to be enlarged; 2.7K exports therefore require sufficiently large source artwork. Neither a larger output file nor a larger canvas creates detail absent from source art.
 - Before this pass, npm audit reported 6 issues (3 critical, 3 moderate) in dev/build dependencies, and `mp4-muxer` was deprecated. After upgrading Vite and Vitest, `npm audit` reports 0 vulnerabilities. Video muxer migration is still a roadmap item.
 
 ## Work already started in this branch
@@ -17,16 +17,16 @@ GitHub research: the user's **Scenering** project contains a relevant resolution
 1. Upgraded Vite to 8.4.4 and Vitest to 5.1.2 to resolve the audited development-tool advisories. Lockfile updated; Vitest 5 passes all 206 tests in this environment.
 2. Added resolution- and frame-rate-aware H.264 bitrate recommendations. The baseline uses the existing 1080p30 quality presets scaled by pixel rate, with 4K high/master targets up to a capped 120 Mbps. The manual bitrate control now supports up to 120 Mbps and remains user-adjustable until resolution, FPS, or quality changes. These are sensible starting targets, not universal encoder guarantees.
 3. Added tests proving 1080p30 and 4K30/60 recommendations and fallback behavior.
-4. Adopted two targeted ideas from Scenering's rendering PR: use high Canvas2D image smoothing for export-quality compositor frames, and fail early if a video render surface does not match the requested output dimensions (both WebCodecs and MediaRecorder paths).
+4. Switched the compositor, pooled deformation scratch surfaces, and waterfall scratch surfaces to nearest-source-pixel sampling (no Canvas2D smoothing). Added native-raster coverage analysis that blocks still/video export when a visible raster layer would need enlargement, including crop-aware source dimensions.
 
-## Priority 0 — make 4K exports trustworthy
+## Priority 0 — make 2.7K exports trustworthy
 
 ### P0.1: Establish a real-browser encode and playback matrix
 
 Run on physical Chrome/Edge and Safari hardware where possible (include Windows with Intel/NVIDIA, macOS Apple Silicon, and one lower-power machine). Record browser/OS/GPU, requested config, selected codec/profile, export time, final size, dimensions, frame rate, duration, and playback result.
 
 Acceptance:
-- 15-second 4K UHD MP4 at 30 fps encodes and plays from beginning to end in VLC and a mainstream browser/editor.
+- 15-second 2.7K MP4 at 30 fps encodes and plays from beginning to end in VLC and a mainstream browser/editor.
 - A 4K60 test succeeds where that exact encoder config is supported; unsupported configurations fail before rendering with a useful fallback suggestion.
 - File duration/frame count and timestamps match requested values; first frame and loop/repeat boundary decode correctly.
 - Stress case exercises cancel, encoder exception, disk-full/quota, tab interruption, and cleanup without losing the editable project.
@@ -39,7 +39,7 @@ Acceptance:
 ### P0.3: Improve 4K quality signal and source-aware messaging
 
 - Keep adaptive bitrate recommendations; validate the recommended rates against real output and encoder rate control. Avoid asserting that a bitrate guarantees quality.
-- Add a source-resolution warning when the chosen output materially upscales the scene or important plates. Explain “4K output size” versus “native 4K source detail.”
+- Expose the native-raster preflight as a friendly asset-by-asset UI report, rather than only a render-time error. Explain “4K output size” versus “native 4K source detail,” and guide replacement of low-resolution sources.
 - Check that compositor scaling, crops, effects, shadows, and water mesh code remain correct at high output dimensions. Test 4K output for pixel bounds and compare downscaled 4K against the existing 1080p render for regressions.
 - Add optional high-quality still PNG and a 4K still pipeline check; current 40 MP limit is ample, but browser canvas and memory limits still vary.
 

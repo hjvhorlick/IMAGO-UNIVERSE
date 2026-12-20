@@ -120,8 +120,8 @@ materials and perspective are 2D artistic interpretations, not religiously autho
 
 **Export** — PNG / JPEG / WebP stills with zero editor UI in the output. MP4 (H.264) and WebM video
 via WebCodecs with a MediaRecorder fallback. 16:9, 9:16, 1:1, 4:3, 21:9 and custom aspect ratios;
-720p / 1080p / 1440p / 4K; 24 / 30 / 60 fps; four quality tiers with a live size estimate, progress
-and cancellation.
+**2.7K output only** (2720×1530 at 16:9); 24 / 30 / 60 fps; four quality tiers with a live size estimate, progress
+and cancellation. Source rasters that would need enlargement are rejected rather than upscaled.
 
 **Sound** — an import slot, not a library. The app ships no audio. A track you import plays in the
 preview, loops with a configurable crossfade at the join, and is embedded in the `.sceneproject`

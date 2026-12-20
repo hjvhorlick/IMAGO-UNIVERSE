@@ -9,7 +9,7 @@ import type { ComposeOptions } from '../scene/composition';
 import { referenceCollection, switchStyle } from '../scene/styleManager';
 import { loopManager } from '../animation/loopManager';
 import {
-  DURATIONS, RESOLUTIONS, dimensionsFor, recommendedVideoBitrate, describeProgress,
+  DURATIONS, OUTPUT_HEIGHT, RESOLUTIONS, dimensionsFor, recommendedVideoBitrate, describeProgress,
 } from '../export/exportManager';
 import type { ExportManager } from '../export/exportManager';
 import type { Capabilities, ExportProgress } from '../render/videoRenderer';
@@ -615,6 +615,8 @@ export function exportDialog(
 ) {
   const scene = store.scene;
   const ex = scene.exportSettings;
+  // Migrate older projects' saved export preference to the app's 2.7K master target.
+  ex.resolution = OUTPUT_HEIGHT;
   let tab: 'still' | 'video' | 'project' = 'still';
   let caps: Capabilities | null = null;
   let running = false;

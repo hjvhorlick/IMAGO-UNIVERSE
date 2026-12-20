@@ -38,8 +38,8 @@ export const WORLD_CATEGORIES: WorldCategory[] = [
   { id: 'night', name: 'Night',
     worlds: ['moonlit-glade', 'night-valley'] },
   { id: 'realistic', name: 'Realistic',
-    worlds: ['clearwater-lake', 'forest-stream'],
-    note: 'Photographic worlds. More can be added here as they are painted.' },
+    worlds: ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend'],
+    note: 'Photographic woodland and water worlds.' },
 ];
 
 export interface World {

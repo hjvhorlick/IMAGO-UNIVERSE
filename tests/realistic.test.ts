@@ -54,7 +54,7 @@ describe('the ultra-realistic Clearwater look', () => {
     for (const key of PLATES) {
       const meta = lib.get(`realistic.${key}`)!;
       expect(meta, `realistic.${key}`).toBeDefined();
-      expect(meta.origin, `${key} must be photographed, not graded`).toBe('painted');
+      expect(['painted', 'imported'], `${key} must be photographic, not palette-graded`).toContain(meta.origin);
       expect(meta.themes).toContain('photoreal');
     }
   });

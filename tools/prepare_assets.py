@@ -1661,6 +1661,32 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
         },
     ]
 
+    # Preserve manually prepared UHD/2.7K additions from the prior manifest.
+    # These are imported runtime originals with their high-resolution files
+    # already published; the generic plate pipeline must not silently discard
+    # them (or run its legacy 1200px default resize on them).
+    manifest_path = os.path.join(out, "manifest.json")
+    generated_ids = {entry["id"] for entry in p.entries}
+    if os.path.exists(manifest_path):
+        try:
+            with open(manifest_path, encoding="utf-8") as old_file:
+                old_manifest = json.load(old_file)
+            for entry in old_manifest.get("assets", []):
+                if (entry.get("origin") == "imported"
+                        and os.path.isfile(os.path.join(out, entry.get("file", "")))
+                        and os.path.isfile(os.path.join(out, entry.get("thumb", "")))):
+                    existing_index = next((i for i, current in enumerate(p.entries)
+                                           if current.get("id") == entry.get("id")), None)
+                    if existing_index is None:
+                        p.entries.append(entry)
+                    else:
+                        # An imported same-ID entry is an intentional replacement
+                        # of a pipeline asset, such as a native 2.7K master plate.
+                        p.entries[existing_index] = entry
+                    generated_ids.add(entry["id"])
+        except (OSError, json.JSONDecodeError, TypeError):
+            print("warning: existing manifest could not be read; imported extras were not preserved")
+
     manifest = {
         "schema": "imago.asset-library/1",
         "generatedBy": "tools/prepare_assets.py",

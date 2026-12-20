@@ -16,11 +16,11 @@ import type { ExportProgress, VideoOptions, VideoResult, Capabilities } from '..
 import type { LoopManager } from '../animation/loopManager';
 import { packageSceneFile } from '../project/projectShelf';
 
+// Native 2.7K output (2720x1530 at 16:9) is the single master target.
+// Downstream platforms can derive smaller or larger delivery encodes as needed.
+export const OUTPUT_HEIGHT = 1530;
 export const RESOLUTIONS = [
-  { label: '720p', height: 720 },
-  { label: '1080p', height: 1080 },
-  { label: '1440p', height: 1440 },
-  { label: '4K UHD', height: 2160 },
+  { label: '2.7K (2720×1530 at 16:9)', height: OUTPUT_HEIGHT },
 ];
 
 export const DURATIONS = [

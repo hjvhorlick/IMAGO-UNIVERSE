@@ -8,6 +8,7 @@ import type { Scene } from '../core/types';
 import type { AssetLibrary } from '../assets/library';
 import type { Compositor } from './compositor';
 import type { ImageCache } from './imageCache';
+import { assertNativeRasterResolution } from './pixelFidelity';
 
 export interface StillOptions {
   width: number;
@@ -43,6 +44,7 @@ export class StillRenderer {
     if (missing.length) {
       throw new Error(`Cannot render: artwork missing for ${missing.slice(0, 3).join(', ')}.`);
     }
+    assertNativeRasterResolution(scene, this.library, opts.width, opts.height);
 
     const canvas = document.createElement('canvas');
     canvas.width = opts.width;
