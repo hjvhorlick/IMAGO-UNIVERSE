@@ -18246,6 +18246,518 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal mountain retreat courtyard with pavilion and pond.",
       "bytes": 855312
+    },
+    {
+      "id": "realistic.middle.yoga-dancer-pose",
+      "name": "Yoga dancer pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, balance, standing",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "dancer",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-dancer-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-dancer-pose.webp",
+      "format": "image/webp",
+      "width": 1307,
+      "height": 1416,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal dancer pose cutout keyed from native 2720×1530 source.",
+      "bytes": 89612
+    },
+    {
+      "id": "realistic.middle.yoga-supine-twist",
+      "name": "Yoga supine twist",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, restorative, floor",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "supine",
+        "twist"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-supine-twist.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-supine-twist.webp",
+      "format": "image/webp",
+      "width": 2046,
+      "height": 1197,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal restorative supine twist cutout keyed from native 2720×1530 source.",
+      "bytes": 160660
+    },
+    {
+      "id": "realistic.middle.yoga-triangle-pose",
+      "name": "Yoga triangle pose",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, standing, triangle",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "triangle",
+        "pose"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-triangle-pose.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-triangle-pose.webp",
+      "format": "image/webp",
+      "width": 1518,
+      "height": 1398,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal triangle pose cutout keyed from native 2720×1530 source.",
+      "bytes": 141580
+    },
+    {
+      "id": "realistic.middle.yoga-savasana-clean",
+      "name": "Restorative savasana",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Yoga, restorative, savasana",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "yoga",
+        "savasana",
+        "clean"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/yoga-savasana-clean.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-yoga-savasana-clean.webp",
+      "format": "image/webp",
+      "width": 2457,
+      "height": 622,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "character"
+      },
+      "variants": [],
+      "notes": "Photoreal savasana with bolster, clean matte from native 2720×1530 source.",
+      "bytes": 162694
+    },
+    {
+      "id": "realistic.foreground.meditation-bell-clean",
+      "name": "Bronze meditation bowl",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, bronze, instrument",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "meditation",
+        "bell",
+        "clean"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/meditation-bell-clean.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-meditation-bell-clean.webp",
+      "format": "image/webp",
+      "width": 1243,
+      "height": 961,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal hammered bronze bowl and striker; clean transparent edge.",
+      "bytes": 182276
+    },
+    {
+      "id": "realistic.foreground.cork-yoga-blocks",
+      "name": "Cork yoga blocks",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Yoga, cork, props",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "cork",
+        "yoga",
+        "blocks"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/cork-yoga-blocks.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-cork-yoga-blocks.webp",
+      "format": "image/webp",
+      "width": 1349,
+      "height": 1088,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal pair of natural cork yoga blocks, keyed cutout.",
+      "bytes": 280094
+    },
+    {
+      "id": "realistic.foreground.rolled-yoga-mat",
+      "name": "Rolled yoga mat",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Yoga, mat, props",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "rolled",
+        "yoga",
+        "mat"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/rolled-yoga-mat.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-rolled-yoga-mat.webp",
+      "format": "image/webp",
+      "width": 1909,
+      "height": 628,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal forest-green natural rubber yoga mat, keyed cutout.",
+      "bytes": 257394
+    },
+    {
+      "id": "realistic.foreground.woven-storage-basket",
+      "name": "Woven storage basket",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Interior, basket, natural fiber",
+      "themes": [
+        "yoga",
+        "meditation",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "woven",
+        "storage",
+        "basket"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/woven-storage-basket.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-woven-storage-basket.webp",
+      "format": "image/webp",
+      "width": 1453,
+      "height": 1064,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal woven seagrass basket with fine natural fiber detail.",
+      "bytes": 367572
+    },
+    {
+      "id": "realistic.background.desert-meditation-dawn",
+      "name": "Desert Meditation Dawn",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "desert",
+        "mesa",
+        "dawn"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/desert-meditation-dawn.webp",
+      "thumb": "realistic/background/thumbs/desert-meditation-dawn.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.52,
+          1,
+          0.48
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal desert valley at dawn with reflective pool.",
+      "bytes": 766058
+    },
+    {
+      "id": "realistic.background.woodland-yoga-deck",
+      "name": "Woodland Yoga Deck",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "woodland",
+        "stream",
+        "deck"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/woodland-yoga-deck.webp",
+      "thumb": "realistic/background/thumbs/woodland-yoga-deck.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal woodland retreat deck beside a stream.",
+      "bytes": 1367726
     }
   ]
 }
