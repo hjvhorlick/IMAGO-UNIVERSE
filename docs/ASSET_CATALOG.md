@@ -12,7 +12,7 @@ The same layout exists on disk as `public/library/<style>/<layer>/`.
 | Enchanted Realms (`enchanted`) | 10 | 25 | 54 | 89 |
 | Moonlit Reverie (`moonlit`) | 9 | 23 | 48 | 80 |
 | Harvest Season (`autumn`) | 9 | 24 | 50 | 83 |
-| Clearwater (`realistic`) | 26 | 41 | 42 | 109 |
+| Clearwater (`realistic`) | 28 | 46 | 45 | 119 |
 | Frostfall (`winter`) | 2 | 3 | 24 | 29 |
 
 ## Enchanted Realms (`enchanted`)
@@ -320,7 +320,7 @@ The same layout exists on disk as `public/library/<style>/<layer>/`.
 
 ## Clearwater (`realistic`)
 
-### Background (26)
+### Background (28)
 
 | Preview | Name | Category | Origin | Size | File |
 | --- | --- | --- | --- | ---: | --- |
@@ -337,6 +337,7 @@ The same layout exists on disk as `public/library/<style>/<layer>/`.
 | <img src="../public/library/realistic/background/thumbs/clearwater-bird.webp" width="96" alt="Kingfishers by the River"> | Kingfishers by the River | nature | imported | 2720×1530 | [`realistic/background/clearwater-bird.webp`](../public/library/realistic/background/clearwater-bird.webp) |
 | <img src="../public/library/realistic/background/thumbs/forest-pond-world.webp" width="96" alt="Mirror Forest Pond"> | Mirror Forest Pond | nature | imported | 2720×1530 | [`realistic/background/forest-pond-world.webp`](../public/library/realistic/background/forest-pond-world.webp) |
 | <img src="../public/library/realistic/background/thumbs/misty-mountain-yoga-retreat.webp" width="96" alt="Misty Mountain Yoga Retreat"> | Misty Mountain Yoga Retreat | nature | imported | 2720×1530 | [`realistic/background/misty-mountain-yoga-retreat.webp`](../public/library/realistic/background/misty-mountain-yoga-retreat.webp) |
+| <img src="../public/library/realistic/background/thumbs/misty-waterfall-basin.webp" width="96" alt="Misty Waterfall Basin"> | Misty Waterfall Basin | nature | imported | 2720×1530 | [`realistic/background/misty-waterfall-basin.webp`](../public/library/realistic/background/misty-waterfall-basin.webp) |
 | <img src="../public/library/realistic/background/thumbs/mountain-lake-sanctuary.webp" width="96" alt="Mountain Lake Sanctuary"> | Mountain Lake Sanctuary | nature | imported | 2720×1530 | [`realistic/background/mountain-lake-sanctuary.webp`](../public/library/realistic/background/mountain-lake-sanctuary.webp) |
 | <img src="../public/library/realistic/background/thumbs/ocean-cove.webp" width="96" alt="Pacific Ocean Cove"> | Pacific Ocean Cove | nature | imported | 2720×1530 | [`realistic/background/ocean-cove.webp`](../public/library/realistic/background/ocean-cove.webp) |
 | <img src="../public/library/realistic/background/thumbs/clearwater-waterfall.webp" width="96" alt="Photoreal Forest Waterfall"> | Photoreal Forest Waterfall | nature | imported | 2720×1530 | [`realistic/background/clearwater-waterfall.webp`](../public/library/realistic/background/clearwater-waterfall.webp) |
@@ -347,16 +348,22 @@ The same layout exists on disk as `public/library/<style>/<layer>/`.
 | <img src="../public/library/realistic/background/thumbs/sunlit-yoga-studio.webp" width="96" alt="Sunlit Yoga Studio"> | Sunlit Yoga Studio | nature | imported | 2720×1530 | [`realistic/background/sunlit-yoga-studio.webp`](../public/library/realistic/background/sunlit-yoga-studio.webp) |
 | <img src="../public/library/realistic/background/thumbs/temple-garden-background.webp" width="96" alt="Temple Garden"> | Temple Garden | nature | imported | 2720×1530 | [`realistic/background/temple-garden-background.webp`](../public/library/realistic/background/temple-garden-background.webp) |
 | <img src="../public/library/realistic/background/thumbs/waterfall-garden-world.webp" width="96" alt="Waterfall Garden"> | Waterfall Garden | nature | imported | 2720×1530 | [`realistic/background/waterfall-garden-world.webp`](../public/library/realistic/background/waterfall-garden-world.webp) |
+| <img src="../public/library/realistic/background/thumbs/willow-river-marsh.webp" width="96" alt="Willow River Marsh"> | Willow River Marsh | nature | imported | 2720×1530 | [`realistic/background/willow-river-marsh.webp`](../public/library/realistic/background/willow-river-marsh.webp) |
 | <img src="../public/library/realistic/background/thumbs/woodland-waterfall.webp" width="96" alt="Woodland Pool Falls"> | Woodland Pool Falls | nature | imported | 2720×1530 | [`realistic/background/woodland-waterfall.webp`](../public/library/realistic/background/woodland-waterfall.webp) |
 | <img src="../public/library/realistic/background/thumbs/woodland-river-bend.webp" width="96" alt="Woodland River Bend"> | Woodland River Bend | nature | imported | 2720×1530 | [`realistic/background/woodland-river-bend.webp`](../public/library/realistic/background/woodland-river-bend.webp) |
 | <img src="../public/library/realistic/background/thumbs/woodland-yoga-deck.webp" width="96" alt="Woodland Yoga Deck"> | Woodland Yoga Deck | nature | imported | 2720×1530 | [`realistic/background/woodland-yoga-deck.webp`](../public/library/realistic/background/woodland-yoga-deck.webp) |
 
-### Middle (41)
+### Middle (46)
 
 | Preview | Name | Category | Origin | Size | File |
 | --- | --- | --- | --- | ---: | --- |
 | <img src="../public/library/realistic/middle/thumbs/2.7k-meditation-kneeling-pose.webp" width="96" alt="Meditation Kneeling Pose"> | Meditation Kneeling Pose | Meditation, kneeling, yoga | imported | 792×1397 | [`realistic/middle/2.7k/meditation-kneeling-pose.webp`](../public/library/realistic/middle/2.7k/meditation-kneeling-pose.webp) |
 | <img src="../public/library/realistic/middle/thumbs/2.7k-meditation-lotus-pose-man.webp" width="96" alt="Meditation Lotus Pose Man"> | Meditation Lotus Pose Man | Meditation, seated, yoga | imported | 1237×1393 | [`realistic/middle/2.7k/meditation-lotus-pose-man.webp`](../public/library/realistic/middle/2.7k/meditation-lotus-pose-man.webp) |
+| <img src="../public/library/realistic/middle/thumbs/2.7k-river-lily-pads.webp" width="96" alt="River lily pads"> | River lily pads | Water, lilies, river | imported | 2165×1320 | [`realistic/middle/2.7k/river-lily-pads.webp`](../public/library/realistic/middle/2.7k/river-lily-pads.webp) |
+| <img src="../public/library/realistic/middle/thumbs/2.7k-great-blue-heron.webp" width="96" alt="Great blue heron"> | Great blue heron | Wildlife, bird, wetland | imported | 986×1330 | [`realistic/middle/2.7k/great-blue-heron.webp`](../public/library/realistic/middle/2.7k/great-blue-heron.webp) |
+| <img src="../public/library/realistic/middle/thumbs/2.7k-white-tailed-deer.webp" width="96" alt="White-tailed deer"> | White-tailed deer | Wildlife, deer, woodland | imported | 1355×1315 | [`realistic/middle/2.7k/white-tailed-deer.webp`](../public/library/realistic/middle/2.7k/white-tailed-deer.webp) |
+| <img src="../public/library/realistic/middle/thumbs/2.7k-red-fox-sitting.webp" width="96" alt="Red fox sitting"> | Red fox sitting | Wildlife, fox, woodland | imported | 1006×1315 | [`realistic/middle/2.7k/red-fox-sitting.webp`](../public/library/realistic/middle/2.7k/red-fox-sitting.webp) |
+| <img src="../public/library/realistic/middle/thumbs/2.7k-mallard-duck-standing.webp" width="96" alt="Mallard duck"> | Mallard duck | Wildlife, waterfowl, wetland | imported | 1367×1318 | [`realistic/middle/2.7k/mallard-duck-standing.webp`](../public/library/realistic/middle/2.7k/mallard-duck-standing.webp) |
 | <img src="../public/library/realistic/middle/thumbs/2.7k-yoga-crow-pose.webp" width="96" alt="Yoga crow pose"> | Yoga crow pose | Yoga, balance, arm-balance | imported | 1383×1150 | [`realistic/middle/2.7k/yoga-crow-pose.webp`](../public/library/realistic/middle/2.7k/yoga-crow-pose.webp) |
 | <img src="../public/library/realistic/middle/thumbs/2.7k-yoga-dancer-pose.webp" width="96" alt="Yoga dancer pose"> | Yoga dancer pose | Yoga, balance, standing | imported | 1307×1416 | [`realistic/middle/2.7k/yoga-dancer-pose.webp`](../public/library/realistic/middle/2.7k/yoga-dancer-pose.webp) |
 | <img src="../public/library/realistic/middle/thumbs/2.7k-yoga-eagle-pose.webp" width="96" alt="Yoga eagle pose"> | Yoga eagle pose | Yoga, balance, standing | imported | 375×1391 | [`realistic/middle/2.7k/yoga-eagle-pose.webp`](../public/library/realistic/middle/2.7k/yoga-eagle-pose.webp) |
@@ -397,7 +404,7 @@ The same layout exists on disk as `public/library/<style>/<layer>/`.
 | <img src="../public/library/realistic/middle/thumbs/heron.webp" width="96" alt="Great Blue Heron"> | Great Blue Heron | wildlife | imported | 1035×1406 | [`realistic/middle/heron.webp`](../public/library/realistic/middle/heron.webp) |
 | <img src="../public/library/realistic/middle/thumbs/swan.webp" width="96" alt="Mute Swan"> | Mute Swan | wildlife | imported | 1399×1353 | [`realistic/middle/swan.webp`](../public/library/realistic/middle/swan.webp) |
 
-### Foreground (42)
+### Foreground (45)
 
 | Preview | Name | Category | Origin | Size | File |
 | --- | --- | --- | --- | ---: | --- |
@@ -422,6 +429,9 @@ The same layout exists on disk as `public/library/<style>/<layer>/`.
 | <img src="../public/library/realistic/foreground/thumbs/2.7k-meditation-alabaster-statue.webp" width="96" alt="Meditation Alabaster Statue"> | Meditation Alabaster Statue | Meditation, statue, interior | imported | 856×1304 | [`realistic/foreground/2.7k/meditation-alabaster-statue.webp`](../public/library/realistic/foreground/2.7k/meditation-alabaster-statue.webp) |
 | <img src="../public/library/realistic/foreground/thumbs/2.7k-wooden-incense-holder.webp" width="96" alt="Walnut incense holder"> | Walnut incense holder | Meditation, walnut, incense | imported | 1871×640 | [`realistic/foreground/2.7k/wooden-incense-holder.webp`](../public/library/realistic/foreground/2.7k/wooden-incense-holder.webp) |
 | <img src="../public/library/realistic/foreground/thumbs/2.7k-wooden-meditation-stool.webp" width="96" alt="Walnut meditation stool"> | Walnut meditation stool | Meditation, walnut, stool | imported | 1630×1130 | [`realistic/foreground/2.7k/wooden-meditation-stool.webp`](../public/library/realistic/foreground/2.7k/wooden-meditation-stool.webp) |
+| <img src="../public/library/realistic/foreground/thumbs/2.7k-river-cattails-clump.webp" width="96" alt="River cattails"> | River cattails | Wetland, reeds, cattails | imported | 1225×1421 | [`realistic/foreground/2.7k/river-cattails-clump.webp`](../public/library/realistic/foreground/2.7k/river-cattails-clump.webp) |
+| <img src="../public/library/realistic/foreground/thumbs/2.7k-mossy-driftwood-log.webp" width="96" alt="Mossy driftwood log"> | Mossy driftwood log | Woodland, driftwood, moss | imported | 2285×1021 | [`realistic/foreground/2.7k/mossy-driftwood-log.webp`](../public/library/realistic/foreground/2.7k/mossy-driftwood-log.webp) |
+| <img src="../public/library/realistic/foreground/thumbs/2.7k-riverside-fern-cluster.webp" width="96" alt="Riverside fern cluster"> | Riverside fern cluster | Woodland, fern, plant | imported | 2081×1261 | [`realistic/foreground/2.7k/riverside-fern-cluster.webp`](../public/library/realistic/foreground/2.7k/riverside-fern-cluster.webp) |
 | <img src="../public/library/realistic/foreground/thumbs/2.7k-cork-yoga-blocks.webp" width="96" alt="Cork yoga blocks"> | Cork yoga blocks | Yoga, cork, props | imported | 1349×1088 | [`realistic/foreground/2.7k/cork-yoga-blocks.webp`](../public/library/realistic/foreground/2.7k/cork-yoga-blocks.webp) |
 | <img src="../public/library/realistic/foreground/thumbs/2.7k-linen-yoga-bolster.webp" width="96" alt="Linen yoga bolster"> | Linen yoga bolster | Yoga, linen, bolster | imported | 1968×715 | [`realistic/foreground/2.7k/linen-yoga-bolster.webp`](../public/library/realistic/foreground/2.7k/linen-yoga-bolster.webp) |
 | <img src="../public/library/realistic/foreground/thumbs/2.7k-rolled-yoga-mat.webp" width="96" alt="Rolled yoga mat"> | Rolled yoga mat | Yoga, mat, props | imported | 1909×628 | [`realistic/foreground/2.7k/rolled-yoga-mat.webp`](../public/library/realistic/foreground/2.7k/rolled-yoga-mat.webp) |

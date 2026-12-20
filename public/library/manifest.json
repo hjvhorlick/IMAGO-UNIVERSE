@@ -20815,6 +20815,520 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal alpine meadow with a quiet timber retreat deck.",
       "bytes": 979384
+    },
+    {
+      "id": "realistic.middle.red-fox-sitting",
+      "name": "Red fox sitting",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife, fox, woodland",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "red",
+        "fox",
+        "sitting"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/red-fox-sitting.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-red-fox-sitting.webp",
+      "format": "image/webp",
+      "width": 1006,
+      "height": 1315,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Photoreal seated red fox cutout from native 2720×1530 source.",
+      "bytes": 232840
+    },
+    {
+      "id": "realistic.middle.white-tailed-deer",
+      "name": "White-tailed deer",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife, deer, woodland",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "white",
+        "tailed",
+        "deer"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/white-tailed-deer.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-white-tailed-deer.webp",
+      "format": "image/webp",
+      "width": 1355,
+      "height": 1315,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Photoreal white-tailed doe cutout from native 2720×1530 source.",
+      "bytes": 258224
+    },
+    {
+      "id": "realistic.middle.great-blue-heron",
+      "name": "Great blue heron",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife, bird, wetland",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "great",
+        "blue",
+        "heron"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/great-blue-heron.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-great-blue-heron.webp",
+      "format": "image/webp",
+      "width": 986,
+      "height": 1330,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Photoreal great blue heron cutout from native 2720×1530 source.",
+      "bytes": 131112
+    },
+    {
+      "id": "realistic.middle.mallard-duck-standing",
+      "name": "Mallard duck",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife, waterfowl, wetland",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "mallard",
+        "duck",
+        "standing"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/mallard-duck-standing.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-mallard-duck-standing.webp",
+      "format": "image/webp",
+      "width": 1367,
+      "height": 1318,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Photoreal standing mallard cutout with clean keyed edge.",
+      "bytes": 247088
+    },
+    {
+      "id": "realistic.middle.river-lily-pads",
+      "name": "River lily pads",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Water, lilies, river",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "river",
+        "lily",
+        "pads"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/river-lily-pads.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-river-lily-pads.webp",
+      "format": "image/webp",
+      "width": 2165,
+      "height": 1320,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal cluster of lily pads and white blossoms, keyed cutout.",
+      "bytes": 340460
+    },
+    {
+      "id": "realistic.foreground.river-cattails-clump",
+      "name": "River cattails",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Wetland, reeds, cattails",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "river",
+        "cattails",
+        "clump"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/river-cattails-clump.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-river-cattails-clump.webp",
+      "format": "image/webp",
+      "width": 1225,
+      "height": 1421,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal cattail clump with fine reed detail, transparent cutout.",
+      "bytes": 358090
+    },
+    {
+      "id": "realistic.foreground.mossy-driftwood-log",
+      "name": "Mossy driftwood log",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Woodland, driftwood, moss",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "mossy",
+        "driftwood",
+        "log"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/mossy-driftwood-log.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-mossy-driftwood-log.webp",
+      "format": "image/webp",
+      "width": 2285,
+      "height": 1021,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal weathered mossy river driftwood, transparent cutout.",
+      "bytes": 361486
+    },
+    {
+      "id": "realistic.foreground.riverside-fern-cluster",
+      "name": "Riverside fern cluster",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Woodland, fern, plant",
+      "themes": [
+        "woodland",
+        "water",
+        "photoreal"
+      ],
+      "tags": [
+        "photoreal",
+        "riverside",
+        "fern",
+        "cluster"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/riverside-fern-cluster.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-riverside-fern-cluster.webp",
+      "format": "image/webp",
+      "width": 2081,
+      "height": 1261,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Photoreal layered riverbank fern cluster, keyed cutout.",
+      "bytes": 617442
+    },
+    {
+      "id": "realistic.background.willow-river-marsh",
+      "name": "Willow River Marsh",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "willow",
+        "river",
+        "wetland",
+        "morning"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/willow-river-marsh.webp",
+      "thumb": "realistic/background/thumbs/willow-river-marsh.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal willow-lined river marsh with reeds and reflective water.",
+      "bytes": 1024300
+    },
+    {
+      "id": "realistic.background.misty-waterfall-basin",
+      "name": "Misty Waterfall Basin",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "waterfall",
+        "forest",
+        "pool",
+        "mist"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/misty-waterfall-basin.webp",
+      "thumb": "realistic/background/thumbs/misty-waterfall-basin.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "eye-level",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.52,
+          1,
+          0.48
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photoreal forest waterfall basin with mossy rocks and clear pool.",
+      "bytes": 1333114
     }
   ]
 }
