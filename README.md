@@ -181,6 +181,7 @@ animation and looping *are* verified against real pixels.
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — module map, data flow, render pipeline, extension points
 - [docs/ASSETS.md](docs/ASSETS.md) — art library, provenance of every asset, how to add styles
 - [docs/LIMITATIONS.md](docs/LIMITATIONS.md) — what is verified, what is not, and known constraints
+- [docs/DEVELOPMENT_ROADMAP.md](docs/DEVELOPMENT_ROADMAP.md) — prioritized product, 4K export, UX and release-quality plan
 
 ---
 

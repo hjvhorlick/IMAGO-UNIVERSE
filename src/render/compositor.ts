@@ -70,6 +70,11 @@ export class Compositor {
     ctx.globalAlpha = 1;
     ctx.globalCompositeOperation = 'source-over';
     ctx.filter = 'none';
+    // Preserve fine edges when raster plates are scaled to export resolutions.
+    // Preview uses medium to keep redraws responsive; final still/video output
+    // asks the browser for its highest-quality Canvas2D resampling path.
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = opts.quality === 'export' ? 'high' : 'medium';
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = scene.canvas.backdrop;
     ctx.fillRect(0, 0, W, H);

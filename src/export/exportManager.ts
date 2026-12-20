@@ -32,9 +32,24 @@ export const DURATIONS = [
   { label: '60 minutes', value: 3600 },
 ];
 
+/**
+ * Practical H.264 targets scaled from the existing 1080p30 presets by pixel-rate.
+ * These are target rates, not a promise of visual quality: final quality depends
+ * on source artwork, encoder implementation, motion, and the user's display.
+ */
 export const QUALITY_BITRATE: Record<string, number> = {
   draft: 3_000_000, standard: 8_000_000, high: 16_000_000, master: 32_000_000,
 };
+
+export function recommendedVideoBitrate(
+  quality: string, width: number, height: number, fps: number,
+): number {
+  const base = QUALITY_BITRATE[quality] ?? QUALITY_BITRATE.standard;
+  const pixelRateScale = (width * height * fps) / (1920 * 1080 * 30);
+  // Cap at 120 Mbps: avoid offering extreme rates that exceed common H.264
+  // encoder limits while keeping 4K60 master exports in a high-quality range.
+  return Math.round(Math.min(120_000_000, Math.max(1_000_000, base * pixelRateScale)) / 500_000) * 500_000;
+}
 
 export function dimensionsFor(scene: Scene, height: number) {
   const scale = height / scene.canvas.height;

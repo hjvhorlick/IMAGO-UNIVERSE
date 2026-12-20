@@ -26,9 +26,11 @@ export default defineConfig({
     chunkSizeWarningLimit: 900,
     rollupOptions: {
       output: {
-        manualChunks: {
-          muxer: ['mp4-muxer'],
-          zip: ['fflate'],
+        codeSplitting: {
+          groups: [
+            { name: 'muxer', test: /mp4-muxer/ },
+            { name: 'zip', test: /fflate/ },
+          ],
         },
       },
     },
