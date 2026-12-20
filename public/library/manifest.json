@@ -21329,6 +21329,527 @@
       "variants": [],
       "notes": "Native 2720×1530 photoreal forest waterfall basin with mossy rocks and clear pool.",
       "bytes": 1333114
+    },
+    {
+      "id": "realistic.foreground.elevated-tatami-room-overlay",
+      "name": "Elevated Tatami Room",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "tatami",
+        "room",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-tatami-room-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-tatami-room-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Windowed room from a camera pitched down 45–60°.",
+      "bytes": 681496
+    },
+    {
+      "id": "realistic.foreground.elevated-stone-lodge-overlay",
+      "name": "Elevated Stone Lodge",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "stone",
+        "lodge",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-stone-lodge-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-lodge-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Stone-and-oak room from an elevated oblique camera; keyed window panes.",
+      "bytes": 996318
+    },
+    {
+      "id": "realistic.foreground.elevated-glass-pavilion-overlay",
+      "name": "Elevated Glass Pavilion",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "glass",
+        "pavilion",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-glass-pavilion-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-glass-pavilion-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "High-angle pavilion room with transparent glass-wall openings.",
+      "bytes": 736736
+    },
+    {
+      "id": "realistic.foreground.angled-woven-prayer-rug",
+      "name": "Angled Woven Prayer Rug",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, textile, rug",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "angled",
+        "woven",
+        "prayer",
+        "rug"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/angled-woven-prayer-rug.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-angled-woven-prayer-rug.webp",
+      "format": "image/webp",
+      "width": 1918,
+      "height": 1324,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Ground-plane rug photographed from elevated 45–60° oblique view.",
+      "bytes": 502450
+    },
+    {
+      "id": "realistic.foreground.sandalwood-mala-ground",
+      "name": "Sandalwood Mala on Ground",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, beads, sandalwood",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "sandalwood",
+        "mala",
+        "ground"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/sandalwood-mala-ground.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-sandalwood-mala-ground.webp",
+      "format": "image/webp",
+      "width": 2149,
+      "height": 1232,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Mala strand laid on a receding ground plane, seen from elevated 45–60° view.",
+      "bytes": 467014
+    },
+    {
+      "id": "realistic.foreground.low-meditation-table-elevated",
+      "name": "Elevated Walnut Meditation Table",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation, walnut, table",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "low",
+        "meditation",
+        "table",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/low-meditation-table-elevated.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-low-meditation-table-elevated.webp",
+      "format": "image/webp",
+      "width": 1892,
+      "height": 1115,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Low table photographed from an elevated 45–60° oblique view.",
+      "bytes": 240126
+    },
+    {
+      "id": "realistic.middle.fox-walking-elevated",
+      "name": "Elevated Fox on Forest Floor",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife, fox, forest",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "fox",
+        "walking",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/fox-walking-elevated.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-fox-walking-elevated.webp",
+      "format": "image/webp",
+      "width": 2000,
+      "height": 1341,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Walking fox seen from above with its natural forest-floor patch retained; place over compatible ground.",
+      "bytes": 591520
+    },
+    {
+      "id": "realistic.middle.deer-grazing-elevated",
+      "name": "Elevated Grazing Deer",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife, deer, forest",
+      "themes": [
+        "photoreal",
+        "elevated-view"
+      ],
+      "tags": [
+        "photoreal",
+        "elevated-45-60",
+        "deer",
+        "grazing",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/deer-grazing-elevated.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-deer-grazing-elevated.webp",
+      "format": "image/webp",
+      "width": 1274,
+      "height": 1280,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Grazing deer viewed from an elevated 45–60° three-quarter camera.",
+      "bytes": 280342
+    },
+    {
+      "id": "realistic.background.elevated-woodland-stream",
+      "name": "Elevated Woodland Stream",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "woodland",
+        "stream",
+        "elevated-view"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-woodland-stream.webp",
+      "thumb": "realistic/background/thumbs/elevated-woodland-stream.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 forest stream scene composed from an elevated 45–60° oblique camera.",
+      "bytes": 1708960
+    },
+    {
+      "id": "realistic.background.elevated-stone-garden-world",
+      "name": "Elevated Stone Garden",
+      "style": "realistic",
+      "layer": "background",
+      "category": "nature",
+      "themes": [
+        "water",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "photoreal",
+        "garden",
+        "stone",
+        "pond",
+        "elevated-view"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-stone-garden-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-stone-garden-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 stone meditation garden viewed from an elevated 45–60° oblique camera.",
+      "bytes": 1640938
     }
   ]
 }
