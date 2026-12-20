@@ -6,7 +6,7 @@
  * and is tested exhaustively here.
  */
 import { describe, expect, it } from 'vitest';
-import { dimensionsFor } from '../src/export/exportManager';
+import { dimensionsFor, recommendedVideoBitrate } from '../src/export/exportManager';
 import { MAX_VIDEO_PIXELS, tileSequence } from '../src/render/videoRenderer';
 import { LoopManager } from '../src/animation/loopManager';
 import { createScene } from '../src/scene/sceneModel';
@@ -15,6 +15,18 @@ import { VideoRenderer } from '../src/render/videoRenderer';
 import { Compositor } from '../src/render/compositor';
 import { testLibrary } from './helpers';
 
+
+describe('4K-ready export recommendations', () => {
+  it('scales target bitrate with pixel rate and frame rate', () => {
+    expect(recommendedVideoBitrate('high', 1920, 1080, 30)).toBe(16_000_000);
+    expect(recommendedVideoBitrate('high', 3840, 2160, 30)).toBe(64_000_000);
+    expect(recommendedVideoBitrate('high', 3840, 2160, 60)).toBe(120_000_000);
+  });
+
+  it('has safe fallback behavior for unknown quality names', () => {
+    expect(recommendedVideoBitrate('unknown', 1920, 1080, 30)).toBe(8_000_000);
+  });
+});
 
 describe('loop tiling', () => {
   it('writes exactly the requested number of frames', () => {
@@ -160,6 +172,11 @@ describe('output dimensions', () => {
         expect(d.width).toBeGreaterThan(0);
       }
     }
+  });
+
+  it('produces exact 3840x2160 UHD for a 16:9 4K export', () => {
+    const scene = createScene('enchanted', 'x', '16:9');
+    expect(dimensionsFor(scene, 2160)).toEqual({ width: 3840, height: 2160 });
   });
 
   it('keeps 4K inside the documented safe pixel budget', () => {

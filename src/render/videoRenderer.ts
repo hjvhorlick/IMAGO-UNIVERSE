@@ -362,6 +362,9 @@ export class VideoRenderer {
     const canvas = document.createElement('canvas');
     canvas.width = opts.width;
     canvas.height = opts.height;
+    if (canvas.width !== opts.width || canvas.height !== opts.height) {
+      throw new Error(`The render surface is ${canvas.width}x${canvas.height}, but the requested output is ${opts.width}x${opts.height}.`);
+    }
     const ctx = canvas.getContext('2d', { alpha: false, desynchronized: true });
     if (!ctx) throw new Error('Could not create the render canvas.');
     const scale = opts.width / scene.canvas.width;
@@ -493,6 +496,9 @@ export class VideoRenderer {
     const canvas = document.createElement('canvas');
     canvas.width = opts.width;
     canvas.height = opts.height;
+    if (canvas.width !== opts.width || canvas.height !== opts.height) {
+      throw new Error(`The render surface is ${canvas.width}x${canvas.height}, but the requested output is ${opts.width}x${opts.height}.`);
+    }
     const ctx = canvas.getContext('2d', { alpha: false });
     if (!ctx) throw new Error('Could not create the render canvas.');
     const scale = opts.width / scene.canvas.width;

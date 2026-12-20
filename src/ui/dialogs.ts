@@ -9,7 +9,7 @@ import type { ComposeOptions } from '../scene/composition';
 import { referenceCollection, switchStyle } from '../scene/styleManager';
 import { loopManager } from '../animation/loopManager';
 import {
-  DURATIONS, QUALITY_BITRATE, RESOLUTIONS, dimensionsFor, describeProgress,
+  DURATIONS, RESOLUTIONS, dimensionsFor, recommendedVideoBitrate, describeProgress,
 } from '../export/exportManager';
 import type { ExportManager } from '../export/exportManager';
 import type { Capabilities, ExportProgress } from '../render/videoRenderer';
@@ -619,6 +619,7 @@ export function exportDialog(
   let caps: Capabilities | null = null;
   let running = false;
   let directToFile = false;
+  let customBitrate = false;
   let lastProgress: ExportProgress | null = null;
 
   const body = el(`<div>
@@ -701,7 +702,9 @@ export function exportDialog(
   async function paintVideo() {
     const wrap = el(`<div></div>`);
     const dims = dimensionsFor(scene, ex.resolution);
-    const bitrate = QUALITY_BITRATE[ex.quality] ?? ex.bitrate;
+    const bitrate = customBitrate
+      ? ex.bitrate
+      : recommendedVideoBitrate(ex.quality, dims.width, dims.height, ex.fps);
     ex.bitrate = bitrate;
     caps = await manager.capabilities(dims.width, dims.height, ex.fps, bitrate);
     const plan = manager.video.plan(scene, { ...ex, ...dims, duration: ex.duration, bitrate });
@@ -739,11 +742,11 @@ export function exportDialog(
     const right = el(`<div></div>`);
     left.appendChild(selectField('Resolution', String(ex.resolution),
       RESOLUTIONS.map((r) => ({ value: String(r.height), label: `${r.label} (${dimensionsFor(scene, r.height).width}x${dimensionsFor(scene, r.height).height})` })),
-      (v) => { ex.resolution = Number(v); void paint(); },
+      (v) => { ex.resolution = Number(v); customBitrate = false; void paint(); },
       '4K depends on your device and encoder; Imago checks support before rendering.'));
     left.appendChild(selectField('Frame rate', String(ex.fps),
       [24, 30, 60].map((f) => ({ value: String(f), label: `${f} fps` })),
-      (v) => { ex.fps = Number(v); void paint(); }));
+      (v) => { ex.fps = Number(v); customBitrate = false; void paint(); }));
     left.appendChild(selectField('Container', ex.format, [
       { value: 'mp4', label: 'MP4 / H.264 - editors, YouTube, social' },
       { value: 'webm', label: 'WebM - real-time fallback' },
@@ -763,10 +766,10 @@ export function exportDialog(
       { value: 'standard', label: 'Standard - 8 Mbps' },
       { value: 'high', label: 'High - 16 Mbps' },
       { value: 'master', label: 'Master - 32 Mbps' },
-    ], (v) => { ex.quality = v as typeof ex.quality; void paint(); }));
+    ], (v) => { ex.quality = v as typeof ex.quality; customBitrate = false; void paint(); }));
     right.appendChild(rangeField({
-      label: 'Bitrate', value: bitrate / 1e6, min: 1, max: 60, step: 0.5, unit: ' Mbps',
-      onInput: (v) => { ex.bitrate = Math.round(v * 1e6); },
+      label: 'Bitrate', value: bitrate / 1e6, min: 1, max: 120, step: 0.5, unit: ' Mbps',
+      onInput: (v) => { ex.bitrate = Math.round(v * 1e6); customBitrate = true; },
       onCommit: () => { void paint(); },
     }));
     grid.append(left, right);
