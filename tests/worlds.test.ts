@@ -56,12 +56,12 @@ describe('world categories', () => {
       'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck',
       'autumn-zen-garden', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary',
       'rainy-moss-garden', 'pine-forest-retreat', 'waterfall-garden-world', 'alpine-meadow-retreat',
-      'willow-river-marsh', 'misty-waterfall-basin', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'elevated-bamboo-courtyard-world', 'elevated-alpine-pond-world',
+      'willow-river-marsh', 'misty-waterfall-basin', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'elevated-bamboo-courtyard-world', 'elevated-alpine-pond-world', 'elevated-rain-garden-world', 'elevated-desert-courtyard-world', 'elevated-maple-courtyard-world', 'elevated-lakeside-cabin-world',
     ]);
     const realisticWorlds = listWorlds(lib).filter((w) => w.categoryId === 'realistic').map((w) => w.id);
     expect(realisticWorlds.sort()).toEqual([
       'alpine-lake', 'alpine-meadow-retreat', 'autumn-zen-garden', 'bamboo-pavilion-retreat', 'clearwater-bird', 'clearwater-lake', 'clearwater-river',
-      'clearwater-waterfall', 'coastal-cliff-retreat', 'desert-meditation-dawn', 'elevated-alpine-pond-world', 'elevated-bamboo-courtyard-world', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'forest-pond', 'forest-stream', 'misty-mountain-yoga-retreat', 'misty-waterfall-basin',
+      'clearwater-waterfall', 'coastal-cliff-retreat', 'desert-meditation-dawn', 'elevated-alpine-pond-world', 'elevated-bamboo-courtyard-world', 'elevated-desert-courtyard-world', 'elevated-lakeside-cabin-world', 'elevated-maple-courtyard-world', 'elevated-rain-garden-world', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'forest-pond', 'forest-stream', 'misty-mountain-yoga-retreat', 'misty-waterfall-basin',
       'mountain-lake-sanctuary', 'mountain-river', 'ocean-cove', 'pine-forest-retreat',
       'quiet-coastal-cove', 'rainy-moss-garden', 'rocky-highland-lake', 'sunlit-yoga-studio', 'temple-garden-background',
       'waterfall-garden-world', 'willow-river-marsh', 'woodland-river-bend', 'woodland-waterfall', 'woodland-yoga-deck',

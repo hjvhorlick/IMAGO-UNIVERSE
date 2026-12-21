@@ -22978,6 +22978,570 @@
       "variants": [],
       "notes": "Native 2720×1530 desert courtyard background with a receding ground plane.",
       "bytes": 1153312
+    },
+    {
+      "id": "realistic.foreground.elevated-farmhouse-overlay",
+      "name": "Elevated Farmhouse Interior",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "farmhouse",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "farmhouse",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-farmhouse-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-farmhouse-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Farmhouse room viewed from a lower elevated oblique angle, with real keyed window openings.",
+      "bytes": 808880
+    },
+    {
+      "id": "realistic.foreground.elevated-japanese-veranda-overlay",
+      "name": "Elevated Japanese Veranda",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "veranda",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "veranda",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "japanese",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-japanese-veranda-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-japanese-veranda-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Japanese veranda room with clean transparent shoji openings, viewed around 50° down.",
+      "bytes": 704850
+    },
+    {
+      "id": "realistic.foreground.elevated-stone-bathhouse-overlay",
+      "name": "Elevated Stone Bathhouse",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "stone",
+        "bathhouse",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "stone",
+        "bathhouse",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-stone-bathhouse-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-bathhouse-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Stone bathhouse room with an arched transparent window opening from an elevated camera.",
+      "bytes": 962214
+    },
+    {
+      "id": "realistic.foreground.elevated-tea-tray-prop",
+      "name": "Elevated Tea Tray with Teaware",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "tea",
+        "tray",
+        "ceramic",
+        "photoreal"
+      ],
+      "tags": [
+        "tea",
+        "tray",
+        "ceramic",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-tea-tray-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-tea-tray-prop.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1347,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Tea tray on a cropped tabletop/ground-plane patch, viewed from a lower elevated oblique angle.",
+      "bytes": 409366
+    },
+    {
+      "id": "realistic.foreground.elevated-round-floor-cushion-prop",
+      "name": "Elevated Round Floor Cushion",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "cushion",
+        "floor",
+        "photoreal"
+      ],
+      "tags": [
+        "cushion",
+        "floor",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "round",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-round-floor-cushion-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-round-floor-cushion-prop.webp",
+      "format": "image/webp",
+      "width": 1229,
+      "height": 875,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Round meditation cushion viewed obliquely from above and grounded on an implied plane.",
+      "bytes": 290070
+    },
+    {
+      "id": "realistic.foreground.elevated-pebble-cluster-prop",
+      "name": "Elevated River Pebble Cluster",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Garden",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "pebbles",
+        "river",
+        "stone",
+        "photoreal"
+      ],
+      "tags": [
+        "pebbles",
+        "river",
+        "stone",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "pebble",
+        "cluster",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-pebble-cluster-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-pebble-cluster-prop.webp",
+      "format": "image/webp",
+      "width": 2109,
+      "height": 1081,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "River stones resting naturally on an angled ground plane, seen from above.",
+      "bytes": 530200
+    },
+    {
+      "id": "realistic.middle.badger-elevated-woodland",
+      "name": "Elevated Woodland Badger",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "badger",
+        "woodland",
+        "photoreal"
+      ],
+      "tags": [
+        "badger",
+        "woodland",
+        "photoreal",
+        "elevated-50",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/badger-elevated-woodland.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-badger-elevated-woodland.webp",
+      "format": "image/webp",
+      "width": 1643,
+      "height": 1126,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Full-body badger cutout with paws visible, viewed from above.",
+      "bytes": 389790
+    },
+    {
+      "id": "realistic.middle.fox-sitting-elevated",
+      "name": "Elevated Seated Red Fox",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "fox",
+        "wildlife",
+        "photoreal"
+      ],
+      "tags": [
+        "fox",
+        "wildlife",
+        "photoreal",
+        "elevated-50",
+        "sitting",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/fox-sitting-elevated.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-fox-sitting-elevated.webp",
+      "format": "image/webp",
+      "width": 1703,
+      "height": 1165,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Seated fox cutout seen from an elevated three-quarter camera, not a frontal portrait.",
+      "bytes": 381950
+    },
+    {
+      "id": "realistic.background.elevated-maple-courtyard-world",
+      "name": "Elevated Maple Courtyard",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "maple",
+        "courtyard",
+        "autumn",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-50",
+        "maple",
+        "courtyard",
+        "autumn",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-maple-courtyard-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-maple-courtyard-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 maple courtyard framed from a lower elevated view, pitched approximately 50° downward.",
+      "bytes": 1582530
+    },
+    {
+      "id": "realistic.background.elevated-lakeside-cabin-world",
+      "name": "Elevated Lakeside Cabin",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "lakeside",
+        "cabin",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-50",
+        "lakeside",
+        "cabin",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-lakeside-cabin-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-lakeside-cabin-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 lakeside cabin world from a lower elevated oblique view.",
+      "bytes": 1225684
     }
   ]
 }
