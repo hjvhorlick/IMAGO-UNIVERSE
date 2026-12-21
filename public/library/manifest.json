@@ -23542,6 +23542,567 @@
       "variants": [],
       "notes": "Native 2720×1530 lakeside cabin world from a lower elevated oblique view.",
       "bytes": 1225684
+    },
+    {
+      "id": "realistic.foreground.elevated-conservatory-overlay",
+      "name": "Elevated Conservatory Interior",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "conservatory",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "conservatory",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-conservatory-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-conservatory-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Glass conservatory viewed from the lower elevated 50° target with transparent window openings.",
+      "bytes": 1420956
+    },
+    {
+      "id": "realistic.foreground.elevated-country-inn-overlay",
+      "name": "Elevated Stone Country Inn",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "country-inn",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "country-inn",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "country",
+        "inn",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-country-inn-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-country-inn-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Stone country inn room, floor receding toward genuine transparent mullioned windows.",
+      "bytes": 1007790
+    },
+    {
+      "id": "realistic.foreground.elevated-timber-atelier-overlay",
+      "name": "Elevated Timber Atelier",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "atelier",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "atelier",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "timber",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-timber-atelier-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-timber-atelier-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Timber studio room overlay with transparent window openings, viewed around 50° down.",
+      "bytes": 951274
+    },
+    {
+      "id": "realistic.foreground.elevated-flower-bowl-prop",
+      "name": "Elevated Bowl of Blossoms",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Garden",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "ceramic",
+        "blossom",
+        "bowl",
+        "photoreal"
+      ],
+      "tags": [
+        "ceramic",
+        "blossom",
+        "bowl",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "flower",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-flower-bowl-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-flower-bowl-prop.webp",
+      "format": "image/webp",
+      "width": 1791,
+      "height": 1165,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Bowl of flowers resting on an implied receding surface, seen from above.",
+      "bytes": 235172
+    },
+    {
+      "id": "realistic.foreground.elevated-candle-lantern-prop",
+      "name": "Elevated Bronze Candle Lantern",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "lantern",
+        "bronze",
+        "candle",
+        "photoreal"
+      ],
+      "tags": [
+        "lantern",
+        "bronze",
+        "candle",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-candle-lantern-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-candle-lantern-prop.webp",
+      "format": "image/webp",
+      "width": 808,
+      "height": 1248,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Grounded candle lantern with top surfaces visible from the lower elevated view.",
+      "bytes": 170764
+    },
+    {
+      "id": "realistic.foreground.elevated-prayer-beads-prop",
+      "name": "Elevated Wooden Prayer Beads",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "prayer-beads",
+        "wood",
+        "photoreal"
+      ],
+      "tags": [
+        "prayer-beads",
+        "wood",
+        "photoreal",
+        "elevated-50",
+        "elevated",
+        "prayer",
+        "beads",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-prayer-beads-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-prayer-beads-prop.webp",
+      "format": "image/webp",
+      "width": 2233,
+      "height": 1175,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Prayer beads arranged flat on the receding ground plane, viewed obliquely from above.",
+      "bytes": 427070
+    },
+    {
+      "id": "realistic.middle.hare-elevated-meadow",
+      "name": "Elevated Meadow Hare",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "hare",
+        "meadow",
+        "photoreal"
+      ],
+      "tags": [
+        "hare",
+        "meadow",
+        "photoreal",
+        "elevated-50",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/hare-elevated-meadow.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-hare-elevated-meadow.webp",
+      "format": "image/webp",
+      "width": 1106,
+      "height": 1386,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Full-body hare cutout viewed from elevated three-quarter camera with feet visible.",
+      "bytes": 273648
+    },
+    {
+      "id": "realistic.middle.squirrel-elevated-forest",
+      "name": "Elevated Forest Squirrel",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "squirrel",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "squirrel",
+        "forest",
+        "photoreal",
+        "elevated-50",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/squirrel-elevated-forest.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-squirrel-elevated-forest.webp",
+      "format": "image/webp",
+      "width": 1761,
+      "height": 1191,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Full-body squirrel cutout viewed obliquely from above, not a straight-on portrait.",
+      "bytes": 271992
+    },
+    {
+      "id": "realistic.background.elevated-creek-footbridge-world",
+      "name": "Elevated Creek Footbridge",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "creek",
+        "footbridge",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-50",
+        "creek",
+        "footbridge",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-creek-footbridge-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-creek-footbridge-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 forest creek and footbridge from a moderately elevated oblique camera.",
+      "bytes": 1760182
+    },
+    {
+      "id": "realistic.background.elevated-rocky-cove-world",
+      "name": "Elevated Rocky Coastal Cove",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "coastal",
+        "cove",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-50",
+        "coastal",
+        "cove",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-rocky-cove-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-rocky-cove-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-50",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 coastal cove with tide pools and clear receding shoreline depth.",
+      "bytes": 1310682
     }
   ]
 }
