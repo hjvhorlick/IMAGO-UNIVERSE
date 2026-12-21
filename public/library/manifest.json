@@ -2353,8 +2353,8 @@
       "file": "enchanted/foreground/modern-penthouse.webp",
       "thumb": "enchanted/foreground/thumbs/modern-penthouse.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -2379,7 +2379,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 248962
+      "bytes": 762548
     },
     {
       "id": "enchanted.foreground.future-sky-lounge",
@@ -2403,8 +2403,8 @@
       "file": "enchanted/foreground/future-sky-lounge.webp",
       "thumb": "enchanted/foreground/thumbs/future-sky-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -2429,7 +2429,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 267120
+      "bytes": 833042
     },
     {
       "id": "enchanted.foreground.timber-great-room",
@@ -2516,8 +2516,8 @@
       "file": "enchanted/foreground/oak-window-lounge.webp",
       "thumb": "enchanted/foreground/thumbs/oak-window-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -2542,7 +2542,7 @@
       },
       "variants": [],
       "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-      "bytes": 186342
+      "bytes": 797598
     },
     {
       "id": "enchanted.foreground.brick-timber-corner-room",
@@ -2569,8 +2569,8 @@
       "file": "enchanted/foreground/brick-timber-corner-room.webp",
       "thumb": "enchanted/foreground/thumbs/brick-timber-corner-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -2595,7 +2595,7 @@
       },
       "variants": [],
       "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
-      "bytes": 275376
+      "bytes": 924928
     },
     {
       "id": "enchanted.foreground.modern-sectional",
@@ -3327,8 +3327,8 @@
       "file": "enchanted/background/fairy-court.webp",
       "thumb": "enchanted/background/thumbs/fairy-court.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -3363,7 +3363,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 257710
+      "bytes": 1021648
     },
     {
       "id": "enchanted.background.norse-worldtree",
@@ -3486,8 +3486,8 @@
       "file": "enchanted/background/japanese-moon-garden.webp",
       "thumb": "enchanted/background/thumbs/japanese-moon-garden.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -3516,7 +3516,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 201870
+      "bytes": 1168450
     },
     {
       "id": "enchanted.middle.ancient-oak",
@@ -7050,8 +7050,8 @@
       "file": "moonlit/foreground/modern-penthouse.webp",
       "thumb": "moonlit/foreground/thumbs/modern-penthouse.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -7076,7 +7076,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 174238
+      "bytes": 762548
     },
     {
       "id": "moonlit.foreground.future-sky-lounge",
@@ -7100,8 +7100,8 @@
       "file": "moonlit/foreground/future-sky-lounge.webp",
       "thumb": "moonlit/foreground/thumbs/future-sky-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -7126,7 +7126,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 192766
+      "bytes": 833042
     },
     {
       "id": "moonlit.foreground.timber-great-room",
@@ -7213,8 +7213,8 @@
       "file": "moonlit/foreground/oak-window-lounge.webp",
       "thumb": "moonlit/foreground/thumbs/oak-window-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -7239,7 +7239,7 @@
       },
       "variants": [],
       "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-      "bytes": 126720
+      "bytes": 797598
     },
     {
       "id": "moonlit.foreground.brick-timber-corner-room",
@@ -7266,8 +7266,8 @@
       "file": "moonlit/foreground/brick-timber-corner-room.webp",
       "thumb": "moonlit/foreground/thumbs/brick-timber-corner-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -7292,7 +7292,7 @@
       },
       "variants": [],
       "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
-      "bytes": 176236
+      "bytes": 924928
     },
     {
       "id": "moonlit.foreground.modern-sectional",
@@ -7915,8 +7915,8 @@
       "file": "moonlit/background/night-valley.webp",
       "thumb": "moonlit/background/thumbs/night-valley.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -7945,7 +7945,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 98226
+      "bytes": 636038
     },
     {
       "id": "moonlit.background.fairy-court",
@@ -11291,8 +11291,8 @@
       "file": "autumn/foreground/modern-penthouse.webp",
       "thumb": "autumn/foreground/thumbs/modern-penthouse.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11317,7 +11317,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 244566
+      "bytes": 762548
     },
     {
       "id": "autumn.foreground.future-sky-lounge",
@@ -11341,8 +11341,8 @@
       "file": "autumn/foreground/future-sky-lounge.webp",
       "thumb": "autumn/foreground/thumbs/future-sky-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11367,7 +11367,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 263570
+      "bytes": 833042
     },
     {
       "id": "autumn.foreground.timber-great-room",
@@ -11454,8 +11454,8 @@
       "file": "autumn/foreground/oak-window-lounge.webp",
       "thumb": "autumn/foreground/thumbs/oak-window-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11480,7 +11480,7 @@
       },
       "variants": [],
       "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-      "bytes": 183974
+      "bytes": 797598
     },
     {
       "id": "autumn.foreground.brick-timber-corner-room",
@@ -11507,8 +11507,8 @@
       "file": "autumn/foreground/brick-timber-corner-room.webp",
       "thumb": "autumn/foreground/thumbs/brick-timber-corner-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11533,7 +11533,7 @@
       },
       "variants": [],
       "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
-      "bytes": 263994
+      "bytes": 924928
     },
     {
       "id": "autumn.foreground.modern-sectional",
@@ -12166,8 +12166,8 @@
       "file": "autumn/background/harvest-hollow.webp",
       "thumb": "autumn/background/thumbs/harvest-hollow.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -12202,7 +12202,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 232076
+      "bytes": 1361156
     },
     {
       "id": "autumn.background.fairy-court",
@@ -14984,8 +14984,8 @@
       "file": "winter/background/frozen-lake.webp",
       "thumb": "winter/background/thumbs/frozen-lake.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -15013,7 +15013,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 239646
+      "bytes": 1211336
     },
     {
       "id": "winter.middle.snow-pine",
@@ -15607,8 +15607,8 @@
       "file": "winter/foreground/modern-penthouse.webp",
       "thumb": "winter/foreground/thumbs/modern-penthouse.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -15633,7 +15633,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 248962
+      "bytes": 762548
     },
     {
       "id": "winter.foreground.future-sky-lounge",
@@ -15657,8 +15657,8 @@
       "file": "winter/foreground/future-sky-lounge.webp",
       "thumb": "winter/foreground/thumbs/future-sky-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -15683,7 +15683,7 @@
       },
       "variants": [],
       "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-      "bytes": 267120
+      "bytes": 833042
     },
     {
       "id": "winter.foreground.timber-great-room",
@@ -15770,8 +15770,8 @@
       "file": "winter/foreground/oak-window-lounge.webp",
       "thumb": "winter/foreground/thumbs/oak-window-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -15796,7 +15796,7 @@
       },
       "variants": [],
       "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-      "bytes": 186342
+      "bytes": 797598
     },
     {
       "id": "winter.foreground.brick-timber-corner-room",
@@ -15823,8 +15823,8 @@
       "file": "winter/foreground/brick-timber-corner-room.webp",
       "thumb": "winter/foreground/thumbs/brick-timber-corner-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -15849,7 +15849,7 @@
       },
       "variants": [],
       "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
-      "bytes": 275376
+      "bytes": 924928
     },
     {
       "id": "winter.foreground.modern-sectional",
