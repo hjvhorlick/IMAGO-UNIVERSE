@@ -2452,11 +2452,11 @@
         "fireplace"
       ],
       "origin": "painted",
-      "file": "enchanted/foreground/timber-great-room.webp",
-      "thumb": "enchanted/foreground/thumbs/timber-great-room.webp",
+      "file": "enchanted/foreground/2.7k/timber-great-room.webp",
+      "thumb": "enchanted/foreground/thumbs/2.7k-timber-great-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -2490,7 +2490,7 @@
       },
       "variants": [],
       "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-      "bytes": 198130
+      "bytes": 1083902
     },
     {
       "id": "enchanted.foreground.oak-window-lounge",
@@ -6917,11 +6917,11 @@
         "hearth"
       ],
       "origin": "graded",
-      "file": "moonlit/foreground/hearth-reading-room.webp",
-      "thumb": "moonlit/foreground/thumbs/hearth-reading-room.webp",
+      "file": "moonlit/foreground/2.7k/hearth-reading-room.webp",
+      "thumb": "moonlit/foreground/thumbs/2.7k-hearth-reading-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -6961,7 +6961,7 @@
       },
       "variants": [],
       "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 136192
+      "bytes": 1012264
     },
     {
       "id": "moonlit.foreground.window-seat-room",
@@ -6982,11 +6982,11 @@
         "hearth"
       ],
       "origin": "graded",
-      "file": "moonlit/foreground/window-seat-room.webp",
-      "thumb": "moonlit/foreground/thumbs/window-seat-room.webp",
+      "file": "moonlit/foreground/2.7k/window-seat-room.webp",
+      "thumb": "moonlit/foreground/thumbs/2.7k-window-seat-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -7026,7 +7026,7 @@
       },
       "variants": [],
       "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 166942
+      "bytes": 1050684
     },
     {
       "id": "moonlit.foreground.modern-penthouse",
@@ -7149,11 +7149,11 @@
         "fireplace"
       ],
       "origin": "graded",
-      "file": "moonlit/foreground/timber-great-room.webp",
-      "thumb": "moonlit/foreground/thumbs/timber-great-room.webp",
+      "file": "moonlit/foreground/2.7k/timber-great-room.webp",
+      "thumb": "moonlit/foreground/thumbs/2.7k-timber-great-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -7187,7 +7187,7 @@
       },
       "variants": [],
       "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-      "bytes": 134280
+      "bytes": 1023424
     },
     {
       "id": "moonlit.foreground.oak-window-lounge",
@@ -11158,11 +11158,11 @@
         "hearth"
       ],
       "origin": "graded",
-      "file": "autumn/foreground/hearth-reading-room.webp",
-      "thumb": "autumn/foreground/thumbs/hearth-reading-room.webp",
+      "file": "autumn/foreground/2.7k/hearth-reading-room.webp",
+      "thumb": "autumn/foreground/thumbs/2.7k-hearth-reading-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11202,7 +11202,7 @@
       },
       "variants": [],
       "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 220734
+      "bytes": 1144002
     },
     {
       "id": "autumn.foreground.window-seat-room",
@@ -11223,11 +11223,11 @@
         "hearth"
       ],
       "origin": "graded",
-      "file": "autumn/foreground/window-seat-room.webp",
-      "thumb": "autumn/foreground/thumbs/window-seat-room.webp",
+      "file": "autumn/foreground/2.7k/window-seat-room.webp",
+      "thumb": "autumn/foreground/thumbs/2.7k-window-seat-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11267,7 +11267,7 @@
       },
       "variants": [],
       "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 254640
+      "bytes": 1056296
     },
     {
       "id": "autumn.foreground.modern-penthouse",
@@ -11390,11 +11390,11 @@
         "fireplace"
       ],
       "origin": "graded",
-      "file": "autumn/foreground/timber-great-room.webp",
-      "thumb": "autumn/foreground/thumbs/timber-great-room.webp",
+      "file": "autumn/foreground/2.7k/timber-great-room.webp",
+      "thumb": "autumn/foreground/thumbs/2.7k-timber-great-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -11428,7 +11428,7 @@
       },
       "variants": [],
       "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-      "bytes": 195678
+      "bytes": 1284462
     },
     {
       "id": "autumn.foreground.oak-window-lounge",
@@ -15474,11 +15474,11 @@
         "hearth"
       ],
       "origin": "painted",
-      "file": "winter/foreground/hearth-reading-room.webp",
-      "thumb": "winter/foreground/thumbs/hearth-reading-room.webp",
+      "file": "winter/foreground/2.7k/hearth-reading-room.webp",
+      "thumb": "winter/foreground/thumbs/2.7k-hearth-reading-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -15518,7 +15518,7 @@
       },
       "variants": [],
       "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 222184
+      "bytes": 1086920
     },
     {
       "id": "winter.foreground.window-seat-room",
@@ -15539,11 +15539,11 @@
         "hearth"
       ],
       "origin": "painted",
-      "file": "winter/foreground/window-seat-room.webp",
-      "thumb": "winter/foreground/thumbs/window-seat-room.webp",
+      "file": "winter/foreground/2.7k/window-seat-room.webp",
+      "thumb": "winter/foreground/thumbs/2.7k-window-seat-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
@@ -15583,7 +15583,7 @@
       },
       "variants": [],
       "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 260442
+      "bytes": 968292
     },
     {
       "id": "winter.foreground.modern-penthouse",
@@ -15744,7 +15744,7 @@
       },
       "variants": [],
       "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window. Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
-      "bytes": 902098
+      "bytes": 1204706
     },
     {
       "id": "winter.foreground.oak-window-lounge",
