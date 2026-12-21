@@ -135,8 +135,8 @@
       "file": "enchanted/background/celestial-observatory.webp",
       "thumb": "enchanted/background/thumbs/celestial-observatory.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -164,7 +164,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 175978
+      "bytes": 841614
     },
     {
       "id": "enchanted.middle.celestial-arch",
@@ -290,8 +290,8 @@
       "file": "enchanted/background/mythic-waterside.webp",
       "thumb": "enchanted/background/thumbs/mythic-waterside.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0,
       "groundContact": 1.0,
@@ -327,7 +327,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 141798
+      "bytes": 973670
     },
     {
       "id": "enchanted.middle.lantern-bridge",
@@ -456,8 +456,8 @@
       "file": "enchanted/background/lotus-sanctuary.webp",
       "thumb": "enchanted/background/thumbs/lotus-sanctuary.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0,
       "groundContact": 1.0,
@@ -493,7 +493,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 127454
+      "bytes": 1000790
     },
     {
       "id": "enchanted.middle.lotus-pavilion",
@@ -3219,8 +3219,8 @@
       "file": "enchanted/background/crystal-highlands.webp",
       "thumb": "enchanted/background/thumbs/crystal-highlands.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -3249,7 +3249,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 114628
+      "bytes": 796132
     },
     {
       "id": "enchanted.background.forest-hollow",
@@ -3270,8 +3270,8 @@
       "file": "enchanted/background/forest-hollow.webp",
       "thumb": "enchanted/background/thumbs/forest-hollow.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -3306,7 +3306,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 214486
+      "bytes": 1081536
     },
     {
       "id": "enchanted.background.fairy-court",
@@ -3384,8 +3384,8 @@
       "file": "enchanted/background/norse-worldtree.webp",
       "thumb": "enchanted/background/thumbs/norse-worldtree.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -3414,7 +3414,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 111520
+      "bytes": 731686
     },
     {
       "id": "enchanted.background.chinese-mist-mountains",
@@ -7969,8 +7969,8 @@
       "file": "moonlit/background/fairy-court.webp",
       "thumb": "moonlit/background/thumbs/fairy-court.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -8005,7 +8005,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 161264
+      "bytes": 876032
     },
     {
       "id": "moonlit.background.norse-worldtree",
@@ -8028,8 +8028,8 @@
       "file": "moonlit/background/norse-worldtree.webp",
       "thumb": "moonlit/background/thumbs/norse-worldtree.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -8057,7 +8057,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 69626
+      "bytes": 928458
     },
     {
       "id": "moonlit.background.chinese-mist-mountains",
@@ -8081,8 +8081,8 @@
       "file": "moonlit/background/chinese-mist-mountains.webp",
       "thumb": "moonlit/background/thumbs/chinese-mist-mountains.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -8110,7 +8110,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 122244
+      "bytes": 667040
     },
     {
       "id": "moonlit.background.japanese-moon-garden",
@@ -8134,8 +8134,8 @@
       "file": "moonlit/background/japanese-moon-garden.webp",
       "thumb": "moonlit/background/thumbs/japanese-moon-garden.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
@@ -8163,7 +8163,7 @@
       },
       "variants": [],
       "notes": "",
-      "bytes": 129204
+      "bytes": 886966
     },
     {
       "id": "moonlit.middle.silver-oak",
