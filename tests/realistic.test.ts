@@ -141,7 +141,13 @@ describe('photographic rooms', () => {
         }
       }
       expect(total, `${id} hearth region is off the plate`).toBeGreaterThan(0);
-      expect(flame / total, `${id} fire would animate the wrong pixels`).toBeGreaterThan(0.02);
+      // The upgraded Japanese room and pavilion now use unlit fireboxes; their
+      // animation is intentionally procedural. The legacy rooms retain painted flames.
+      if (!['japanese-modern-room', 'glass-pavilion-lounge'].includes(id)) {
+        expect(flame / total, `${id} fire would animate the wrong pixels`).toBeGreaterThan(0.02);
+      } else {
+        expect(flame / total, `${id} unlit firebox must not contain a false static flame`).toBeLessThan(0.02);
+      }
     }
   });
 

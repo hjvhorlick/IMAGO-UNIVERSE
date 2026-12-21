@@ -2225,16 +2225,16 @@
         "living room",
         "hearth"
       ],
-      "origin": "painted",
-      "file": "enchanted/foreground/hearth-reading-room.webp",
-      "thumb": "enchanted/foreground/thumbs/hearth-reading-room.webp",
+      "origin": "imported",
+      "file": "enchanted/foreground/2.7k/hearth-reading-room.webp",
+      "thumb": "enchanted/foreground/thumbs/2.7k-hearth-reading-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#503010",
@@ -2269,8 +2269,8 @@
         "autoplay": true
       },
       "variants": [],
-      "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 222184
+      "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically. Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 897688
     },
     {
       "id": "enchanted.foreground.window-seat-room",
@@ -2290,16 +2290,16 @@
         "living room",
         "hearth"
       ],
-      "origin": "painted",
-      "file": "enchanted/foreground/window-seat-room.webp",
-      "thumb": "enchanted/foreground/thumbs/window-seat-room.webp",
+      "origin": "imported",
+      "file": "enchanted/foreground/2.7k/window-seat-room.webp",
+      "thumb": "enchanted/foreground/thumbs/2.7k-window-seat-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#503010",
@@ -2320,22 +2320,16 @@
       "rig": {
         "type": "window-overlay",
         "region": [
-          0.755,
-          0.515,
-          0.1,
-          0.19
-        ],
-        "steamRegion": [
-          0.64,
-          0.77,
-          0.045,
-          0.16
+          0.16,
+          0.55,
+          0.13,
+          0.17
         ],
         "autoplay": true
       },
       "variants": [],
-      "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-      "bytes": 260442
+      "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically. Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 1021736
     },
     {
       "id": "enchanted.foreground.modern-penthouse",
@@ -3170,16 +3164,16 @@
         "background",
         "vista"
       ],
-      "origin": "painted",
-      "file": "enchanted/background/enchanted-lake.webp",
-      "thumb": "enchanted/background/thumbs/enchanted-lake.webp",
+      "origin": "imported",
+      "file": "enchanted/background/2.7k/enchanted-lake.webp",
+      "thumb": "enchanted/background/thumbs/2.7k-enchanted-lake.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#d0d0b0",
@@ -3203,8 +3197,8 @@
         "type": "background"
       },
       "variants": [],
-      "notes": "",
-      "bytes": 172012
+      "notes": "Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 788998
     },
     {
       "id": "enchanted.background.crystal-highlands",
@@ -3437,16 +3431,16 @@
         "background",
         "vista"
       ],
-      "origin": "painted",
-      "file": "enchanted/background/chinese-mist-mountains.webp",
-      "thumb": "enchanted/background/thumbs/chinese-mist-mountains.webp",
+      "origin": "imported",
+      "file": "enchanted/background/2.7k/chinese-mist-mountains.webp",
+      "thumb": "enchanted/background/thumbs/2.7k-chinese-mist-mountains.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#305030",
@@ -3470,8 +3464,8 @@
         "type": "background"
       },
       "variants": [],
-      "notes": "",
-      "bytes": 210280
+      "notes": "Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 810942
     },
     {
       "id": "enchanted.background.japanese-moon-garden",
@@ -7867,16 +7861,16 @@
         "moon",
         "night"
       ],
-      "origin": "painted",
-      "file": "moonlit/background/moonlit-glade.webp",
-      "thumb": "moonlit/background/thumbs/moonlit-glade.webp",
+      "origin": "imported",
+      "file": "moonlit/background/2.7k/moonlit-glade.webp",
+      "thumb": "moonlit/background/thumbs/2.7k-moonlit-glade.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#103030",
@@ -7900,8 +7894,8 @@
         "type": "background"
       },
       "variants": [],
-      "notes": "",
-      "bytes": 112960
+      "notes": "Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 686290
     },
     {
       "id": "moonlit.background.night-valley",
@@ -12110,16 +12104,16 @@
         "vista",
         "river"
       ],
-      "origin": "painted",
-      "file": "autumn/background/autumn-river.webp",
-      "thumb": "autumn/background/thumbs/autumn-river.webp",
+      "origin": "imported",
+      "file": "autumn/background/2.7k/autumn-river.webp",
+      "thumb": "autumn/background/thumbs/2.7k-autumn-river.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#f0d090",
@@ -12149,8 +12143,8 @@
         ]
       },
       "variants": [],
-      "notes": "",
-      "bytes": 181756
+      "notes": "Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 981074
     },
     {
       "id": "autumn.background.harvest-hollow",
@@ -14099,16 +14093,16 @@
         "window",
         "photoreal"
       ],
-      "origin": "painted",
-      "file": "realistic/foreground/japanese-modern-room.webp",
-      "thumb": "realistic/foreground/thumbs/japanese-modern-room.webp",
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/japanese-modern-room.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-japanese-modern-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#303030",
@@ -14129,15 +14123,15 @@
       "rig": {
         "type": "window-overlay",
         "region": [
-          0.825,
-          0.415,
-          0.135,
-          0.255
+          0.405,
+          0.49,
+          0.075,
+          0.07
         ]
       },
       "variants": [],
-      "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional.",
-      "bytes": 332192
+      "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional. Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 689690
     },
     {
       "id": "realistic.foreground.glass-pavilion-lounge",
@@ -14161,16 +14155,16 @@
         "window",
         "photoreal"
       ],
-      "origin": "painted",
-      "file": "realistic/foreground/glass-pavilion-lounge.webp",
-      "thumb": "realistic/foreground/thumbs/glass-pavilion-lounge.webp",
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/glass-pavilion-lounge.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-glass-pavilion-lounge.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#503030",
@@ -14191,15 +14185,15 @@
       "rig": {
         "type": "window-overlay",
         "region": [
-          0.615,
-          0.605,
-          0.08,
-          0.18
+          0.095,
+          0.59,
+          0.085,
+          0.15
         ]
       },
       "variants": [],
-      "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional.",
-      "bytes": 407528
+      "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional. Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 729260
     },
     {
       "id": "realistic.foreground.woodstone-lounge",
@@ -14934,16 +14928,16 @@
         "snow",
         "valley"
       ],
-      "origin": "painted",
-      "file": "winter/background/frostfall-valley.webp",
-      "thumb": "winter/background/thumbs/frostfall-valley.webp",
+      "origin": "imported",
+      "file": "winter/background/2.7k/frostfall-valley.webp",
+      "thumb": "winter/background/thumbs/2.7k-frostfall-valley.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": false,
       "depth": 0.0,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#7090b0",
@@ -14966,8 +14960,8 @@
         "type": "background"
       },
       "variants": [],
-      "notes": "",
-      "bytes": 303524
+      "notes": "Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 876778
     },
     {
       "id": "winter.background.frozen-lake",
@@ -15711,16 +15705,16 @@
         "window",
         "fireplace"
       ],
-      "origin": "painted",
-      "file": "winter/foreground/timber-great-room.webp",
-      "thumb": "winter/foreground/thumbs/timber-great-room.webp",
+      "origin": "imported",
+      "file": "winter/foreground/2.7k/timber-great-room.webp",
+      "thumb": "winter/foreground/thumbs/2.7k-timber-great-room.webp",
       "format": "image/webp",
-      "width": 1376,
-      "height": 768,
+      "width": 2720,
+      "height": 1530,
       "alpha": true,
       "depth": 0.98,
       "groundContact": 1.0,
-      "perspective": "eye-level",
+      "perspective": "elevated-50",
       "lighting": "upper-left",
       "palette": [
         "#b0b0b0",
@@ -15741,16 +15735,16 @@
       "rig": {
         "type": "window-overlay",
         "region": [
-          0.082,
-          0.68,
-          0.07,
-          0.1
+          0.28,
+          0.61,
+          0.11,
+          0.12
         ],
         "autoplay": true
       },
       "variants": [],
-      "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-      "bytes": 198130
+      "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window. Replaced legacy 1376×768 plate with native 2720×1530 elevated-view master.",
+      "bytes": 902098
     },
     {
       "id": "winter.foreground.oak-window-lounge",
