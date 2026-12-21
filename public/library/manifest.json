@@ -21850,6 +21850,567 @@
       "variants": [],
       "notes": "Native 2720×1530 stone meditation garden viewed from an elevated 45–60° oblique camera.",
       "bytes": 1640938
+    },
+    {
+      "id": "realistic.foreground.elevated-tea-house-overlay",
+      "name": "Elevated Tea House Room",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "tea-house",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "tea-house",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "tea",
+        "house",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-tea-house-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-tea-house-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Elevated oblique room view with keyed shoji window openings.",
+      "bytes": 724714
+    },
+    {
+      "id": "realistic.foreground.elevated-mountain-retreat-overlay",
+      "name": "Elevated Mountain Retreat Room",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "mountain",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "mountain",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "retreat",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-mountain-retreat-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-mountain-retreat-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Stone retreat interior seen from above with genuine transparent window openings.",
+      "bytes": 902268
+    },
+    {
+      "id": "realistic.foreground.elevated-greenhouse-room-overlay",
+      "name": "Elevated Glasshouse Interior",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "greenhouse",
+        "glass",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "greenhouse",
+        "glass",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "room",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-greenhouse-room-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-greenhouse-room-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Elevated conservatory room with glazing openings keyed transparent.",
+      "bytes": 1429772
+    },
+    {
+      "id": "realistic.foreground.elevated-cushion-floor-prop",
+      "name": "Elevated Woven Floor Cushions",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "cushions",
+        "woven",
+        "photoreal"
+      ],
+      "tags": [
+        "cushions",
+        "woven",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "cushion",
+        "floor",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-cushion-floor-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-cushion-floor-prop.webp",
+      "format": "image/webp",
+      "width": 2092,
+      "height": 1279,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Pair of cushions seen from above, resting on a receding floor plane.",
+      "bytes": 576944
+    },
+    {
+      "id": "realistic.foreground.elevated-incense-burner-prop",
+      "name": "Elevated Bronze Incense Burner",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "incense",
+        "bronze",
+        "photoreal"
+      ],
+      "tags": [
+        "incense",
+        "bronze",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "burner",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-incense-burner-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-incense-burner-prop.webp",
+      "format": "image/webp",
+      "width": 1208,
+      "height": 1072,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Ground-resting incense burner and sticks composed from an elevated oblique view.",
+      "bytes": 166924
+    },
+    {
+      "id": "realistic.foreground.elevated-stone-lantern-prop",
+      "name": "Elevated Stone Garden Lantern",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Garden",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "stone",
+        "lantern",
+        "photoreal"
+      ],
+      "tags": [
+        "stone",
+        "lantern",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-stone-lantern-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-lantern-prop.webp",
+      "format": "image/webp",
+      "width": 1114,
+      "height": 1392,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Grounded garden lantern with top cap visible from elevated oblique view.",
+      "bytes": 284212
+    },
+    {
+      "id": "realistic.middle.raccoon-elevated-forest",
+      "name": "Elevated Forest Raccoon",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "raccoon",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "raccoon",
+        "forest",
+        "photoreal",
+        "elevated-45-60",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/raccoon-elevated-forest.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-raccoon-elevated-forest.webp",
+      "format": "image/webp",
+      "width": 1953,
+      "height": 1196,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Walking raccoon viewed from an elevated oblique angle; forest-floor patch retained.",
+      "bytes": 584626
+    },
+    {
+      "id": "realistic.middle.crane-elevated-wetland",
+      "name": "Elevated Wetland Heron",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "heron",
+        "wetland",
+        "photoreal"
+      ],
+      "tags": [
+        "heron",
+        "wetland",
+        "photoreal",
+        "elevated-45-60",
+        "crane",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/crane-elevated-wetland.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-crane-elevated-wetland.webp",
+      "format": "image/webp",
+      "width": 1293,
+      "height": 1161,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Grey heron in an elevated view with its small water-contact patch retained.",
+      "bytes": 251010
+    },
+    {
+      "id": "realistic.background.elevated-bamboo-courtyard-world",
+      "name": "Elevated Bamboo Courtyard",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "bamboo",
+        "courtyard",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-45-60",
+        "bamboo",
+        "courtyard",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-bamboo-courtyard-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-bamboo-courtyard-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 photographic bamboo courtyard from elevated oblique view.",
+      "bytes": 1480898
+    },
+    {
+      "id": "realistic.background.elevated-alpine-pond-world",
+      "name": "Elevated Alpine Pond Sanctuary",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "alpine",
+        "pond",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-45-60",
+        "alpine",
+        "pond",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-alpine-pond-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-alpine-pond-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 mountain pond scene composed from elevated oblique camera.",
+      "bytes": 1798432
     }
   ]
 }

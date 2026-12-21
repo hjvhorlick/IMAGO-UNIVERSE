@@ -136,6 +136,16 @@ fairy tale, meditation/celestial, and Mythic Zodiac. They are **artistic interpr
 of cultural authenticity**. A layered lounge-window foreground overlay lets any current composition
 show through a large transparent window opening.
 
+## Camera and perspective standard
+
+Scene art is composed for an elevated oblique camera, approximately 45–60° downward. Rooms and
+window overlays must share the world’s elevated viewpoint and use real transparent window openings.
+Ground-resting props should show their top surfaces and sit naturally on a receding ground plane;
+animals should be viewed from above rather than as straight-on portraits. Do not label front-facing or
+eye-level artwork as compliant with this standard. New photographic masters should use native 2720×1530
+16:9 plates where the subject calls for a full-frame image; transparent cutouts retain native source
+detail and must not be upscaled as a substitute for detail.
+
 ## Metadata
 
 Every asset carries: `id`, `name`, `style`, `layer`, `category`, `themes`, `tags`, `origin`, `file`,
