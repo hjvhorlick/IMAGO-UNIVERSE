@@ -22411,6 +22411,573 @@
       "variants": [],
       "notes": "Native 2720×1530 mountain pond scene composed from elevated oblique camera.",
       "bytes": 1798432
+    },
+    {
+      "id": "realistic.foreground.elevated-rustic-cabin-overlay",
+      "name": "Elevated Rustic Cabin Room",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "cabin",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "cabin",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "rustic",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-rustic-cabin-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-rustic-cabin-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Elevated oblique timber cabin room with transparent window openings.",
+      "bytes": 914800
+    },
+    {
+      "id": "realistic.foreground.elevated-coastal-cottage-overlay",
+      "name": "Elevated Coastal Cottage Room",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "coastal",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "coastal",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "cottage",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-coastal-cottage-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-coastal-cottage-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Bright coastal room viewed from above, with genuine keyed window openings.",
+      "bytes": 734062
+    },
+    {
+      "id": "realistic.foreground.elevated-studio-loft-overlay",
+      "name": "Elevated Artist Studio Loft",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "interiors",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "interior",
+        "studio",
+        "photoreal"
+      ],
+      "tags": [
+        "interior",
+        "studio",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "loft",
+        "overlay",
+        "window"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-studio-loft-overlay.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-studio-loft-overlay.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "window-overlay"
+      },
+      "variants": [],
+      "notes": "Artist loft from an elevated camera with keyed window openings.",
+      "bytes": 872450
+    },
+    {
+      "id": "realistic.foreground.elevated-terra-cotta-pot-prop",
+      "name": "Elevated Terracotta Herb Planter",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Garden",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "planter",
+        "terracotta",
+        "herb",
+        "photoreal"
+      ],
+      "tags": [
+        "planter",
+        "terracotta",
+        "herb",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "terra",
+        "cotta",
+        "pot",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-terra-cotta-pot-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-terra-cotta-pot-prop.webp",
+      "format": "image/webp",
+      "width": 1021,
+      "height": 1224,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Grounded herb planter seen from an elevated oblique camera.",
+      "bytes": 207092
+    },
+    {
+      "id": "realistic.foreground.elevated-water-bowl-prop",
+      "name": "Elevated Ceramic Water Bowl",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "ceramic",
+        "water-bowl",
+        "petals",
+        "photoreal"
+      ],
+      "tags": [
+        "ceramic",
+        "water-bowl",
+        "petals",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "water",
+        "bowl",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-water-bowl-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-water-bowl-prop.webp",
+      "format": "image/webp",
+      "width": 2717,
+      "height": 1262,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Flower-petal water bowl on a cropped oval floor-plane patch, seen obliquely from above.",
+      "bytes": 319782
+    },
+    {
+      "id": "realistic.foreground.elevated-folded-blanket-prop",
+      "name": "Elevated Folded Wool Blanket",
+      "style": "realistic",
+      "layer": "foreground",
+      "category": "Meditation",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "blanket",
+        "wool",
+        "photoreal"
+      ],
+      "tags": [
+        "blanket",
+        "wool",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "folded",
+        "prop"
+      ],
+      "origin": "imported",
+      "file": "realistic/foreground/2.7k/elevated-folded-blanket-prop.webp",
+      "thumb": "realistic/foreground/thumbs/2.7k-elevated-folded-blanket-prop.webp",
+      "format": "image/webp",
+      "width": 2096,
+      "height": 1318,
+      "alpha": true,
+      "depth": 0.94,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#b0d0d0",
+        "#90b0d0",
+        "#707070",
+        "#707050",
+        "#909090"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "prop"
+      },
+      "variants": [],
+      "notes": "Folded wool textile resting on a receding floor plane, viewed from above.",
+      "bytes": 529070
+    },
+    {
+      "id": "realistic.middle.otter-elevated-riverbank",
+      "name": "Elevated River Otter",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "otter",
+        "river",
+        "photoreal"
+      ],
+      "tags": [
+        "otter",
+        "river",
+        "photoreal",
+        "elevated-45-60",
+        "elevated",
+        "riverbank"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/otter-elevated-riverbank.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-otter-elevated-riverbank.webp",
+      "format": "image/webp",
+      "width": 1973,
+      "height": 990,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Full-body otter cutout viewed from above with paws visible and no background patch.",
+      "bytes": 271158
+    },
+    {
+      "id": "realistic.middle.red-panda-elevated-forest",
+      "name": "Elevated Red Panda",
+      "style": "realistic",
+      "layer": "middle",
+      "category": "Wildlife",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "red-panda",
+        "forest",
+        "photoreal"
+      ],
+      "tags": [
+        "red-panda",
+        "forest",
+        "photoreal",
+        "elevated-45-60",
+        "red",
+        "panda",
+        "elevated"
+      ],
+      "origin": "imported",
+      "file": "realistic/middle/2.7k/red-panda-elevated-forest.webp",
+      "thumb": "realistic/middle/thumbs/2.7k-red-panda-elevated-forest.webp",
+      "format": "image/webp",
+      "width": 1821,
+      "height": 1252,
+      "alpha": true,
+      "depth": 0.56,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#b09070"
+      ],
+      "defaultScale": 0.46,
+      "placement": {
+        "grounded": true,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [],
+      "rig": {
+        "type": "wildlife"
+      },
+      "variants": [],
+      "notes": "Full-body red panda cutout from elevated three-quarter camera, no ground patch.",
+      "bytes": 335426
+    },
+    {
+      "id": "realistic.background.elevated-rain-garden-world",
+      "name": "Elevated Rain Garden",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "rain-garden",
+        "pavilion",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-45-60",
+        "rain-garden",
+        "pavilion",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-rain-garden-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-rain-garden-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 rain garden background composed from an elevated 45–60° oblique view.",
+      "bytes": 1540638
+    },
+    {
+      "id": "realistic.background.elevated-desert-courtyard-world",
+      "name": "Elevated Desert Courtyard",
+      "style": "realistic",
+      "layer": "background",
+      "category": "worlds",
+      "themes": [
+        "photoreal",
+        "elevated-view",
+        "desert",
+        "courtyard",
+        "photoreal"
+      ],
+      "tags": [
+        "background",
+        "elevated-45-60",
+        "desert",
+        "courtyard",
+        "photoreal"
+      ],
+      "origin": "imported",
+      "file": "realistic/background/elevated-desert-courtyard-world.webp",
+      "thumb": "realistic/background/thumbs/elevated-desert-courtyard-world.webp",
+      "format": "image/webp",
+      "width": 2720,
+      "height": 1530,
+      "alpha": false,
+      "depth": 0.0,
+      "groundContact": 1.0,
+      "perspective": "elevated-45-60",
+      "lighting": "upper-left",
+      "palette": [
+        "#101010",
+        "#90b0d0",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "defaultScale": 1.0,
+      "placement": {
+        "grounded": false,
+        "minDepth": 0.15,
+        "maxDepth": 0.9
+      },
+      "animations": [
+        "water-shimmer",
+        "sparkle",
+        "cloud-drift",
+        "parallax"
+      ],
+      "rig": {
+        "type": "background",
+        "region": [
+          0,
+          0.4,
+          1,
+          0.6
+        ]
+      },
+      "variants": [],
+      "notes": "Native 2720×1530 desert courtyard background with a receding ground plane.",
+      "bytes": 1153312
     }
   ]
 }
