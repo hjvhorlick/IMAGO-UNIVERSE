@@ -174,14 +174,14 @@ describe('output dimensions', () => {
     }
   });
 
-  it('produces exact 3840x2160 UHD for a 16:9 4K export', () => {
+  it('produces exact 2720x1530 2.7K for the 16:9 master export', () => {
     const scene = createScene('enchanted', 'x', '16:9');
-    expect(dimensionsFor(scene, 2160)).toEqual({ width: 3840, height: 2160 });
+    expect(dimensionsFor(scene, 1530)).toEqual({ width: 2720, height: 1530 });
   });
 
-  it('keeps 4K inside the documented safe pixel budget', () => {
+  it('keeps the 2.7K master inside the documented safe pixel budget', () => {
     const scene = createScene('enchanted', 'x', '16:9');
-    const d = dimensionsFor(scene, 2160);
+    const d = dimensionsFor(scene, 1530);
     expect(d.width * d.height).toBeLessThanOrEqual(MAX_VIDEO_PIXELS);
   });
 });

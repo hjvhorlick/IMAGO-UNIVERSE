@@ -584,11 +584,12 @@ describe('background water regions', () => {
       const y0 = Math.max(0, Math.floor((top + ry * node.height) * scale));
       const y1 = Math.min(H, Math.ceil((top + (ry + rh) * node.height) * scale));
 
-      // Outside the water nothing may move. A +/-1 rounding difference on the
-      // antialiased boundary row is unavoidable; anything larger is real motion.
+      // Outside the water nothing may move. Include one guard row on either
+      // side because nearest-neighbour sampling shifts the rasterized region
+      // edge by a pixel at fractional transforms; beyond that guard, motion is a bug.
       let outside = 0, maxOutside = 0;
       for (let y = 0; y < H; y++) {
-        if (y >= y0 && y < y1) continue;
+        if (y >= y0 - 1 && y < y1 + 1) continue;
         for (let x = 0; x < W * 4; x++) {
           const d = Math.abs(a[y * W * 4 + x] - b[y * W * 4 + x]);
           if (d > maxOutside) maxOutside = d;

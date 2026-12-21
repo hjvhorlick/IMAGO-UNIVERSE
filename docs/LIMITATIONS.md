@@ -96,14 +96,7 @@ browsers fall back to MediaRecorder, which produces WebM, cannot guarantee frame
 cannot tile encoded samples — so long exports there are slow and the loop is only as seamless as the
 scene's own periodicity. The export dialog reports which path will be used.
 
-**4K raster output is available; 4K fidelity and hardware encoding are not yet field-verified.**
-The 3840×2160 UHD raster is within the current 12 MP guard. Quality presets now scale target H.264
-bitrate with pixel rate and frame rate (up to 120 Mbps), and the bitrate remains manually adjustable.
-This improves the encoding target; it does not create source detail. Raster artwork may be upscaled,
-and the result depends on the exact browser, OS, GPU/driver, encoder profile, bitrate control and
-player. `VideoEncoder.isConfigSupported()` is a preflight signal, not proof of sustained throughput
-or a guarantee of hardware acceleration. Real 4K30/60 file creation, metadata, playback and visual
-inspection remain release gates; see [DEVELOPMENT_ROADMAP.md](DEVELOPMENT_ROADMAP.md).
+**2.7K master output is the app's sole still/video export target.** At 16:9 it is 2720×1530 (4.16 MP), within the current 12 MP video guard. Quality presets scale target H.264 bitrate with pixel rate and frame rate, and the bitrate remains manually adjustable. This improves the encoding target; it does not create source detail. The renderer disables Canvas2D image smoothing and rejects a still/video export if any visible raster layer would need enlargement; vector/procedural effects are drawn directly at output resolution. Existing library art is mostly below 2.7K and will therefore block many scene exports until replaced with sufficiently detailed originals. `VideoEncoder.isConfigSupported()` is a preflight signal, not proof of sustained throughput or a guarantee of hardware acceleration. Real 2.7K file creation, metadata, playback and visual inspection remain release gates; see [DEVELOPMENT_ROADMAP.md](DEVELOPMENT_ROADMAP.md).
 
 **Performance figures are from a native canvas, not a browser.** ~24 ms/frame at 1280×720 on 2 vCPUs
 in `render_check`. Browser performance with GPU-accelerated Canvas2D will differ, probably

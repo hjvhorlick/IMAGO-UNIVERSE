@@ -193,6 +193,7 @@ export function acquireScratch(w: number, h: number): Scratch {
       ? new OffscreenCanvas(W, H)
       : Object.assign(document.createElement('canvas'), { width: W, height: H });
     const ctx = canvas.getContext('2d') as CanvasRenderingContext2D;
+    ctx.imageSmoothingEnabled = false;
     s = { canvas, ctx, w: W, h: H, busy: false };
     pool.push(s);
   }
@@ -208,6 +209,7 @@ export function acquireScratch(w: number, h: number): Scratch {
   s.ctx.globalAlpha = 1;
   s.ctx.globalCompositeOperation = 'source-over';
   s.ctx.filter = 'none';
+  s.ctx.imageSmoothingEnabled = false;
   return s;
 }
 

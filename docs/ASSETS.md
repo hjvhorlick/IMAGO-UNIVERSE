@@ -50,6 +50,31 @@ The autumn grade is **foliage-aware**: it detects green-dominant and yellow-gree
 only those toward amber, so the stone bridge stays stone and bark stays bark. A flat warm multiply
 would read as a colour cast rather than a season.
 
+## Camera angle and overlay rule
+
+**Use an elevated oblique camera for scene artwork: pitch the view down about 45–60° from horizontal.**
+The scene is not viewed straight-on. Keep the same elevated camera convention across backgrounds,
+room overlays, animals, furniture and loose props so layers look like they occupy one ground plane.
+
+- Ground-resting subjects (for example rugs, mats, bead strands, furniture, plants and animals) must
+  show their top surfaces plus enough side/ground contact to read naturally from above. A carpet or
+  rosary should lie on the ground plane and recede away from the viewer, not be presented flat-on as
+  a front-facing product diagram.
+- Standing animals and people must show the elevated view of their backs/upper surfaces and believable
+  contact with the ground; avoid straight-on portraits or a flat studio cutout pose unless the asset is
+  intentionally a portrait.
+- Backgrounds and room interiors must share the same elevated viewpoint. Room overlays remain
+  full-frame foreground art with truly transparent window openings; the outside scene visible through
+  each opening must sit at a compatible horizon and perspective. Do not bake an outdoor view into a
+  window opening, and do not use an eye-level room view against an elevated world.
+- `perspective` metadata describes the actual source camera. Do not copy `eye-level` from a template
+  onto new artwork. Record elevated 45–60° views as `elevated-45-60` and visually check the layer
+  match before registering the asset.
+
+**Legacy-art note:** the current room overlays are tagged `eye-level`; they do not satisfy this
+standard and should be reworked before being treated as angle-matched overlays. Some existing ground
+props are also front-facing; do not call them compliant just because their alpha edges are clean.
+
 ## Inventory
 
 **Backgrounds (28)** — The 7 base Enchanted, Moonlit and Autumn vistas, plus Fairy Court Glade,
@@ -110,6 +135,16 @@ Eight theme presets include Norse, Greek, Chinese-inspired fantasy, Japanese moo
 fairy tale, meditation/celestial, and Mythic Zodiac. They are **artistic interpretations, not claims
 of cultural authenticity**. A layered lounge-window foreground overlay lets any current composition
 show through a large transparent window opening.
+
+## Camera and perspective standard
+
+Scene art is composed for an elevated oblique camera, approximately 45–60° downward, with new batch art targeting about 50° (a little lower than the earlier 55° center). Rooms and
+window overlays must share the world’s elevated viewpoint and use real transparent window openings.
+Avoid overly steep, near-overhead framing; the lower 50° target should retain more side and depth cues while staying clearly elevated. Ground-resting props should show their top surfaces and sit naturally on a receding ground plane;
+animals should be viewed from above rather than as straight-on portraits. Do not label front-facing or
+eye-level artwork as compliant with this standard. New photographic masters should use native 2720×1530
+16:9 plates where the subject calls for a full-frame image; transparent cutouts retain native source
+detail and must not be upscaled as a substitute for detail.
 
 ## Metadata
 

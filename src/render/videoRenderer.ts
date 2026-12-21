@@ -34,6 +34,7 @@ import type { AssetLibrary } from '../assets/library';
 import type { Compositor } from './compositor';
 import type { ImageCache } from './imageCache';
 import { LoopManager } from '../animation/loopManager';
+import { assertNativeRasterResolution } from './pixelFidelity';
 
 export interface VideoOptions {
   width: number;
@@ -317,6 +318,7 @@ export class VideoRenderer {
     if (opts.width * opts.height > MAX_VIDEO_PIXELS) {
       throw new Error(`${opts.width}x${opts.height} is beyond this device's safe encoding limit. Try 1080p.`);
     }
+    assertNativeRasterResolution(scene, this.library, opts.width, opts.height);
     const caps = await detectCapabilities(opts.width, opts.height, opts.fps, opts.bitrate);
     const useWebCodecs = opts.format === 'mp4' && caps.h264 && !!caps.h264Config;
 

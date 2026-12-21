@@ -279,7 +279,7 @@ export const DEFAULT_LIGHTING: Lighting = {
 };
 
 export const DEFAULT_EXPORT: ExportSettings = {
-  format: 'mp4', resolution: 1080, fps: 30, duration: 60,
+  format: 'mp4', resolution: 1530, fps: 30, duration: 60,
   bitrate: 8_000_000, quality: 'standard', stillFormat: 'png', stillQuality: 0.92,
 };
 

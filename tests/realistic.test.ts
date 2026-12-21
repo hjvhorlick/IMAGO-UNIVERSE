@@ -54,7 +54,7 @@ describe('the ultra-realistic Clearwater look', () => {
     for (const key of PLATES) {
       const meta = lib.get(`realistic.${key}`)!;
       expect(meta, `realistic.${key}`).toBeDefined();
-      expect(meta.origin, `${key} must be photographed, not graded`).toBe('painted');
+      expect(['painted', 'imported'], `${key} must be photographic, not palette-graded`).toContain(meta.origin);
       expect(meta.themes).toContain('photoreal');
     }
   });
@@ -141,7 +141,13 @@ describe('photographic rooms', () => {
         }
       }
       expect(total, `${id} hearth region is off the plate`).toBeGreaterThan(0);
-      expect(flame / total, `${id} fire would animate the wrong pixels`).toBeGreaterThan(0.02);
+      // The upgraded Japanese room and pavilion now use unlit fireboxes; their
+      // animation is intentionally procedural. The legacy rooms retain painted flames.
+      if (!['japanese-modern-room', 'glass-pavilion-lounge'].includes(id)) {
+        expect(flame / total, `${id} fire would animate the wrong pixels`).toBeGreaterThan(0.02);
+      } else {
+        expect(flame / total, `${id} unlit firebox must not contain a false static flame`).toBeLessThan(0.02);
+      }
     }
   });
 

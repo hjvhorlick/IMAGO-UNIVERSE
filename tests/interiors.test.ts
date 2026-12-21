@@ -207,9 +207,9 @@ describe('indoor views and living details', () => {
   it('reveals the composed background through each new room window', async () => {
     const lib = library();
     for (const [id, px, py] of [
-      ['hearth-reading-room', 0.61, 0.40], ['window-seat-room', 0.30, 0.35],
-      ['modern-penthouse', 0.50, 0.40], ['future-sky-lounge', 0.50, 0.40],
-      ['timber-great-room', 0.50, 0.40], ['oak-window-lounge', 0.50, 0.40],
+      ['hearth-reading-room', 0.50, 0.28], ['window-seat-room', 0.65, 0.24],
+      ['modern-penthouse', 0.50, 0.40], ['future-sky-lounge', 0.66, 0.30],
+      ['timber-great-room', 0.50, 0.40], ['oak-window-lounge', 0.23, 0.35],
       ['brick-timber-corner-room', 0.27, 0.43], ['brick-timber-corner-room', 0.66, 0.43],
     ] as const) {
       const bg = lib.get('enchanted.background.enchanted-lake')!;

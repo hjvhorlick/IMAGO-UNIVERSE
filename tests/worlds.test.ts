@@ -37,12 +37,35 @@ describe('world categories', () => {
     }
   });
 
+  it('ships native 2.7K master plates for upgraded photographic worlds', () => {
+    for (const id of ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-river', 'clearwater-bird', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background', 'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck', 'autumn-zen-garden', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary', 'rainy-moss-garden', 'pine-forest-retreat', 'waterfall-garden-world', 'alpine-meadow-retreat', 'willow-river-marsh', 'misty-waterfall-basin']) {
+      const plate = lib.get(`realistic.background.${id}`);
+      expect(plate, `${id} missing`).toBeTruthy();
+      expect(plate!.width).toBe(2720);
+      expect(plate!.height).toBe(1530);
+    }
+  });
+
   it('holds the photographic worlds in the realistic category', () => {
     const realistic = WORLD_CATEGORIES.find((c) => c.id === 'realistic');
     expect(realistic).toBeTruthy();
-    expect(realistic!.worlds).toEqual(['clearwater-lake', 'forest-stream']);
+    expect(realistic!.worlds).toEqual([
+      'clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river',
+      'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river',
+      'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background',
+      'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck',
+      'autumn-zen-garden', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary',
+      'rainy-moss-garden', 'pine-forest-retreat', 'waterfall-garden-world', 'alpine-meadow-retreat',
+      'willow-river-marsh', 'misty-waterfall-basin', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'elevated-bamboo-courtyard-world', 'elevated-alpine-pond-world', 'elevated-rain-garden-world', 'elevated-desert-courtyard-world', 'elevated-maple-courtyard-world', 'elevated-lakeside-cabin-world', 'elevated-creek-footbridge-world', 'elevated-rocky-cove-world',
+    ]);
     const realisticWorlds = listWorlds(lib).filter((w) => w.categoryId === 'realistic').map((w) => w.id);
-    expect(realisticWorlds.sort()).toEqual(['clearwater-lake', 'forest-stream']);
+    expect(realisticWorlds.sort()).toEqual([
+      'alpine-lake', 'alpine-meadow-retreat', 'autumn-zen-garden', 'bamboo-pavilion-retreat', 'clearwater-bird', 'clearwater-lake', 'clearwater-river',
+      'clearwater-waterfall', 'coastal-cliff-retreat', 'desert-meditation-dawn', 'elevated-alpine-pond-world', 'elevated-bamboo-courtyard-world', 'elevated-creek-footbridge-world', 'elevated-desert-courtyard-world', 'elevated-lakeside-cabin-world', 'elevated-maple-courtyard-world', 'elevated-rain-garden-world', 'elevated-rocky-cove-world', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'forest-pond', 'forest-stream', 'misty-mountain-yoga-retreat', 'misty-waterfall-basin',
+      'mountain-lake-sanctuary', 'mountain-river', 'ocean-cove', 'pine-forest-retreat',
+      'quiet-coastal-cove', 'rainy-moss-garden', 'rocky-highland-lake', 'sunlit-yoga-studio', 'temple-garden-background',
+      'waterfall-garden-world', 'willow-river-marsh', 'woodland-river-bend', 'woodland-waterfall', 'woodland-yoga-deck',
+    ]);
   });
 
   it('treats the three styles as looks of the same world, not as separate worlds', () => {

@@ -119,7 +119,9 @@ function makeCanvas(w: number, h: number): HTMLCanvasElement | OffscreenCanvas {
 }
 
 function ctxOf(cv: HTMLCanvasElement | OffscreenCanvas): Ctx2D | null {
-  return (cv as HTMLCanvasElement).getContext('2d') as Ctx2D | null;
+  const ctx = (cv as HTMLCanvasElement).getContext('2d') as Ctx2D | null;
+  if (ctx) ctx.imageSmoothingEnabled = false;
+  return ctx;
 }
 
 const rgbaStr = (rgb: string, a: number) => `rgba(${rgb},${clamp(a, 0, 1).toFixed(3)})`;
