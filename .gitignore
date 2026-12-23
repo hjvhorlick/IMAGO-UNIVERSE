@@ -30,3 +30,4 @@ Thumbs.db
 *.sceneproject
 exports/
 scratch/
+.image-review-review.json
