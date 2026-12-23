@@ -3558,7 +3558,8 @@
         "maxDepth": 0.9
       },
       "animations": [
-        "canopy-sway"
+        "canopy-sway",
+        "leaf-shed"
       ],
       "rig": {
         "type": "canopy",
@@ -3613,7 +3614,8 @@
         "maxDepth": 0.9
       },
       "animations": [
-        "canopy-sway"
+        "canopy-sway",
+        "leaf-shed"
       ],
       "rig": {
         "type": "canopy",
@@ -8202,7 +8204,8 @@
         "maxDepth": 0.9
       },
       "animations": [
-        "canopy-sway"
+        "canopy-sway",
+        "leaf-shed"
       ],
       "rig": {
         "type": "canopy",
@@ -12458,7 +12461,8 @@
         "maxDepth": 0.9
       },
       "animations": [
-        "canopy-sway"
+        "canopy-sway",
+        "leaf-shed"
       ],
       "rig": {
         "type": "canopy",

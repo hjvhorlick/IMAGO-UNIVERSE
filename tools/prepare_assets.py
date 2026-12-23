@@ -1262,11 +1262,11 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
     p.publish(Asset(f"{E}.middle.ancient-oak", "Ancient Oak", E, "middle", "trees", oak,
                     themes=["forest", "enchanted"], tags=["tree", "oak", "hero"],
                     depth=0.45, default_scale=0.72,
-                    animations=["canopy-sway"], rig=canopy, max_dim=1400))
+                    animations=["canopy-sway", "leaf-shed"], rig=canopy, max_dim=1400))
     p.publish(Asset(f"{E}.middle.weeping-willow", "Weeping Willow", E, "middle", "trees", willow,
                     themes=["forest", "water"], tags=["tree", "willow"],
                     depth=0.45, default_scale=0.62,
-                    animations=["canopy-sway"], rig=canopy, max_dim=1300))
+                    animations=["canopy-sway", "leaf-shed"], rig=canopy, max_dim=1300))
     p.publish(Asset(f"{E}.middle.stone-bridge", "Mossy Stone Bridge", E, "middle", "structures", bridge,
                     themes=["garden", "water"], tags=["bridge", "structure"],
                     depth=0.5, default_scale=0.42, animations=[], rig={}, max_dim=1200))
@@ -1395,7 +1395,7 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
                         animations=["cloud-drift", "parallax"] + (["water-shimmer"] if "water" in themes else []),
                         rig=rig, max_dim=1920))
     for aid, name, img, cat, scale, anims, rig in [
-        ("silver-oak", "Silver Oak", oak, "trees", 0.72, ["canopy-sway"], canopy),
+        ("silver-oak", "Silver Oak", oak, "trees", 0.72, ["canopy-sway", "leaf-shed"], canopy),
         ("night-pavilion", "Lantern Pavilion", pavilion, "structures", 0.36, ["lantern-glow"], {}),
         ("dark-boulders", "Moonlit Boulders", boulders, "rocks", 0.24, [], {}),
         ("moonlit-waterfall", "Moonlit Waterfall", waterfall, "water", 0.66, ["waterfall-flow", "ripple"], fall),
@@ -1485,7 +1485,7 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
                         animations=["cloud-drift", "parallax"] + (["water-shimmer"] if "water" in themes else []),
                         rig=rig, max_dim=1920))
     for aid, name, img, cat, scale, anims, rig in [
-        ("amber-oak", "Amber Oak", oak, "trees", 0.72, ["canopy-sway"], canopy),
+        ("amber-oak", "Amber Oak", oak, "trees", 0.72, ["canopy-sway", "leaf-shed"], canopy),
         ("copper-willow", "Copper Willow", willow, "trees", 0.66, ["canopy-sway"], canopy),
         ("harvest-bridge", "Harvest Stone Bridge", bridge, "structures", 0.5, [], {}),
         ("autumn-boulders", "Autumn Boulders", boulders, "rocks", 0.24, [], {}),
