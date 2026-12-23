@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 
 const ROOT = process.cwd();
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/library/manifest.json'), 'utf8')) as {
-  assets: { id: string; file: string; thumb: string; layer: string; width: number; height: number }[];
+  assets: { id: string; file: string; thumb: string; layer: string; width: number; height: number; alpha: boolean }[];
 };
 
 describe('runtime library integrity', () => {
@@ -30,7 +30,7 @@ describe('runtime library integrity', () => {
         if (fs.statSync(full).isFile()) actual.push(`${style}/background/${rel}`);
       }
     }
-    expect(backgrounds.every((asset) => asset.width === 2720 && asset.height === 1530)).toBe(true);
+    expect(backgrounds.every((asset) => asset.width === 2720 && asset.height === 1530 && !asset.alpha)).toBe(true);
     expect(actual.sort()).toEqual([...listed].sort());
   });
 });
