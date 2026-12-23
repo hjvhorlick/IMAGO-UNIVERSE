@@ -61,6 +61,7 @@ button { cursor: pointer; border: none; background: none; }
 }
 .topbar::-webkit-scrollbar { height: 3px; }
 .header-select { flex: 0 1 135px; min-width: 92px; max-width: 155px; padding: 6px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--panel-2); color: var(--text-dim); font-size: 11px; }
+.category-picker-hidden { display: none !important; }
 .topbar-search { flex: 0 1 150px; min-width: 95px; max-width: 190px; }
 .topbar-search input { width: 100%; }
 

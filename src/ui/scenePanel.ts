@@ -5,9 +5,21 @@ import { CANVAS_PRESETS, resizeCanvas } from '../scene/sceneModel';
 import { reground, sortByDepth } from '../scene/composition';
 import { loopManager } from '../animation/loopManager';
 import type { PreviewRenderer } from '../render/previewRenderer';
-import { el, escapeHtml, icon, numberField, on, qs, rangeField, selectField, toggleField } from './dom';
+import { el, escapeHtml, icon, on, qs, rangeField, selectField, toggleField } from './dom';
 import { formatBytes } from '../core/util';
 import type { ImageCache } from '../render/imageCache';
+
+export const CANVAS_RESOLUTION_LEVELS = [
+  { height: 1530, name: 'Maximum' },
+  { height: 1080, name: 'Full HD' },
+  { height: 720, name: 'HD' },
+  { height: 480, name: 'SD' },
+  { height: 360, name: 'Low bandwidth' },
+] as const;
+
+export function canvasDimensionsAtHeight(aspectRatio: number, height: number) {
+  return { width: Math.max(2, Math.round((height * aspectRatio) / 2) * 2), height };
+}
 
 export interface ScenePanelCallbacks {
   onCompose: () => void;
@@ -45,22 +57,32 @@ export class ScenePanel {
 
     /* ---------------------------------------------------------- canvas */
     const c = this.section('Canvas');
+    const ratio = scene.canvas.width / Math.max(1, scene.canvas.height);
+    const currentLevel = CANVAS_RESOLUTION_LEVELS.reduce((best, level) =>
+      Math.abs(level.height - scene.canvas.height) < Math.abs(best.height - scene.canvas.height) ? level : best,
+    CANVAS_RESOLUTION_LEVELS[0]);
+    c.appendChild(selectField('Resolution', String(currentLevel.height),
+      CANVAS_RESOLUTION_LEVELS.map((level) => {
+        const d = canvasDimensionsAtHeight(ratio, level.height);
+        return { value: String(level.height), label: `${level.name} — ${d.width} × ${d.height}` };
+      }), (value) => {
+        const d = canvasDimensionsAtHeight(ratio, Number(value));
+        this.store.mutate((s) => {
+          resizeCanvas(s, d.width, d.height, s.canvas.aspect);
+          s.exportSettings.resolution = Number(value);
+        }, 'Change canvas resolution');
+      }, 'Choose a ready-made canvas size, from maximum detail down to a lightweight preview size.'));
     c.appendChild(selectField('Aspect ratio', scene.canvas.aspect,
       Object.entries(CANVAS_PRESETS).map(([k, v]) => ({ value: k, label: v.label }))
         .concat([{ value: 'custom', label: 'Custom' }]),
       (v) => {
         if (v === 'custom') return;
         const p = CANVAS_PRESETS[v];
-        this.store.mutate((s) => resizeCanvas(s, p.w, p.h, v), 'Change aspect ratio');
+        const height = scene.canvas.height;
+        const d = canvasDimensionsAtHeight(p.w / p.h, height);
+        this.store.mutate((s) => resizeCanvas(s, d.width, d.height, v), 'Change aspect ratio');
       }));
-    const dims = el(`<div class="grid-2"></div>`);
-    dims.append(
-      numberField('Width', scene.canvas.width, (v) => this.store.mutate((s) =>
-        resizeCanvas(s, Math.max(64, Math.min(8192, Math.round(v))), s.canvas.height, 'custom'), 'Resize canvas'), { min: 64, max: 8192, suffix: 'px' }),
-      numberField('Height', scene.canvas.height, (v) => this.store.mutate((s) =>
-        resizeCanvas(s, s.canvas.width, Math.max(64, Math.min(8192, Math.round(v))), 'custom'), 'Resize canvas'), { min: 64, max: 8192, suffix: 'px' }),
-    );
-    c.appendChild(dims);
+    c.appendChild(el(`<div class="field-hint">${scene.canvas.width} × ${scene.canvas.height} px canvas</div>`));
     c.appendChild(toggleField('Clip to canvas', scene.canvas.clipToCanvas,
       (v) => this.store.mutate((s) => { s.canvas.clipToCanvas = v; }, 'Toggle canvas clipping'),
       'On: oversized objects are cut at the canvas edge (this is canvas cropping). Off: you can see the overhang while composing. Exports always clip.'));

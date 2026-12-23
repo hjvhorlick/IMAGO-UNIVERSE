@@ -63,7 +63,7 @@ const SHELL = `
       </button>`).join('')}
     </div>
     <select id="panel-picker" class="header-select" aria-label="Panel"></select>
-    <select id="category-picker" class="header-select" aria-label="Artwork category"></select>
+    <select id="category-picker" class="header-select category-picker-hidden" aria-label="Artwork category"></select>
     <label class="search topbar-search">${icon('search', 13)}<input id="library-search" type="search" aria-label="Search artwork and effects" placeholder="Search..."></label>
     <span class="topbar-spacer"></span>
     <button class="loop-chip" id="loop-chip" title="Loop analysis"><span class="loop-dot"></span><span id="loop-text">Loop</span></button>
@@ -279,6 +279,25 @@ export class App {
           { separator: true },
           { label: 'About & shortcuts', icon: 'info', action: () => aboutDialog() },
         ],
+      },
+      {
+        id: 'art', label: 'Art',
+        items: () => {
+          const picker = qs<HTMLSelectElement>('#category-picker');
+          const options = picker ? Array.from(picker.options) : [];
+          return [
+            { label: 'Filter artwork in the current layer', heading: true },
+            ...options.map((option) => ({
+              label: option.textContent ?? option.value,
+              checked: this.assetPanel.category === option.value,
+              action: () => {
+                if (this.railCollapsed) this.toggleRail();
+                this.rail.setOpen('assets');
+                this.assetPanel.setCategory(option.value);
+              },
+            })),
+          ];
+        },
       },
       {
         id: 'edit', label: 'Edit',
@@ -592,11 +611,18 @@ export class App {
     const def = EFFECT_MAP.get(effectId);
     if (!def) return;
     const scene = this.store.scene;
+    const existing = !at && scene.nodes.find((n) => n.kind === 'effect' && n.effect?.effectId === effectId);
+    if (existing) {
+      this.store.select(existing.id);
+      this.store.removeSelected();
+      this.store.status(`${def.name} removed.`, 'info');
+      return;
+    }
     const order = nextOrder(scene, 'atmosphere');
     const node = makeEffectNode(effectId, scene, order);
     if (at) {
       node.x = at.x; node.y = at.y;
-      if (def.family !== 'spiritual') {
+      if (def.family !== 'spiritual' && !def.bounded) {
         node.width = scene.canvas.width * 0.5;
         node.height = scene.canvas.height * 0.5;
       }

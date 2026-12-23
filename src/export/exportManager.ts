@@ -20,7 +20,11 @@ import { packageSceneFile } from '../project/projectShelf';
 // Downstream platforms can derive smaller or larger delivery encodes as needed.
 export const OUTPUT_HEIGHT = 1530;
 export const RESOLUTIONS = [
-  { label: '2.7K (2720×1530 at 16:9)', height: OUTPUT_HEIGHT },
+  { label: '2.7K (2720×1530 at 16:9)', height: 1530 },
+  { label: 'Full HD (1920×1080 at 16:9)', height: 1080 },
+  { label: 'HD (1280×720 at 16:9)', height: 720 },
+  { label: 'SD (854×480 at 16:9)', height: 480 },
+  { label: 'Low bandwidth (640×360 at 16:9)', height: 360 },
 ];
 
 export const DURATIONS = [
