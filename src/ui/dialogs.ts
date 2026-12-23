@@ -615,8 +615,8 @@ export function exportDialog(
 ) {
   const scene = store.scene;
   const ex = scene.exportSettings;
-  // Migrate older projects' saved export preference to the app's 2.7K master target.
-  ex.resolution = OUTPUT_HEIGHT;
+  // Keep the saved/export resolution selected by the user; migrate only unknown values.
+  if (!RESOLUTIONS.some((r) => r.height === ex.resolution)) ex.resolution = OUTPUT_HEIGHT;
   let tab: 'still' | 'video' | 'project' = 'still';
   let caps: Capabilities | null = null;
   let running = false;

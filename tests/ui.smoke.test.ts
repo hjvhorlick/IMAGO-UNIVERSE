@@ -137,6 +137,27 @@ const press = (key: string, init: KeyboardEventInit = {}) =>
   window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true, ...init }));
 
 describe('application shell', () => {
+  it('filters art from the Art menu and restores the three water overlays as toggles', async () => {
+    const app = await mountApp({ start: null });
+    click(document.querySelector('.layer-tab[data-layer="atmosphere"]'));
+    click(document.querySelector('[data-library-tab="effects"]'));
+    expect(document.querySelector('#category-picker')?.classList.contains('category-picker-hidden')).toBe(true);
+    menuClick('art', 'Natural');
+    for (const [id, label] of [
+      ['gentle-water-waves', 'Rain Ripples'],
+      ['lake-water-waves', 'Lake Waves'],
+      ['river-water-flow', 'River Flow'],
+    ]) {
+      const card = document.querySelector(`[data-effect="${id}"]`);
+      expect(card?.textContent).toContain(label);
+      click(card);
+      expect(app.store.scene.nodes.filter((node) => node.effect?.effectId === id)).toHaveLength(1);
+      click(card);
+      expect(app.store.scene.nodes.some((node) => node.effect?.effectId === id)).toBe(false);
+    }
+    app.dispose();
+  }, 60_000);
+
   it('boots with the world picker open and an empty scene', async () => {
     const app = await mountApp({ start: null });
     expect(app.store.scene.nodes).toEqual([]);

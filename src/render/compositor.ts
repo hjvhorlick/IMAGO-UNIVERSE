@@ -12,10 +12,13 @@
 import type { AssetLibrary } from '../assets/library';
 import type { Scene, SceneNode } from '../core/types';
 import { clamp, frac, rad, rgba, TAU } from '../core/util';
+import { readWaterShape, traceWaterShape } from '../core/waterShape';
+import { waterMeshResolution, waterReflectionDisplacement, waterSurfaceWarp } from '../core/waterSurface';
 import { animationEngine } from '../animation/animationEngine';
 import type { LocalAtmosphereSpec, NodeRenderState, Quality, SparkleSpec } from '../animation/animationEngine';
 import { isActive, LoopManager } from '../animation/loopManager';
-import { EFFECT_MAP } from '../animation/effects';
+import { EFFECT_MAP, rainRippleCount } from '../animation/effects';
+import { pr } from '../animation/effectPrimitives';
 import type { EffectDrawContext } from '../animation/effectPrimitives';
 import { acquireScratch, meshWarp, releaseScratch, stripWarp } from './deform';
 import { buildFallGeometry, drawFallSheet, drawFallSpray } from './waterfall';
@@ -86,11 +89,17 @@ export class Compositor {
     }
     ctx.scale(scale, scale);
 
-    for (const node of paintOrder(scene)) {
+    const ordered = paintOrder(scene);
+    const soloIndex = opts.onlyNode ? ordered.findIndex((n) => n.id === opts.onlyNode) : -1;
+    const soloTarget = soloIndex >= 0 ? ordered[soloIndex] : undefined;
+    const soloWater = soloTarget?.kind === 'effect' && soloTarget.effect
+      && EFFECT_MAP.get(soloTarget.effect.effectId)?.waterDistortion;
+    for (let i = 0; i < ordered.length; i++) {
+      const node = ordered[i];
       if (opts.onlyNode) {
-        // Auditioning a node overrides its hidden flag - the user explicitly
-        // asked to see this one thing, even if it is hidden in the full scene.
-        if (node.id !== opts.onlyNode) continue;
+        if (soloWater) {
+          if (i > soloIndex || (i < soloIndex && !node.visible)) continue;
+        } else if (node.id !== opts.onlyNode) continue;
       } else {
         if (!node.visible) continue;
         if (opts.layers && !opts.layers.includes(node.layer)) continue;
@@ -638,11 +647,165 @@ export class Compositor {
       params: inst.params, seed: inst.seed, scale: opts.scale,
     };
     try {
+      if (def.waterDistortion) this.drawWaterDistortion(ctx, d, opts, def.waterDistortion);
       def.draw(ctx, d);
     } catch (err) {
       console.error(`[compositor] effect ${def.id} failed`, err);
     }
     ctx.restore();
+  }
+
+  private waterOverlaySamples = new Map<string, HTMLCanvasElement | OffscreenCanvas>();
+  private waterShapeMasks = new Map<string, HTMLCanvasElement | OffscreenCanvas>();
+
+  private waterPolygonMask(W: number, H: number, value: unknown): HTMLCanvasElement | OffscreenCanvas {
+    const points = readWaterShape(value);
+    const key = `${W}x${H}|${JSON.stringify(points)}`;
+    let mask = this.waterShapeMasks.get(key);
+    if (mask) return mask;
+    mask = typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(W, H)
+      : Object.assign(document.createElement('canvas'), { width: W, height: H });
+    const c = mask.getContext('2d') as CanvasRenderingContext2D;
+    traceWaterShape(c, points, W, H);
+    c.save();
+    c.clip('evenodd');
+    c.fillStyle = '#fff';
+    c.fill('evenodd');
+    // Feather only INSIDE the polygon. A blurred outer edge would animate the
+    // shoreline outside the area the designer carefully traced.
+    c.globalCompositeOperation = 'destination-out';
+    c.lineJoin = 'round';
+    for (const [fraction, alpha] of [[0.16, 0.32], [0.10, 0.38], [0.055, 0.48], [0.025, 0.62]]) {
+      c.strokeStyle = `rgba(0,0,0,${alpha})`;
+      c.lineWidth = Math.max(1, Math.min(W, H) * fraction);
+      c.stroke();
+    }
+    c.restore();
+    if (this.waterShapeMasks.size > 8) this.waterShapeMasks.delete(this.waterShapeMasks.keys().next().value as string);
+    this.waterShapeMasks.set(key, mask);
+    return mask;
+  }
+
+  /**
+   * Capture what was already painted under the placed water effect, then
+   * refract that image inside an editable, softly feathered polygon. The effect follows node transforms
+   * and works for any underlying lake or river without changing its source.
+   */
+  private drawWaterDistortion(
+    ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D,
+    d: EffectDrawContext, opts: RenderOptions, mode: 'lake' | 'lake-waves' | 'river',
+  ) {
+    const strength = typeof d.params.strength === 'number' ? clamp(d.params.strength, 0, 1) : 0.48;
+    if (strength <= 0 || d.w < 1 || d.h < 1) return;
+    const longest = Math.max(d.w, d.h) * opts.scale;
+    const limit = opts.quality === 'export' ? 3600 : 2200;
+    const scale = Math.min(opts.scale, limit / Math.max(1, Math.max(d.w, d.h)));
+    if (longest <= 0 || scale <= 0) return;
+    const W = Math.max(4, Math.round(d.w * scale)), H = Math.max(4, Math.round(d.h * scale));
+    const key = `${W}x${H}`;
+    let sample = this.waterOverlaySamples.get(key);
+    if (!sample) {
+      sample = typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(W, H)
+        : Object.assign(document.createElement('canvas'), { width: W, height: H });
+      if (this.waterOverlaySamples.size > 8) this.waterOverlaySamples.delete(this.waterOverlaySamples.keys().next().value as string);
+      this.waterOverlaySamples.set(key, sample);
+    }
+    const sc = sample.getContext('2d') as CanvasRenderingContext2D;
+    sc.setTransform(1, 0, 0, 1, 0, 0);
+    sc.clearRect(0, 0, W, H);
+    const m = ctx.getTransform();
+    const det = m.a * m.d - m.b * m.c;
+    if (Math.abs(det) < 1e-12) return;
+    // Inverse of the effect's local-to-device transform, followed by the
+    // sample's scale. Rotation, flip, scene zoom and partial clipping all work.
+    sc.setTransform(W / d.w, 0, 0, H / d.h, 0, 0);
+    sc.transform(m.d / det, -m.b / det, -m.c / det, m.a / det,
+      (m.c * m.f - m.d * m.e) / det, (m.b * m.e - m.a * m.f) / det);
+    sc.drawImage(ctx.canvas as CanvasImageSource, 0, 0);
+    sc.setTransform(1, 0, 0, 1, 0, 0);
+
+    const scratch = acquireScratch(W, H);
+    const c = scratch.ctx;
+    const rate = typeof d.params.rate === 'number' ? Math.round(clamp(d.params.rate, 1, 4)) : 2;
+    const waveLength = typeof d.params.length === 'number' ? clamp(d.params.length, 0.4, 2) : 1;
+    const { cols, rows } = waterMeshResolution(opts.quality === 'export' ? 'export' : 'preview');
+    if (mode === 'lake') {
+      // The raindrop highlights and the distorted water share the same centres,
+      // radii and phases, so the actual picture ripples where the drops land.
+      const count = rainRippleCount(typeof d.params.density === 'number' ? d.params.density : 9);
+      const drops = Array.from({ length: count }, (_, i) => {
+        const p = frac(d.u * rate + pr(d.seed, i, 901));
+        return { x: 0.04 + pr(d.seed, i, 907) * 0.92, y: 0.04 + pr(d.seed, i, 911) * 0.92,
+          rx: (0.004 + p * 0.032) * waveLength, ry: (0.003 + p * 0.022) * waveLength,
+          life: Math.sin(Math.PI * p) };
+      });
+      // Index each ripple's influence into spatial bins. The finer mesh only
+      // tests nearby drops instead of every drop at every vertex.
+      const binCount = 16;
+      const bins = Array.from({ length: binCount * binCount }, () => [] as typeof drops);
+      for (const drop of drops) {
+        const x0 = Math.max(0, Math.floor((drop.x - 1.55 * drop.rx) * binCount));
+        const x1 = Math.min(binCount - 1, Math.floor((drop.x + 1.55 * drop.rx) * binCount));
+        const y0 = Math.max(0, Math.floor((drop.y - 1.55 * drop.ry) * binCount));
+        const y1 = Math.min(binCount - 1, Math.floor((drop.y + 1.55 * drop.ry) * binCount));
+        for (let by = y0; by <= y1; by++) for (let bx = x0; bx <= x1; bx++) bins[by * binCount + bx].push(drop);
+      }
+      meshWarp(c, sample, { sx: 0, sy: 0, sw: W, sh: H }, { dx: 0, dy: 0, dw: W, dh: H },
+        cols, rows, (x, y) => {
+          const edge = Math.sin(Math.PI * x) * Math.sin(Math.PI * y);
+          let dx = 0, dy = 0;
+          const bx = Math.min(binCount - 1, Math.floor(x * binCount));
+          const by = Math.min(binCount - 1, Math.floor(y * binCount));
+          for (const drop of bins[by * binCount + bx]) {
+            if (Math.abs(x - drop.x) > drop.rx * 1.55 || Math.abs(y - drop.y) > drop.ry * 1.55) continue;
+            const vx = (x - drop.x) / drop.rx, vy = (y - drop.y) / drop.ry;
+            const dist = Math.hypot(vx, vy);
+            const influence = Math.max(0, 1 - Math.abs(dist - 1) / 0.55) * drop.life;
+            if (dist > 0.001 && influence > 0) {
+              dx += influence * vx / dist;
+              dy += influence * vy / dist;
+            }
+          }
+          return { dx: W * strength * edge * 0.009 * clamp(dx, -2, 2),
+            dy: H * strength * edge * 0.035 * clamp(dy, -2, 2) };
+        }, 1);
+    } else {
+      // Crests can move across the surface while the reflected image only
+      // shimmers very slightly: a little vertical movement and less sideways.
+      meshWarp(c, sample, { sx: 0, sy: 0, sw: W, sh: H }, { dx: 0, dy: 0, dw: W, dh: H },
+        cols, rows, (x, y) => {
+          const edge = Math.sin(Math.PI * x) * Math.sin(Math.PI * y);
+          const warp = waterSurfaceWarp(x, y, d.u, rate, waveLength, mode, d.params.direction);
+          return waterReflectionDisplacement(warp, H, strength, edge, waveLength);
+        }, 1);
+      // Broad, softly blended wave faces make the chop visible even when the
+      // water photograph has few details. Their light and shadow follow the
+      // same travelling field as the underlying surface, not a sliding image.
+      const lightW = 160, lightH = 80;
+      const light = acquireScratch(lightW, lightH);
+      const lc = light.ctx;
+      const pixels = lc.createImageData(lightW, lightH);
+      for (let py = 0; py < lightH; py++) for (let px = 0; px < lightW; px++) {
+        const v = waterSurfaceWarp((px + 0.5) / lightW, (py + 0.5) / lightH,
+          d.u, rate, waveLength, mode, d.params.direction);
+        const vertical = d.params.direction === 'up' || d.params.direction === 'down';
+        const wave = vertical ? v.x / 0.052 : v.y / 0.026;
+        const level = clamp(wave, -1, 1);
+        const i = (py * lightW + px) * 4;
+        pixels.data[i] = level > 0 ? 220 : 30;
+        pixels.data[i + 1] = level > 0 ? 240 : 64;
+        pixels.data[i + 2] = level > 0 ? 240 : 74;
+        pixels.data[i + 3] = Math.round(Math.abs(level) * strength * (level > 0 ? 35 : 18));
+      }
+      lc.putImageData(pixels, 0, 0);
+      c.drawImage(light.canvas, 0, 0, lightW, lightH, 0, 0, W, H);
+      releaseScratch(light);
+    }
+    c.globalCompositeOperation = 'destination-in';
+    c.drawImage(this.waterPolygonMask(W, H, d.params.waterShape), 0, 0, W, H);
+    c.globalCompositeOperation = 'source-over';
+    ctx.drawImage(scratch.canvas, 0, 0, W, H, 0, 0, d.w, d.h);
+    releaseScratch(scratch);
   }
 
   /* ----------------------------------------------------------- lighting */
