@@ -34,6 +34,16 @@ const pixelsChanged = (a: Uint8ClampedArray, b: Uint8ClampedArray) => {
   let count = 0; for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) count++;
   return count;
 };
+function alphaBounds(data: Uint8ClampedArray, width: number, height: number, threshold = 12) {
+  let left = width, top = height, right = -1, bottom = -1;
+  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) {
+    if (data[(y * width + x) * 4 + 3] <= threshold) continue;
+    left = Math.min(left, x); right = Math.max(right, x);
+    top = Math.min(top, y); bottom = Math.max(bottom, y);
+  }
+  return { left, top, right, bottom, width: right - left, height: bottom - top,
+    centerX: (left + right) / 2, centerY: (top + bottom) / 2 };
+}
 
 describe('Spiritual & Mystical Overlays', () => {
   it('provides multiple independently identified designs in every requested category', () => {
@@ -61,12 +71,55 @@ describe('Spiritual & Mystical Overlays', () => {
   });
 
   it('renders all selectable materials distinctly, including translucent glass', () => {
-    const id = 'spiritual-mandala-rosette';
+    const id = 'spiritual-lotus';
     const frames = ['gold', 'metal', 'silver', 'white', 'blue', 'violet', 'glass', 'holographic', 'custom'].map((material) =>
       drawEffect(id, { ...effectDefaults(id), material, color: '#f36371', particles: false, glow: 0 }, 0.25));
     expect(new Set(frames.map((f) => Buffer.from(f).toString('base64'))).size).toBe(frames.length);
     const maxAlpha = (f: Uint8ClampedArray) => Math.max(...f.filter((_, i) => i % 4 === 3));
     expect(maxAlpha(frames[6])).toBeLessThan(maxAlpha(frames[3]));
+  });
+
+  it('keeps every mandala face-on, centered on its spin axis, and bright polished gold', () => {
+    const ids = ['spiritual-mandala-rosette', 'spiritual-mandala-star'];
+    for (const id of ids) {
+      const def = EFFECT_MAP.get(id)!;
+      const defaults = effectDefaults(id);
+      expect(def.params.some((p) => ['tiltX', 'tiltY', 'float', 'sway', 'depth'].includes(p.key))).toBe(false);
+      const a = alphaBounds(drawEffect(id, defaults, 0.13), 240, 240, 170);
+      const b = alphaBounds(drawEffect(id, defaults, 0.63), 240, 240, 170);
+      expect(Math.abs(a.centerX - 120)).toBeLessThanOrEqual(1);
+      expect(Math.abs(a.centerY - 120)).toBeLessThanOrEqual(1);
+      expect(Math.abs(a.width - b.width)).toBeLessThanOrEqual(5);
+      expect(Math.abs(a.height - b.height)).toBeLessThanOrEqual(5);
+      expect(Math.abs(a.width - a.height)).toBeLessThanOrEqual(5);
+      const pixels = drawEffect(id, defaults, 0.25);
+      let brightGold = 0, specular = 0;
+      for (let i = 0; i < pixels.length; i += 4) {
+        const [r, g, blue, alpha] = pixels.slice(i, i + 4);
+        if (alpha > 96 && r > 170 && g > 80 && g > blue * 1.25 && r > g) brightGold++;
+        if (alpha > 180 && r > 235 && g > 225 && blue > 175) specular++;
+      }
+      expect(brightGold).toBeGreaterThan(100);
+      expect(specular).toBeGreaterThan(5);
+    }
+
+    const standard = effectDefaults('mandala');
+    const a = alphaBounds(drawEffect('mandala', standard, 0.13), 240, 240, 170);
+    const b = alphaBounds(drawEffect('mandala', standard, 0.63), 240, 240, 170);
+    expect(Math.abs(a.centerX - 120)).toBeLessThanOrEqual(1);
+    expect(Math.abs(a.centerY - 120)).toBeLessThanOrEqual(1);
+    expect(Math.abs(a.width - b.width)).toBeLessThanOrEqual(2);
+    expect(Math.abs(a.height - b.height)).toBeLessThanOrEqual(5);
+    expect(Math.abs(a.width - a.height)).toBeLessThanOrEqual(5);
+    const pixels = drawEffect('mandala', standard, 0.25);
+    let brightGold = 0, specular = 0;
+    for (let i = 0; i < pixels.length; i += 4) {
+      const r = pixels[i], g = pixels[i + 1], blue = pixels[i + 2], alpha = pixels[i + 3];
+      if (alpha > 96 && r > 170 && g > 80 && g > blue * 1.25 && r > g) brightGold++;
+      if (alpha > 180 && r > 235 && g > 225 && blue > 175) specular++;
+    }
+    expect(brightGold).toBeGreaterThan(100);
+    expect(specular).toBeGreaterThan(5);
   });
 
   it('responds to motion direction, starting phase, particles and trails', () => {

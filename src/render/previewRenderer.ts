@@ -105,7 +105,6 @@ export class PreviewRenderer {
     if (this.playing) {
       this.time += Math.min(dt, 0.1);
       this.needsRender = true;
-      this.store.emit('playback');
     }
     if (!this.needsRender) return;
     this.needsRender = false;
