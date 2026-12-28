@@ -56,27 +56,35 @@ const material: ParamDef = { key: 'material', label: 'Appearance', type: 'select
   { value: 'custom', label: 'Custom colour' },
 ] };
 
-function params(color?: string): ParamDef[] {
-  return [
+function params(color?: string, centeredPlanar = false): ParamDef[] {
+  const appearance: ParamDef[] = centeredPlanar ? [] : [
     { ...material, default: color ? 'custom' : 'gold' },
     { key: 'color', label: 'Custom colour', type: 'color', default: color ?? '#ffd97c' },
-    range('glow', 'Glow intensity', 0, 2, 0.05, 0.7),
+  ];
+  const motion: ParamDef[] = centeredPlanar ? [] : [
+    range('float', 'Vertical movement', 0, 0.3, 0.01, 0.06),
+    range('sway', 'Side movement', 0, 0.3, 0.01, 0.04),
+    range('tiltX', 'Horizontal axis tilt', 0, 0.8, 0.01, 0.12, 'A 2D perspective-like tilt, not a 3D model.'),
+    range('tiltY', 'Vertical axis tilt', 0, 0.8, 0.01, 0.1),
+    range('depth', 'Forward / backward', 0, 0.4, 0.01, 0.08, 'Simulated through gentle scale changes.'),
+  ];
+  return [
+    ...appearance,
+    range('glow', 'Glow intensity', 0, 2, 0.05, centeredPlanar ? 1.5 : 0.7),
     range('stroke', 'Line detail', 0.6, 2.5, 0.1, 1),
     { key: 'direction', label: 'Rotation direction', type: 'select', default: 'clockwise', options: [
       { value: 'clockwise', label: 'Clockwise' }, { value: 'counterclockwise', label: 'Counterclockwise' },
       { value: 'still', label: 'No rotation' },
     ] },
     range('phase', 'Starting phase', 0, 1, 0.01, 0, 'Offsets the closed movement and spin path.'),
-    range('float', 'Vertical movement', 0, 0.3, 0.01, 0.06),
-    range('sway', 'Side movement', 0, 0.3, 0.01, 0.04),
-    range('tiltX', 'Horizontal axis tilt', 0, 0.8, 0.01, 0.12, 'A 2D perspective-like tilt, not a 3D model.'),
-    range('tiltY', 'Vertical axis tilt', 0, 0.8, 0.01, 0.1),
-    range('depth', 'Forward / backward', 0, 0.4, 0.01, 0.08, 'Simulated through gentle scale changes.'),
+    ...motion,
     range('pulse', 'Glow pulse', 0, 1, 0.01, 0.25),
-    range('fade', 'Fade in / out', 0, 1, 0.01, 0.15, 'A periodic opacity breath within the cycle.'),
+    ...(centeredPlanar ? [] : [range('fade', 'Fade in / out', 0, 1, 0.01, 0.15, 'A periodic opacity breath within the cycle.')]),
     range('windowFade', 'Start / stop fade', 0, 5, 0.1, 1, 'Seconds of soft fade when start or stop timing is set.'),
-    { key: 'particles', label: 'Floating particles', type: 'toggle', default: true },
-    { key: 'trails', label: 'Light trails', type: 'toggle', default: false },
+    ...(!centeredPlanar ? [
+      { key: 'particles', label: 'Floating particles', type: 'toggle' as const, default: true },
+      { key: 'trails', label: 'Light trails', type: 'toggle' as const, default: false },
+    ] : []),
   ];
 }
 
@@ -219,34 +227,53 @@ function motif(ctx: Ctx2D, design: Design) {
 }
 
 function drawDesign(ctx: Ctx2D, d: EffectDrawContext, design: Design) {
+  const planarMandala = design.motif === 'mandala' || design.motif === 'mandala-star';
   const u = frac(d.u + num(d.params, 'phase', 0)), angle = TAU * u;
-  const kind = str(d.params, 'material', design.color ? 'custom' : 'gold');
+  const kind = planarMandala ? 'gold' : str(d.params, 'material', design.color ? 'custom' : 'gold');
   const custom = str(d.params, 'color', design.color ?? '#ffd97c');
-  const [bright, dark, highlight] = kind === 'custom' ? [custom, custom, '#ffffff'] : palettes[kind] ?? palettes.gold;
-  const glow = clamp(num(d.params, 'glow', 0.7), 0, 2);
-  const fade = clamp(num(d.params, 'fade', 0.15), 0, 1);
+  const [bright, dark, highlight] = planarMandala
+    ? ['#fff3a6', '#a95800', '#fffef0']
+    : kind === 'custom' ? [custom, custom, '#ffffff'] : palettes[kind] ?? palettes.gold;
+  const glow = clamp(num(d.params, 'glow', planarMandala ? 1.5 : 0.7), 0, 2);
   const pulse = clamp(num(d.params, 'pulse', 0.25), 0, 1);
   const breathing = 0.5 + 0.5 * Math.cos(angle);
-  const alpha = (1 - fade * (1 - breathing)) * (kind === 'glass' ? 0.56 : 0.95);
-  const x = d.w * (0.5 + num(d.params, 'sway', 0.04) * Math.sin(angle));
-  const y = d.h * (0.5 + num(d.params, 'float', 0.06) * Math.sin(angle + Math.PI / 2));
-  const r = Math.min(d.w, d.h) * 0.28 * (1 + num(d.params, 'depth', 0.08) * Math.sin(angle));
-  if (glow > 0.01) glowDot(ctx, x, y, r * 1.6, bright, 0.08 * glow * alpha * (1 - pulse * (1 - breathing)));
+  const fade = planarMandala ? 0 : clamp(num(d.params, 'fade', 0.15), 0, 1);
+  const alpha = planarMandala ? 0.98 : (1 - fade * (1 - breathing)) * (kind === 'glass' ? 0.56 : 0.95);
+  const x = planarMandala ? d.w * 0.5 : d.w * (0.5 + num(d.params, 'sway', 0.04) * Math.sin(angle));
+  const y = planarMandala ? d.h * 0.5 : d.h * (0.5 + num(d.params, 'float', 0.06) * Math.sin(angle + Math.PI / 2));
+  const r = Math.min(d.w, d.h) * (planarMandala ? 0.30 : 0.28)
+    * (planarMandala ? 1 : 1 + num(d.params, 'depth', 0.08) * Math.sin(angle));
+  const glowBreath = 1 - pulse * 0.32 * (0.5 + 0.5 * Math.sin(TAU * u));
+  if (glow > 0.01) glowDot(ctx, x, y, r * 1.45, bright, 0.12 * glow * alpha * glowBreath);
   ctx.save(); ctx.translate(x, y);
   const dir = str(d.params, 'direction', 'clockwise');
   ctx.rotate(dir === 'still' ? 0 : (dir === 'counterclockwise' ? -angle : angle));
-  ctx.scale(r * (1 - clamp(num(d.params, 'tiltY', 0.1), 0, 0.8) * (1 - Math.cos(angle)) / 2),
+  if (planarMandala) ctx.scale(r, r);
+  else ctx.scale(r * (1 - clamp(num(d.params, 'tiltY', 0.1), 0, 0.8) * (1 - Math.cos(angle)) / 2),
     r * (1 - clamp(num(d.params, 'tiltX', 0.12), 0, 0.8) * (1 - Math.cos(angle + Math.PI / 2)) / 2));
   ctx.globalAlpha *= alpha;
-  const gradient = ctx.createLinearGradient(-0.8, -0.8, 0.8, 0.8);
-  gradient.addColorStop(0, bright); gradient.addColorStop(0.45, dark); gradient.addColorStop(0.7, highlight); gradient.addColorStop(1, bright);
-  ctx.strokeStyle = gradient;
-  ctx.lineWidth = 0.012 * clamp(num(d.params, 'stroke', 1), 0.6, 2.5);
   ctx.lineJoin = 'round'; ctx.lineCap = 'round';
-  if (glow > 0.01) { ctx.shadowColor = withAlpha(bright, Math.min(1, glow * 0.7)); ctx.shadowBlur = Math.min(12, 5 * glow * d.scale); }
-  motif(ctx, design);
+  if (planarMandala) {
+    const shine = ctx.createLinearGradient(-0.85, -0.8, 0.85, 0.8);
+    shine.addColorStop(0, '#fffbd9'); shine.addColorStop(0.18, '#f4b91f');
+    shine.addColorStop(0.34, '#8f4700'); shine.addColorStop(0.49, '#fff8c7');
+    shine.addColorStop(0.64, '#d88700'); shine.addColorStop(0.79, '#fffde8'); shine.addColorStop(1, '#a95100');
+    const detail = clamp(num(d.params, 'stroke', 1), 0.6, 2.5);
+    ctx.shadowColor = '#ffbf2e'; ctx.shadowBlur = Math.min(18, 8 * glow * d.scale);
+    ctx.strokeStyle = '#8d4800'; ctx.lineWidth = 0.024 * detail; motif(ctx, design);
+    ctx.shadowColor = withAlpha('#ffd342', 0.9); ctx.shadowBlur = Math.min(14, 6 * glow * d.scale);
+    ctx.strokeStyle = shine; ctx.lineWidth = 0.013 * detail; motif(ctx, design);
+    ctx.shadowBlur = 0; ctx.strokeStyle = '#fff9d7'; ctx.lineWidth = 0.0035 * detail; motif(ctx, design);
+  } else {
+    const gradient = ctx.createLinearGradient(-0.8, -0.8, 0.8, 0.8);
+    gradient.addColorStop(0, bright); gradient.addColorStop(0.45, dark); gradient.addColorStop(0.7, highlight); gradient.addColorStop(1, bright);
+    ctx.strokeStyle = gradient;
+    ctx.lineWidth = 0.012 * clamp(num(d.params, 'stroke', 1), 0.6, 2.5);
+    if (glow > 0.01) { ctx.shadowColor = withAlpha(bright, Math.min(1, glow * 0.7)); ctx.shadowBlur = Math.min(12, 5 * glow * d.scale); }
+    motif(ctx, design);
+  }
   ctx.restore();
-  if (bool(d.params, 'particles', true)) {
+  if (!planarMandala && bool(d.params, 'particles', true)) {
     const trails = bool(d.params, 'trails', false);
     for (let i = 0; i < 12; i++) {
       const a = TAU * (u + pr(d.seed, i, 1));
@@ -264,7 +291,10 @@ function drawDesign(ctx: Ctx2D, d: EffectDrawContext, design: Design) {
 
 export const SPIRITUAL_EFFECTS: EffectDef[] = DESIGNS.map((design) => ({
   id: `spiritual-${design.id}`, name: design.name, family: 'spiritual', subcategory: design.subcategory,
-  description: `${design.subcategory}: a floating, editable vector ornament. Artistic interpretation.`,
-  defaultLoop: 24, blend: 'source-over', params: params(design.color),
+  description: design.motif === 'mandala' || design.motif === 'mandala-star'
+    ? `${design.subcategory}: a centered, face-on polished-gold mandala that rotates around its own axis.`
+    : `${design.subcategory}: a floating, editable vector ornament. Artistic interpretation.`,
+  defaultLoop: 24, blend: 'source-over',
+  params: params(design.color, design.motif === 'mandala' || design.motif === 'mandala-star'),
   draw: (ctx, d) => drawDesign(ctx, d, design),
 }));

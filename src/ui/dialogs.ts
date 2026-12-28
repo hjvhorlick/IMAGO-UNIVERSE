@@ -122,7 +122,7 @@ export function newWorldDialog(library: AssetLibrary, opts: {
 
   const bgThumb = (id: string, look: string) => {
     const meta = backgroundFor(library, id, look);
-    return meta ? `<img src="${library.url(meta, true)}" alt="">` : '';
+    return meta ? `<img loading="lazy" decoding="async" src="${library.url(meta, true)}" alt="">` : '';
   };
 
   const paintLooks = () => {

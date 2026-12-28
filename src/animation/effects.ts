@@ -547,50 +547,56 @@ export const EFFECTS: EffectDef[] = [
   },
 
   {
-    id: 'mandala', name: 'Ornamental Mandala', family: 'symbols', defaultLoop: 20, blend: 'lighter',
-    description: 'Layered geometric ornament that slowly turns and breathes.',
+    id: 'mandala', name: 'Polished Gold Mandala', family: 'symbols', defaultLoop: 20, blend: 'lighter',
+    description: 'A face-on metallic-gold mandala rotating as one piece around its exact centre, with bright specular highlights.',
     params: [
       R('size', 'Radius', 0.05, 1.2, 0.01, 0.3),
       R('cx', 'Centre X', 0, 1, 0.01, 0.5), R('cy', 'Centre Y', 0, 1, 0.01, 0.5),
       R('petals', 'Symmetry', 3, 24, 1, 12),
       R('layers', 'Layers', 1, 5, 1, 3),
       R('rotations', 'Rotations per cycle', -3, 3, 1, 1),
-      R('glow', 'Glow', 0, 3, 0.05, 1.1, 'x'),
-      R('pulse', 'Breathe', 0, 0.6, 0.01, 0.18),
-      C('color', 'Colour', '#ffd9a0'), C('color2', 'Accent', '#ffb3d9'),
+      R('glow', 'Gold shine', 0, 3, 0.05, 1.5, 'x'),
+      R('pulse', 'Highlight shimmer', 0, 0.6, 0.01, 0.18),
     ],
     draw(ctx, d) {
       const petals = Math.round(num(d.params, 'petals', 12));
       const layers = Math.round(num(d.params, 'layers', 3));
       const rot = TAU * frac(Math.round(num(d.params, 'rotations', 1)) * d.u);
-      const breathe = 1 + num(d.params, 'pulse', 0.18) * Math.sin(TAU * d.u);
-      const R0 = num(d.params, 'size', 0.3) * Math.min(d.w, d.h) * 0.5 * breathe;
-      const col = str(d.params, 'color', '#ffd9a0');
-      const col2 = str(d.params, 'color2', '#ffb3d9');
-      const glow = num(d.params, 'glow', 1.1);
+      const shimmer = 0.82 + 0.18 * Math.sin(TAU * d.u);
+      const R0 = num(d.params, 'size', 0.3) * Math.min(d.w, d.h) * 0.5;
+      const glow = num(d.params, 'glow', 1.5);
       const lw = Math.min(d.w, d.h) * 0.0022;
-      ctx.save();
-      ctx.translate(num(d.params, 'cx', 0.5) * d.w, num(d.params, 'cy', 0.5) * d.h);
-      glowDot(ctx, 0, 0, R0 * 1.4 * glow, col, 0.12);
-      for (let l = 0; l < layers; l++) {
-        const rr = R0 * (1 - l * 0.22);
-        ctx.save();
-        ctx.rotate(rot * (l % 2 === 0 ? 1 : -1) + l * 0.2);
-        ctx.strokeStyle = withAlpha(l % 2 ? col2 : col, 0.6);
-        ctx.lineWidth = lw;
-        for (let p = 0; p < petals; p++) {
-          const a = (p / petals) * TAU;
-          ctx.save(); ctx.rotate(a);
-          ctx.beginPath();
-          ctx.moveTo(0, 0);
-          ctx.bezierCurveTo(rr * 0.4, -rr * 0.3, rr * 0.85, -rr * 0.16, rr, 0);
-          ctx.bezierCurveTo(rr * 0.85, rr * 0.16, rr * 0.4, rr * 0.3, 0, 0);
-          ctx.stroke();
-          ctx.restore();
+      const centerX = num(d.params, 'cx', 0.5) * d.w;
+      const centerY = num(d.params, 'cy', 0.5) * d.h;
+      const gold = ctx.createLinearGradient(-R0, -R0 * 0.35, R0, R0 * 0.35);
+      gold.addColorStop(0, '#fffbdc'); gold.addColorStop(0.16, '#f6c52c');
+      gold.addColorStop(0.32, '#975000'); gold.addColorStop(0.48, '#fff7c2');
+      gold.addColorStop(0.64, '#cf8000'); gold.addColorStop(0.82, '#fffde9'); gold.addColorStop(1, '#9d5100');
+      const drawGeometry = (stroke: string | CanvasGradient, width: number) => {
+        ctx.strokeStyle = stroke; ctx.lineWidth = width;
+        for (let l = 0; l < layers; l++) {
+          const rr = R0 * (1 - l * 0.22);
+          for (let p = 0; p < petals; p++) {
+            const a = (p / petals) * TAU;
+            ctx.save(); ctx.rotate(a);
+            ctx.beginPath(); ctx.moveTo(0, 0);
+            ctx.bezierCurveTo(rr * 0.4, -rr * 0.3, rr * 0.85, -rr * 0.16, rr, 0);
+            ctx.bezierCurveTo(rr * 0.85, rr * 0.16, rr * 0.4, rr * 0.3, 0, 0);
+            ctx.stroke(); ctx.restore();
+          }
+          ctx.beginPath(); ctx.arc(0, 0, rr * 0.42, 0, TAU); ctx.stroke();
         }
-        ctx.beginPath(); ctx.arc(0, 0, rr * 0.42, 0, TAU); ctx.stroke();
-        ctx.restore();
-      }
+      };
+      ctx.save();
+      ctx.translate(centerX, centerY);
+      ctx.rotate(rot);
+      glowDot(ctx, 0, 0, R0 * 1.5 * glow, '#ffc52b', 0.16 * shimmer);
+      ctx.shadowColor = '#f5a900'; ctx.shadowBlur = Math.min(22, 8 * glow * d.scale);
+      drawGeometry('#7e4100', lw * 2.8);
+      ctx.shadowColor = '#ffd641'; ctx.shadowBlur = Math.min(16, 5 * glow * d.scale);
+      drawGeometry(gold, lw * 1.35);
+      ctx.shadowBlur = 0;
+      drawGeometry(withAlpha('#fffbe5', 0.94 * shimmer), Math.max(0.45, lw * 0.28));
       ctx.restore();
     },
   },
@@ -1622,7 +1628,7 @@ export const THEME_PRESETS: ThemePreset[] = [
     id: 'greek', name: 'Hellenic Celestial', description: 'Golden ornament, constellations and soft light shafts.',
     effects: [
       { id: 'constellation', params: { color: '#ffe9bd', stars: 11 } },
-      { id: 'mandala', params: { color: '#ffd9a0', color2: '#fff0c9', size: 0.24 } },
+      { id: 'mandala', params: { size: 0.24 } },
       { id: 'light-beams', params: { color: '#ffe9bd', intensity: 0.22 } },
     ],
   },
