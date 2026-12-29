@@ -91,6 +91,7 @@ export class AssetPanel {
             <option value="all"${this.showAllStyles ? ' selected' : ''}>All worlds</option>
             ${WORLD_COLLECTIONS.map((w) => `<option value="${w.id}"${w.id === this.renderedWorld ? ' selected' : ''}>${escapeHtml(w.label)}</option>`).join('')}
           </select></label>
+          <label>Category<select aria-label="Asset category" id="asset-category-picker"></select></label>
           <button class="btn icon${this.favouritesOnly ? ' active' : ''}" data-fav title="Favourites only" aria-label="Favourites only">${icon('star', 13)}</button>
           <button class="btn icon" data-density title="Change how many artworks show per row" aria-label="Artworks per row">${this.columns}×</button>
           <button class="btn icon" data-import title="Import your own artwork" aria-label="Import artwork">${icon('upload', 13)}</button>
@@ -146,9 +147,16 @@ export class AssetPanel {
         : this.library.categories(this.store.scene.styleId, this.layer).filter((c) => c !== 'interiors');
     const label = (c: string) => rooms ? (c === 'room-views' ? 'Room views' : 'Furniture & props')
       : effects ? FAMILY_LABEL[c as keyof typeof FAMILY_LABEL] : c.charAt(0).toUpperCase() + c.slice(1);
-    this.categoryPicker.innerHTML = `<option value="all">All categories</option>`
+    const categoryOptions = `<option value="all">All categories</option>`
       + cats.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(label(c))}</option>`).join('');
+    this.categoryPicker.innerHTML = categoryOptions;
     this.categoryPicker.value = this.category;
+    const visibleCategoryPicker = qs<HTMLSelectElement>('#asset-category-picker', this.root);
+    if (visibleCategoryPicker) {
+      visibleCategoryPicker.innerHTML = categoryOptions;
+      visibleCategoryPicker.value = this.category;
+      on(visibleCategoryPicker, 'change', () => this.setCategory(visibleCategoryPicker.value));
+    }
     const subs = qs<HTMLElement>('#spiritual-subcategories', this.root);
     if (subs) {
       subs.innerHTML = effects && this.category === 'spiritual'

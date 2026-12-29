@@ -208,6 +208,19 @@ describe('application shell', () => {
     app.dispose();
   }, 60_000);
 
+  it('filters the all-looks library by category across styles', async () => {
+    const app = await mountApp({ start: null });
+    const picker = document.querySelector('#asset-category-picker') as HTMLSelectElement;
+    const categories = Array.from(picker.options).map((o) => o.value);
+    expect(categories).toContain('nature');
+    picker.value = 'nature';
+    picker.dispatchEvent(new Event('change', { bubbles: true }));
+    const cards = Array.from(document.querySelectorAll('#asset-grid .asset-card')) as HTMLElement[];
+    expect(cards.length).toBeGreaterThan(0);
+    expect(cards.every((card) => app.library.get(card.dataset.asset!)?.category === 'nature')).toBe(true);
+    app.dispose();
+  }, 60_000);
+
   it('lets the user place an asset from another look without changing their chosen style', async () => {
     const app = await mountApp({ start: null });
     expect((document.querySelector('[aria-label="Season or look"]') as HTMLSelectElement).value).toBe('all');
