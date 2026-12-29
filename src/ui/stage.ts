@@ -18,6 +18,8 @@ import { on, qs } from './dom';
 type HandleId = 'nw' | 'n' | 'ne' | 'e' | 'se' | 's' | 'sw' | 'w' | 'rot';
 
 /** Corners read as diagonal (proportional); edges as single-axis (stretch). */
+const REGION_ANIMATION_TYPES = new Set(['canopy-sway', 'grass-wind', 'stem-bend', 'water-flow', 'water-shimmer', 'waterfall-flow', 'hearth-fire', 'coffee-steam', 'sparkle']);
+
 function handleCursor(h: HandleId): string {
   if (h === 'rot') return 'grab';
   if (h === 'nw' || h === 'se') return 'nwse-resize';
@@ -238,7 +240,7 @@ export class Stage {
   private hitAnimationRegion(x: number, y: number) {
     const tol = this.pxToScene(10);
     for (const n of this.store.selected) {
-      if (n.locked || !n.animation?.enabled || !n.animation.region) continue;
+      if (n.locked || !n.animation?.enabled || !n.animation.region || !REGION_ANIMATION_TYPES.has(n.animation.type)) continue;
       for (const h of this.animationRegionHandles(n)) if (Math.hypot(h.x - x, h.y - y) < tol) return { node: n, handle: h.id };
     }
     return null;
@@ -524,7 +526,7 @@ export class Stage {
       const colour = n.locked ? '#f5c97b' : '#5eead4';
       this.outline(ctx, n, colour, px * 1.6, true);
       if (n.locked) continue;
-      if (n.kind === 'asset' && n.animation?.enabled && n.animation.region) {
+      if (n.kind === 'asset' && n.animation?.enabled && n.animation.region && REGION_ANIMATION_TYPES.has(n.animation.type)) {
         const regionPoints = this.animationRegionHandles(n);
         const corners = regionPoints.filter((h) => h.id !== 'move');
         ctx.save(); ctx.strokeStyle = '#ffd34f'; ctx.fillStyle = '#ffd34f'; ctx.lineWidth = px * 1.5;

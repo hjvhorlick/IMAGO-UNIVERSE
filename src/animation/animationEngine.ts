@@ -164,7 +164,7 @@ export class AnimationEngine {
             ? smoothstep(clamp((canopyStart - vv) / Math.max(0.05, canopyStart), 0, 1))
             : 0;
           const trunkWeight = (1 - vv) ** 2 * (1 - stiffness) * 0.22;
-          const weight = canopyWeight + trunkWeight;
+          const weight = (canopyWeight + trunkWeight) * (a.region ? regionMask2d(uu, vv, a.region) : 1);
           const branch = periodic2(u, uu * 3.1, vv * 2.3, seed, 3);
           const main = Math.sin(TAU * u) * 0.65 + Math.sin(TAU * gusts * u + 1.1) * 0.22;
           const sway = main * (1 - turb * 0.55) + branch * turb;
@@ -227,8 +227,7 @@ export class AnimationEngine {
         const field: FieldFn = (_uu, vv) => {
           let mask = 1;
           if (region) {
-            const [, ry, , rh] = region;
-            mask = regionMask(vv, ry, rh);
+            mask = regionMask2d(_uu, vv, region);
           } else if (a.type === 'water-shimmer') {
             mask = smoothstep(clamp((vv - 0.55) / 0.2, 0, 1));
           }
@@ -352,7 +351,7 @@ export class AnimationEngine {
          harmonic, so the whole field returns exactly to its start. */
       case 'sparkle':
         state.sparkle = {
-          region: meta?.rig?.region ?? [0, 0, 1, 1],
+          region: a.region ?? meta?.rig?.region ?? [0, 0, 1, 1],
           phase: u, amplitude: amp, turbulence: turb, seed,
         };
         break;
