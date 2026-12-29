@@ -595,9 +595,13 @@ describe('application shell', () => {
     toggle.checked = true;
     toggle.dispatchEvent(new Event('change', { bubbles: true }));
     expect(app.store.node(tree.id)!.animation!.enabled).toBe(true);
+    expect(app.store.node(tree.id)!.animation!.region).toEqual([0, 0, 1, 1]);
     const labels = Array.from(document.querySelectorAll('[data-body="animate"] .field-label')).map((n) => n.textContent ?? '');
     expect(labels.some((l) => l.includes('Cycle length'))).toBe(true);
     expect(labels.some((l) => l.includes('Organic variation'))).toBe(true);
+    expect(document.querySelector('[data-body="animate"]')?.textContent).toContain('Drag the gold outlined area');
+    click(Array.from(document.querySelectorAll('[data-body="animate"] button')).find((b) => b.textContent?.includes('Done adjusting area')) ?? null);
+    expect(app.store.primary).toBeFalsy();
     app.dispose();
   }, 60_000);
 

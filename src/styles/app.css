@@ -222,6 +222,8 @@ button { cursor: pointer; border: none; background: none; }
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 0 0 auto;
 }
 .rail-body { display: none; flex: 1 1 auto; min-height: 0; flex-direction: column; overflow: hidden; }
+.rail-body[data-body="animate"] { overflow-y: auto; overflow-x: hidden; }
+.rail-body[data-body="animate"] > * { flex: 0 0 auto; }
 .rail-section.open > .rail-body { display: flex; }
 .rail-pad { padding: 12px; overflow-y: auto; min-height: 0; }
 .rail-pad.tight { padding: 0; }

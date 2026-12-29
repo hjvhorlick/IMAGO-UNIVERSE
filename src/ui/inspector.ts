@@ -320,6 +320,9 @@ export class Inspector {
     if (hasEditableRegion(anim.type)) {
       const area = this.section('Animation area');
       area.appendChild(el(`<div class="field-hint">Drag the gold outlined area on the canvas to position this motion. Drag its corner dots to resize it. This area is saved with the project and affects the selected animation only.</div>`));
+      const done = el<HTMLButtonElement>('<button class="btn small block" style="margin-top:8px">Done adjusting area · deselect</button>');
+      on(done, 'click', () => this.store.select([]));
+      area.appendChild(done);
       frag.appendChild(area);
     }
 
