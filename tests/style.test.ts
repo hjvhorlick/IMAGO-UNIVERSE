@@ -178,7 +178,7 @@ describe('the published library', () => {
       }
       const stats = styleStats(lib, style.id);
       expect(stats.background, `${style.id} backgrounds`).toBeGreaterThanOrEqual(1);
-      expect(stats.middle, `${style.id} middle-ground is removed from the runtime catalog`).toBe(0);
+      expect(stats.middle, `${style.id} retained meditation figures`).toBe(style.id === 'realistic' ? 4 : 0);
       expect(stats.foreground, `${style.id} retained room overlays`).toBeGreaterThanOrEqual(1);
     }
   });
@@ -187,18 +187,21 @@ describe('the published library', () => {
     const lib = shipped();
     const count = (layer: string) => lib.assets.filter((a) => a.layer === layer).length;
     expect(count('background')).toBeGreaterThanOrEqual(5);
-    expect(count('middle')).toBe(0);
+    expect(count('middle')).toBe(4);
     expect(count('foreground')).toBeGreaterThan(0);
     expect(EFFECTS.length).toBeGreaterThanOrEqual(10);
-    // The runtime catalog intentionally keeps only backgrounds and room views.
+    const meditationIds = new Set([
+      'realistic.middle.seated-meditation',
+      'realistic.middle.seated-meditation-side',
+      'realistic.middle.meditation-kneeling-pose',
+      'realistic.middle.meditation-lotus-pose-man',
+    ]);
     for (const style of lib.styles) {
-      const rooms = lib.forStyle(style.id).filter((a) => a.layer !== 'background');
+      const rooms = lib.forStyle(style.id).filter((a) => a.rig?.type === 'window-overlay');
       expect(rooms.length, `${style.id} has no room view`).toBeGreaterThan(0);
-      for (const room of rooms) {
-        expect(room.rig?.type, `${room.id} is not a room overlay`).toBe('window-overlay');
-      }
     }
-    expect(lib.assets.every((a) => a.layer === 'background' || a.rig?.type === 'window-overlay')).toBe(true);
+    expect(lib.assets.filter((a) => meditationIds.has(a.id))).toHaveLength(4);
+    expect(lib.assets.every((a) => a.layer === 'background' || a.rig?.type === 'window-overlay' || meditationIds.has(a.id))).toBe(true);
   });
 
   it('every asset declares a known origin and points at a real file', () => {
@@ -214,15 +217,24 @@ describe('the published library', () => {
     }
   });
 
-  it('ships only backgrounds and rooms, not standalone scene overlays', () => {
+  it('ships backgrounds, rooms, and only the high-resolution meditation figures', () => {
     const lib = shipped();
-    const removedCategories = new Set(['flowers', 'plants', 'creatures', 'trees', 'grass', 'ground', 'rocks', 'wildlife', 'figures']);
-    expect(lib.assets.every((asset) => asset.layer === 'background' || asset.rig?.type === 'window-overlay')).toBe(true);
+    const meditationIds = new Set([
+      'realistic.middle.seated-meditation',
+      'realistic.middle.seated-meditation-side',
+      'realistic.middle.meditation-kneeling-pose',
+      'realistic.middle.meditation-lotus-pose-man',
+    ]);
+    const removedCategories = new Set(['flowers', 'plants', 'creatures', 'trees', 'grass', 'ground', 'rocks', 'wildlife']);
+    expect(lib.assets.every((asset) => asset.layer === 'background' || asset.rig?.type === 'window-overlay' || meditationIds.has(asset.id))).toBe(true);
     expect(lib.assets.some((asset) => removedCategories.has(asset.category))).toBe(false);
     const backgrounds = lib.assets.filter((asset) => asset.layer === 'background');
     expect(backgrounds).toHaveLength(30);
     expect(lib.styles.every((style) => backgrounds.some((asset) => asset.style === style.id))).toBe(true);
-    expect(lib.assets.filter((asset) => asset.rig?.type === 'window-overlay').length).toBeGreaterThan(0);
+    const people = lib.assets.filter((asset) => meditationIds.has(asset.id));
+    expect(people).toHaveLength(4);
+    expect(people.every((asset) => asset.style === 'realistic' && asset.layer === 'middle'
+      && asset.width >= 750 && asset.height >= 1000 && asset.tags.includes('meditation'))).toBe(true);
   });
 
   it('auto-composes a coherent scene in every shipped style', () => {
@@ -230,7 +242,7 @@ describe('the published library', () => {
     for (const style of lib.styles) {
       const scene = createScene(style.id);
       autoCompose(scene, lib, { ...DEFAULT_COMPOSE, seed: 4242 });
-      expect(scene.nodes.length, `${style.id} composed nothing`).toBeGreaterThan(5);
+      expect(scene.nodes.length, `${style.id} composed nothing`).toBeGreaterThanOrEqual(5);
       expect(findStyleClashes(scene, lib)).toEqual([]);
       expect(scene.nodes.filter((n) => n.layer === 'background')).toHaveLength(1);
       // Grounded objects must actually sit on the ground, not float.

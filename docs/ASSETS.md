@@ -2,7 +2,7 @@
 
 ## What the app ships
 
-`public/library/` is the runtime artwork catalog loaded by the app. It contains 77 entries: 30 curated non-night backgrounds and 47 complete room/window overlays. The Moonlit look and night backgrounds are not shipped; Moonlit room artwork remains available as universal room overlays. Standalone plants, animals, furniture, and other scene overlays are excluded. Each runtime entry has a full WebP used for rendering/video export and a smaller browsing thumbnail.
+`public/library/` is the runtime artwork catalog loaded by the app. It contains 81 entries: 30 curated non-night backgrounds, 47 complete room/window overlays, and four high-resolution people in meditation poses. The Moonlit look and night backgrounds are not shipped; Moonlit room artwork remains available as universal room overlays. Standalone plants, animals, furniture, and other scene overlays are excluded. Each runtime entry has a full WebP used for rendering/video export and a smaller browsing thumbnail.
 
 Procedural animation techniques and atmospheric effects remain in application code. They are not artwork files.
 
@@ -14,7 +14,7 @@ Original and intermediate source plates are intentionally **not stored in this r
 npm run assets -- --src /path/to/source-art-archive
 ```
 
-The pipeline requires Pillow and NumPy and publishes only the curated backgrounds and room/window overlays. Do not restore source plates into this repository; keep them in external storage if they need to be preserved.
+The pipeline requires Pillow and NumPy and publishes only the curated backgrounds, room/window overlays, and four allowed meditation figures. Do not restore source plates into this repository; keep them in external storage if they need to be preserved.
 
 ## Catalog
 
