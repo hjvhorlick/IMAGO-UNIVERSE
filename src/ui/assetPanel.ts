@@ -1,8 +1,8 @@
 /**
  * RAIL / Assets - the artwork browser for whichever layer is active.
  *
- * Artwork is gated by the active artistic style, including Layer 4 rooms.
- * Layer 4 effects are universal and remain available in every style.
+ * Artwork can be browsed across all artistic styles; choosing a look never
+ * blocks placement. Layer 4 effects are universal and remain available in every style.
  *
  * Placement is by drag onto the canvas. Click is a convenience that places the
  * same object at a sensible default position - it still creates an object, it

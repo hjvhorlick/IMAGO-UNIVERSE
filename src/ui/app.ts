@@ -572,10 +572,6 @@ export class App {
     const meta = this.library.get(assetId);
     if (!meta) { this.store.status('That artwork is not in the library.', 'error'); return; }
     const scene = this.store.scene;
-    if (meta.style !== scene.styleId && meta.style !== 'universal') {
-      this.store.status(`"${meta.name}" belongs to another style and cannot be mixed into layers 1-3.`, 'warn');
-      return;
-    }
     if (meta.layer === 'background') {
       const existing = scene.nodes.filter((n) => n.layer === 'background');
       this.store.pushHistory('Set background');

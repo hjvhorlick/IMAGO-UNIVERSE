@@ -208,6 +208,17 @@ describe('application shell', () => {
     app.dispose();
   }, 60_000);
 
+  it('lets the user place an asset from another look without changing their chosen style', async () => {
+    const app = await mountApp({ start: null });
+    expect((document.querySelector('[aria-label="Season or look"]') as HTMLSelectElement).value).toBe('all');
+    const crossStyle = document.querySelector('[data-asset="realistic.background.clearwater-lake"]');
+    expect(crossStyle).toBeTruthy();
+    click(crossStyle);
+    expect(app.store.scene.styleId).toBe('enchanted');
+    expect(app.store.scene.nodes.some((node) => node.assetId === 'realistic.background.clearwater-lake')).toBe(true);
+    app.dispose();
+  }, 60_000);
+
   it('starts with a look and world, groups artwork across layers, and makes rooms easy to find', async () => {
     const app = await mountApp({ start: null });
     const choose = (selector: string, value: string) => {
