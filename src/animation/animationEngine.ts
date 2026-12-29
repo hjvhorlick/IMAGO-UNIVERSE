@@ -31,6 +31,10 @@ function regionMask(vv: number, ry: number, rh: number, feather = 0.08): number 
   const edge = Math.min((vv - ry) / f, (ry + rh - vv) / f);
   return smoothstep(clamp(edge, 0, 1));
 }
+function regionMask2d(uu: number, vv: number, r: [number, number, number, number]): number {
+  const [x, y, w, h] = r;
+  return regionMask(uu, x, w, 0.06) * regionMask(vv, y, h, 0.06);
+}
 
 export interface RegionScroll {
   axis: 'x' | 'y';
@@ -180,10 +184,13 @@ export class AnimationEngine {
 
       /* Grass and bushes: anchored at the soil, tips travel furthest. */
       case 'grass-wind': {
+        const region = a.region;
         const reach = w * 0.20 * amp;
         const gusts = Math.max(1, Math.round(meta?.rig?.gusts ?? 4));
-        const field: FieldFn = (_uu, vv) => {
-          const weight = (1 - vv) ** 1.7;
+        const field: FieldFn = (uu, vv) => {
+          const localV = region ? clamp((vv - region[1]) / region[3], 0, 1) : vv;
+          const mask = region ? regionMask2d(uu, vv, region) : 1;
+          const weight = (1 - localV) ** 1.7 * mask;
           const gust = 0.62 + 0.38 * Math.sin(TAU * gusts * u + 0.7);
           const organic = periodic(u, seed, 4) * turb;
           const sway = (Math.sin(TAU * u) * 0.7 + organic * 0.9) * gust;
@@ -195,9 +202,12 @@ export class AnimationEngine {
 
       /* Flowers: the stem bends and the head lags behind it. */
       case 'stem-bend': {
+        const region = a.region;
         const reach = w * 0.16 * amp;
-        const field: FieldFn = (_uu, vv) => {
-          const stem = (1 - vv) ** 2.1;
+        const field: FieldFn = (uu, vv) => {
+          const localV = region ? clamp((vv - region[1]) / region[3], 0, 1) : vv;
+          const mask = region ? regionMask2d(uu, vv, region) : 1;
+          const stem = (1 - localV) ** 2.1 * mask;
           const headLag = vv < 0.3 ? Math.sin(TAU * u - 0.9) * 0.35 : 0;
           const sway = Math.sin(TAU * u) * 0.75 + periodic(u, seed, 3) * turb * 0.6 + headLag;
           return {
@@ -213,7 +223,7 @@ export class AnimationEngine {
       case 'water-flow':
       case 'water-shimmer': {
         const reach = w * 0.012 * amp;
-        const region = meta?.rig?.region;
+        const region = a.region ?? meta?.rig?.region;
         const field: FieldFn = (_uu, vv) => {
           let mask = 1;
           if (region) {
@@ -239,7 +249,7 @@ export class AnimationEngine {
       }
 
       case 'waterfall-flow': {
-        const region = (meta?.rig?.region ?? [0.16, 0.10, 0.68, 0.85]) as [number, number, number, number];
+        const region = (a.region ?? meta?.rig?.region ?? [0.16, 0.10, 0.68, 0.85]) as [number, number, number, number];
         const speed = typeof meta?.rig?.speed === 'number' ? meta.rig.speed : 1;
         // Multi-stage falling water: rushing curtains and droplets plunging down
         // the cascades, whitewater splash & ballistic spray at the impact line,
@@ -317,7 +327,7 @@ export class AnimationEngine {
         break;
 
       case 'hearth-fire':
-        state.flame = { region: meta?.rig?.region ?? [0.35, 0.45, 0.3, 0.3],
+        state.flame = { region: a.region ?? meta?.rig?.region ?? [0.35, 0.45, 0.3, 0.3],
           phase: u, amplitude: amp, turbulence: turb, seed };
         if (meta?.rig?.steamRegion) {
           state.steam = { region: meta.rig.steamRegion, phase: u, amplitude: amp, turbulence: turb, seed };
@@ -325,7 +335,7 @@ export class AnimationEngine {
         break;
 
       case 'coffee-steam':
-        state.steam = { region: meta?.rig?.region ?? [0.5, 0.12, 0.3, 0.65],
+        state.steam = { region: a.region ?? meta?.rig?.region ?? [0.5, 0.12, 0.3, 0.65],
           phase: u, amplitude: amp, turbulence: turb, seed };
         break;
 

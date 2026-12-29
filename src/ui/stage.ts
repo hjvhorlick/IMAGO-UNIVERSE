@@ -27,7 +27,7 @@ function handleCursor(h: HandleId): string {
 }
 
 interface DragState {
-  mode: 'move' | 'resize' | 'rotate' | 'pan' | 'water-point';
+  mode: 'move' | 'resize' | 'rotate' | 'pan' | 'water-point' | 'animation-region';
   startPointer: { x: number; y: number };
   handle?: HandleId;
   originals: { id: string; x: number; y: number; width: number; height: number; rotation: number }[];
@@ -36,6 +36,8 @@ interface DragState {
   waterIndex?: number;
   waterPoints?: WaterPoint[];
   waterFlip?: boolean;
+  animationRegion?: [number, number, number, number];
+  regionHandle?: string;
   moved: boolean;
 }
 
@@ -219,6 +221,29 @@ export class Stage {
     });
   }
 
+  private animationRegionHandles(n: SceneNode) {
+    const r = n.animation?.region;
+    if (!r) return [];
+    const pts = [
+      ['nw', r[0], r[1]], ['ne', r[0] + r[2], r[1]],
+      ['sw', r[0], r[1] + r[3]], ['se', r[0] + r[2], r[1] + r[3]],
+      ['move', r[0] + r[2] / 2, r[1] + r[3] / 2],
+    ] as const;
+    return pts.map(([id, x, y]) => {
+      const p = rotatePoint(n.x + (x - 0.5) * n.width, n.y + (y - 0.5) * n.height, n.x, n.y, rad(n.rotation));
+      return { id, x: p.x, y: p.y };
+    });
+  }
+
+  private hitAnimationRegion(x: number, y: number) {
+    const tol = this.pxToScene(10);
+    for (const n of this.store.selected) {
+      if (n.locked || !n.animation?.enabled || !n.animation.region) continue;
+      for (const h of this.animationRegionHandles(n)) if (Math.hypot(h.x - x, h.y - y) < tol) return { node: n, handle: h.id };
+    }
+    return null;
+  }
+
   private hitWaterPoint(x: number, y: number): { node: SceneNode; index: number } | null {
     const tol = this.pxToScene(9);
     for (const n of this.store.selected) {
@@ -280,6 +305,17 @@ export class Stage {
     if (e.button !== 0) return;
     const p = this.screenToScene(e.clientX, e.clientY);
 
+    const ar = this.hitAnimationRegion(p.x, p.y);
+    if (ar) {
+      this.store.pushHistory('Adjust animation area');
+      this.drag = {
+        mode: 'animation-region', startPointer: p, originals: [this.snapshot(ar.node)],
+        animationRegion: [...ar.node.animation!.region!] as [number, number, number, number],
+        regionHandle: ar.handle, panStart: { x: 0, y: 0 }, aspect: 1, moved: false,
+      };
+      (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
+      return;
+    }
     const wp = this.hitWaterPoint(p.x, p.y);
     if (wp) {
       this.store.pushHistory('Reshape water');
@@ -334,9 +370,12 @@ export class Stage {
         const p = this.screenToScene(e.clientX, e.clientY);
         // Handle cursor first: a corner must announce that it scales in
         // proportion, an edge that it stretches one axis.
+        const ar = this.hitAnimationRegion(p.x, p.y);
         const wp = this.hitWaterPoint(p.x, p.y);
         const hh = this.hitHandle(p.x, p.y);
-        if (wp) {
+        if (ar) {
+          this.sceneCanvas.style.cursor = ar.handle === 'move' ? 'move' : 'nwse-resize';
+        } else if (wp) {
           this.sceneCanvas.style.cursor = 'crosshair';
         } else if (hh) {
           this.sceneCanvas.style.cursor = handleCursor(hh.handle);
@@ -362,7 +401,21 @@ export class Stage {
       for (const o of d.originals) {
         const n = scene.nodes.find((x) => x.id === o.id);
         if (!n || n.locked) continue;
-        if (d.mode === 'water-point') {
+        if (d.mode === 'animation-region') {
+          if (!n.animation || !d.animationRegion) continue;
+          const local = rotatePoint(p.x, p.y, o.x, o.y, -rad(o.rotation));
+          const ux = (local.x - o.x) / o.width + 0.5, uy = (local.y - o.y) / o.height + 0.5;
+          const [rx, ry, rw, rh] = d.animationRegion;
+          if (d.regionHandle === 'move') {
+            n.animation.region = [clamp(ux - rw / 2, 0, 1 - rw), clamp(uy - rh / 2, 0, 1 - rh), rw, rh];
+          } else {
+            const right = d.regionHandle!.includes('e') ? clamp(ux, rx + 0.02, 1) : rx + rw;
+            const left = d.regionHandle!.includes('w') ? clamp(ux, 0, rx + rw - 0.02) : rx;
+            const bottom = d.regionHandle!.includes('s') ? clamp(uy, ry + 0.02, 1) : ry + rh;
+            const top = d.regionHandle!.includes('n') ? clamp(uy, 0, ry + rh - 0.02) : ry;
+            n.animation.region = [left, top, right - left, bottom - top];
+          }
+        } else if (d.mode === 'water-point') {
           this.applyWaterPoint(n, o, p, d);
         } else if (d.mode === 'move') {
           let dx = p.x - d.startPointer.x;
@@ -471,6 +524,18 @@ export class Stage {
       const colour = n.locked ? '#f5c97b' : '#5eead4';
       this.outline(ctx, n, colour, px * 1.6, true);
       if (n.locked) continue;
+      if (n.kind === 'asset' && n.animation?.enabled && n.animation.region) {
+        const regionPoints = this.animationRegionHandles(n);
+        const corners = regionPoints.filter((h) => h.id !== 'move');
+        ctx.save(); ctx.strokeStyle = '#ffd34f'; ctx.fillStyle = '#ffd34f'; ctx.lineWidth = px * 1.5;
+        ctx.setLineDash([px * 4, px * 3]); ctx.beginPath();
+        ctx.moveTo(corners[0].x, corners[0].y); ctx.lineTo(corners[1].x, corners[1].y);
+        ctx.lineTo(corners[3].x, corners[3].y); ctx.lineTo(corners[2].x, corners[2].y); ctx.closePath(); ctx.stroke();
+        ctx.setLineDash([]);
+        for (const h of corners) { ctx.beginPath(); ctx.arc(h.x, h.y, px * 5, 0, Math.PI * 2); ctx.fill(); }
+        const center = regionPoints.find((h) => h.id === 'move')!;
+        ctx.beginPath(); ctx.arc(center.x, center.y, px * 3, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      }
       const waterPoints = this.waterPointPositions(n);
       if (waterPoints.length) {
         ctx.save();

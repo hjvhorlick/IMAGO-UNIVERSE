@@ -80,6 +80,8 @@ export interface AnimationSettings {
   phase: number;        // 0..1 offset into the cycle
   direction: number;    // degrees for directional motion
   turbulence: number;   // 0..1 organic variation
+  /** Editable normalized animation area within the artwork: x, y, width, height. */
+  region?: [number, number, number, number];
   seed: number;
   start: number;        // seconds; effect is idle before this
   end: number;          // seconds; 0 = never stop
