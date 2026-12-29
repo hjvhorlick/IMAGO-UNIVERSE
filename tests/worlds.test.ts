@@ -1,8 +1,4 @@
-/**
- * Worlds are the background types. Looks are the styles within a world.
- * Every background in the library must belong to exactly one world category,
- * and a new world starts with its background only.
- */
+/** Runtime worlds are the curated non-night background collection. */
 import { describe, expect, it } from 'vitest';
 import { WORLD_CATEGORIES, backgroundFor, createWorldScene, listWorlds, worldIdOf } from '../src/scene/worlds';
 import fs from 'node:fs';
@@ -10,68 +6,39 @@ import path from 'node:path';
 import { AssetLibrary } from '../src/assets/library';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-
-/** The real shipped library, so the category rules are checked against what the app ships. */
 function testLibrary() {
   const lib = new AssetLibrary();
   lib.manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/library/manifest.json'), 'utf8'));
   return lib;
 }
 
-describe('world categories', () => {
+describe('curated worlds', () => {
   const lib = testLibrary();
-  const bgs = lib.assets.filter((a) => a.layer === 'background');
+  const backgrounds = lib.assets.filter((a) => a.layer === 'background');
 
-  it('lists every background in the library under exactly one world', () => {
+  it('ships exactly 30 backgrounds with variety across four non-night looks', () => {
+    expect(backgrounds).toHaveLength(30);
+    expect(new Set(backgrounds.map((a) => a.style))).toEqual(new Set(['enchanted', 'autumn', 'realistic', 'winter']));
+    expect(backgrounds.every((a) => a.style !== 'moonlit' && !a.themes.includes('night'))).toBe(true);
+    expect(lib.styles.map((s) => s.id)).not.toContain('moonlit');
+  });
+
+  it('lists each background exactly once in a fitting category', () => {
     const worlds = listWorlds(lib);
-    const ids = worlds.map((w) => w.id);
-    expect(new Set(ids).size).toBe(ids.length);
-    expect(worlds.flatMap((w) => w.looks).length).toBe(bgs.length);
+    expect(worlds).toHaveLength(30);
+    expect(worlds.every((w) => w.categoryId !== 'other')).toBe(true);
+    expect(worlds.flatMap((w) => w.looks)).toHaveLength(backgrounds.length);
+    const categoryIds = WORLD_CATEGORIES.flatMap((c) => c.worlds);
+    expect(new Set(categoryIds).size).toBe(categoryIds.length);
+    expect(new Set(categoryIds)).toEqual(new Set(worlds.map((w) => w.id)));
+    expect(WORLD_CATEGORIES.some((c) => c.id === 'night')).toBe(false);
   });
 
-  it('places every world in one category, and no category lists a world twice', () => {
-    const listed = WORLD_CATEGORIES.flatMap((c) => c.worlds);
-    expect(new Set(listed).size).toBe(listed.length);
-    for (const w of listWorlds(lib)) {
-      expect(w.categoryId, `${w.id} has no category`).not.toBe('other');
-    }
-  });
-
-  it('ships native 2.7K master plates for upgraded photographic worlds', () => {
-    for (const id of ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-river', 'clearwater-bird', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background', 'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary', 'rainy-moss-garden', 'pine-forest-retreat', 'waterfall-garden-world', 'alpine-meadow-retreat', 'willow-river-marsh', 'misty-waterfall-basin']) {
-      const plate = lib.get(`realistic.background.${id}`);
-      expect(plate, `${id} missing`).toBeTruthy();
-      expect(plate!.width).toBe(2720);
-      expect(plate!.height).toBe(1530);
-    }
-  });
-
-  it('holds the photographic worlds in the realistic category', () => {
-    const realistic = WORLD_CATEGORIES.find((c) => c.id === 'realistic');
-    expect(realistic).toBeTruthy();
-    expect(realistic!.worlds).toEqual([
-      'clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river',
-      'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river',
-      'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background',
-      'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck',
-      'autumn-zen-garden', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary',
-      'rainy-moss-garden', 'pine-forest-retreat', 'waterfall-garden-world', 'alpine-meadow-retreat', 'willow-river-marsh', 'misty-waterfall-basin', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'elevated-bamboo-courtyard-world', 'elevated-alpine-pond-world', 'elevated-rain-garden-world', 'elevated-desert-courtyard-world', 'elevated-maple-courtyard-world', 'elevated-lakeside-cabin-world', 'elevated-creek-footbridge-world', 'elevated-rocky-cove-world',
-    ]);
-    const realisticWorlds = listWorlds(lib).filter((w) => w.categoryId === 'realistic').map((w) => w.id);
-    expect(realisticWorlds.sort()).toEqual([
-      'bamboo-pavilion-retreat', 'clearwater-bird', 'clearwater-lake', 'clearwater-river',
-      'clearwater-waterfall', 'coastal-cliff-retreat', 'desert-meditation-dawn', 'elevated-alpine-pond-world', 'elevated-bamboo-courtyard-world', 'elevated-creek-footbridge-world', 'elevated-desert-courtyard-world', 'elevated-lakeside-cabin-world', 'elevated-maple-courtyard-world', 'elevated-rain-garden-world', 'elevated-rocky-cove-world', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'forest-pond', 'forest-stream', 'misty-mountain-yoga-retreat', 'misty-waterfall-basin',
-      'mountain-lake-sanctuary', 'mountain-river', 'ocean-cove', 'pine-forest-retreat',
-      'quiet-coastal-cove', 'rainy-moss-garden', 'rocky-highland-lake', 'sunlit-yoga-studio', 'temple-garden-background',
-      'waterfall-garden-world', 'alpine-meadow-retreat', 'willow-river-marsh', 'woodland-river-bend', 'woodland-waterfall', 'woodland-yoga-deck',
-    ]);
-  });
-
-  it('treats the three styles as looks of the same world, not as separate worlds', () => {
-    const multi = listWorlds(lib).filter((w) => w.looks.length > 1);
-    expect(multi.length).toBeGreaterThan(0);
-    for (const w of listWorlds(lib)) {
-      expect(['enchanted', 'moonlit', 'autumn']).not.toContain(w.id);
+  it('keeps a mix of woodland, highland, water, coastal, desert and courtyard scenes', () => {
+    const ids = new Set(backgrounds.map(worldIdOf));
+    for (const id of ['forest-hollow', 'crystal-highlands', 'clearwater-lake', 'ocean-cove',
+      'desert-meditation-dawn', 'elevated-bamboo-courtyard-world', 'frostfall-valley']) {
+      expect(ids.has(id), `${id} should represent a distinct scene type`).toBe(true);
     }
   });
 });
@@ -80,31 +47,21 @@ describe('creating a world', () => {
   const lib = testLibrary();
 
   it('starts with exactly one node: the chosen background, locked', () => {
-    const w = listWorlds(lib).find((x) => x.id === 'enchanted-lake')!;
-    const scene = createWorldScene(lib, { worldId: w.id, styleId: w.looks[0], name: 'Lake' });
-    expect(scene.nodes.length).toBe(1);
+    const scene = createWorldScene(lib, { worldId: 'enchanted-lake', styleId: 'enchanted', name: 'Lake' });
+    expect(scene.nodes).toHaveLength(1);
     expect(scene.nodes[0].layer).toBe('background');
     expect(scene.nodes[0].locked).toBe(true);
     expect(scene.worldId).toBe('enchanted-lake');
   });
 
-  it('switches look within the same world without changing the world', () => {
-    const w = listWorlds(lib).find((x) => x.looks.length > 1)!;
-    const other = w.looks[1];
-    const scene = createWorldScene(lib, { worldId: w.id, styleId: other });
-    expect(scene.styleId).toBe(other);
-    expect(scene.worldId).toBe(w.id);
-    expect(scene.nodes[0].assetId).toBe(`${other}.background.${w.id}`);
-  });
-
-  it('refuses a look that the world does not have', () => {
+  it('refuses a missing background or removed night look', () => {
     expect(() => createWorldScene(lib, { worldId: 'no-such-world', styleId: 'enchanted' })).toThrow();
-    expect(backgroundFor(lib, 'no-such-world', 'enchanted')).toBeUndefined();
+    expect(() => createWorldScene(lib, { worldId: 'enchanted-lake', styleId: 'moonlit' })).toThrow();
+    expect(backgroundFor(lib, 'moonlit-glade', 'moonlit')).toBeUndefined();
   });
 
-  it('derives the world id from the background file name', () => {
-    for (const bg of lib.assets.filter((a) => a.layer === 'background')) {
-      expect(bg.id).toBe(`${bg.style}.background.${worldIdOf(bg)}`);
-    }
+  it('derives each world id from its background file name', () => {
+    const backgrounds = lib.assets.filter((a) => a.layer === 'background');
+    for (const bg of backgrounds) expect(bg.id).toBe(`${bg.style}.background.${worldIdOf(bg)}`);
   });
 });

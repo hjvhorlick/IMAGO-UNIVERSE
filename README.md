@@ -28,7 +28,7 @@ npm run dev          # http://localhost:5173
 | `npm test` | 203 unit / integration / UI tests (Vitest) |
 | `npm run typecheck` | `tsc --noEmit`, strict |
 | `npm run render-check` | Headless pixel verification of the real render pipeline |
-| `npm run assets` | Rebuild the runtime art library and `docs/ASSET_CATALOG.md` from `assets-src/` (needs Pillow + numpy, ~11 min) |
+| `npm run assets -- --src <source-archive>` | Rebuild the curated runtime art library from a separately stored source-art archive (needs Pillow + numpy) |
 
 The app opens empty with the **world picker** showing. A world is a background type (for example
 "enchanted lake" or "celestial observatory"), grouped into categories. Its looks (enchanted, moonlit,
@@ -58,36 +58,7 @@ not shown in the library, while effects remain available with every look.
 
 ## What is implemented
 
-**Asset library** — 307 assets across 5 styles, with fairy/Norse/Chinese/Japanese-inspired vistas,
-a celestial observatory, a moonlit waterside and a lotus sanctuary with animated water, a timber
-meditation pavilion and close-up lotus blossoms. Placeable Chinese-inspired moon gate, Japanese-inspired
-stone lantern and Norse-inspired dragon boat add garden and waterside details. A fairy mushroom cottage, Japanese-inspired garden bridge and Norse-inspired stone well are also separately placeable.
-Detailed close-up flowers, including dahlias, sunflowers and white orchids, add foreground variety.
-Thirteen placeable creatures — a white stag, red fox, mute swans, koi, butterflies, a great owl, a rabbit,
-a squirrel, mallards, a hedgehog, a fawn, a frog and a flock of songbirds — each arrive still, with optional
-breathing, swimming or fluttering motion.
-**Frostfall** is an independently painted winter look — snow-laden pines, frosted bare branches, a
-frozen lake and an icicle pavilion — rather than another recolouring of the fantasy plates.
-**Clearwater** is a fifth, ultra-realistic photographic look built around water: refraction, caustics on
-the bed, and a **sparkle** animation that scatters specular glints which wink in and out across wet
-surfaces. A photographic **Clearwater Falls** pours over a mossy cliff: the painted water itself is
-lifted onto its own layer and pushed down the cascades while the rock stays still, with spray,
-hovering mist and plunge-pool ripples. It ships five photographic rooms — modern Japanese and open-plan, in wood and stone, with
-floor-to-roof glass that keys out into a real opening — each with a fireplace whose fire is optional,
-plus minimal oak and linen furniture. Two placeable photographic fireplaces have the same optional
-fire, now with glowing embers lifting off the bed and dying as they rise. Five photographic figures
-in meditation — seated, seated in profile, standing prayer, tree and mountain poses — arrive still,
-with slow breathing as an option. Eight room views reveal the current composition
-through their windows, including present-day timber-beamed rooms as well as modern and futuristic
-high-ceiling spaces, and an asymmetrical brick-and-timber room with windows on adjoining walls.
-Animated fireplaces, a steaming coffee cup and contemporary furniture and doors
-can be placed independently, including an oak bookshelf, potted fig and floor lamp. Assets come in Enchanted,
-Moonlit and Autumn palettes.
-Rich metadata includes
-dimensions, alpha, depth, perspective, ground-contact point, lighting direction, palette,
-animation capabilities, rig and variants. Visual browser with categories, search, theme filters,
-thumbnails, favourites, preview, import and remove. Imported files are stored in IndexedDB and
-survive reloads.
+**Runtime artwork** — 77 assets: 30 curated non-night backgrounds and 47 room overlays, across four active looks (Enchanted, Autumn, Clearwater and Frostfall). The Moonlit look and all night backgrounds are removed. Its room artwork is retained as universal room overlays, available with any remaining look. Standalone plants, animals, furniture and other scene overlays are excluded. Animation techniques and atmospheric effects remain in the app code. Original/intermediate art sources are not stored in this repository; only the curated runtime images are included.
 
 **Composition** — grounding to a depth-dependent ground line, depth scaling, occlusion ordering,
 contact shadows sheared to the light direction, distance haze and per-style colour grading.
@@ -199,8 +170,8 @@ src/
   export/      export manager, capability detection, presets
   ui/          application shell, stage, panels, dialogs
   styles/      design system
-assets-src/plates/<layer>/  source artwork plates (pipeline input), one folder per layer
-public/library/<style>/<layer>/  runtime WebP assets + thumbs/ + manifest.json
+public/library/<style>/<layer>/  curated runtime WebP assets + thumbs/ + manifest.json
+(offline source artwork is intentionally stored outside this repository)
 docs/ASSET_CATALOG.md  every asset with a thumbnail, grouped by style and layer
 tools/         asset preparation pipeline, headless render verification
 tests/         203 tests across 19 files
