@@ -35,6 +35,10 @@ function regionMask2d(uu: number, vv: number, r: [number, number, number, number
   const [x, y, w, h] = r;
   return regionMask(uu, x, w, 0.06) * regionMask(vv, y, h, 0.06);
 }
+const FULL_REGION: [number, number, number, number] = [0, 0, 1, 1];
+function isCustomRegion(r: [number, number, number, number] | undefined) {
+  return !!r && (r[0] > 0.001 || r[1] > 0.001 || r[2] < 0.999 || r[3] < 0.999);
+}
 
 export interface RegionScroll {
   axis: 'x' | 'y';
@@ -275,10 +279,13 @@ export class AnimationEngine {
 
       case 'ripple': {
         const reach = Math.min(w, h) * 0.02 * amp;
+        const region = a.region ?? FULL_REGION;
         const field: FieldFn = (uu, vv) => {
-          const dx0 = uu - 0.5, dy0 = vv - 0.5;
-          const r = Math.hypot(dx0, dy0) * 2;
-          const wave = Math.sin(TAU * (r * 3 - u * 2)) * Math.max(0, 1 - r);
+          const dx0 = (uu - region[0] - region[2] / 2) / region[2];
+          const dy0 = (vv - region[1] - region[3] / 2) / region[3];
+          const r = Math.hypot(dx0, dy0) * 1.4;
+          const mask = regionMask2d(uu, vv, region);
+          const wave = Math.sin(TAU * (r * 3 - u * 2)) * Math.max(0, 1 - r) * mask;
           return { dx: wave * reach * (dx0 / (r || 1)), dy: wave * reach * (dy0 / (r || 1)) };
         };
         state.warp = {
@@ -288,13 +295,13 @@ export class AnimationEngine {
       }
 
       case 'flag-wave': {
-        const reach = h * 0.14 * amp;
+        const reach = h * 0.14 * amp, region = a.region ?? FULL_REGION;
         const field: FieldFn = (uu, vv) => {
-          const anchor = uu ** 1.3;
+          const anchor = uu ** 1.3, mask = regionMask2d(uu, vv, region);
           return {
             dx: 0,
-            dy: Math.sin(TAU * (uu * 2 - u * 2)) * reach * anchor
-              + Math.sin(TAU * (uu * 4 - u * 3)) * reach * 0.3 * anchor * (0.5 + vv * 0.5),
+            dy: (Math.sin(TAU * (uu * 2 - u * 2)) * reach * anchor
+              + Math.sin(TAU * (uu * 4 - u * 3)) * reach * 0.3 * anchor * (0.5 + vv * 0.5)) * mask,
           };
         };
         state.warp = {
@@ -305,21 +312,42 @@ export class AnimationEngine {
 
       case 'float': {
         const rx = w * 0.05 * amp, ry = h * 0.06 * amp;
-        state.offsetX = Math.sin(TAU * u) * rx + periodic(u, seed, 3) * rx * turb;
-        state.offsetY = Math.sin(TAU * 2 * u + 1.2) * ry * 0.6 + periodic(u, seed + 9, 3) * ry * turb;
-        state.rotation = Math.sin(TAU * u + 0.4) * 2.2 * amp;
+        const dx = Math.sin(TAU * u) * rx + periodic(u, seed, 3) * rx * turb;
+        const dy = Math.sin(TAU * 2 * u + 1.2) * ry * 0.6 + periodic(u, seed + 9, 3) * ry * turb;
+        if (isCustomRegion(a.region)) {
+          const r = a.region!;
+          state.warp = { mode: 'mesh', cols: 7, rows: 9, field: (uu, vv) => {
+            const m = regionMask2d(uu, vv, r); return { dx: dx * m, dy: dy * m };
+          } };
+        } else { state.offsetX = dx; state.offsetY = dy; state.rotation = Math.sin(TAU * u + 0.4) * 2.2 * amp; }
         break;
       }
 
-      case 'spin':
-        state.rotation = 360 * frac(u) * (dirY >= 0 ? 1 : -1);
+      case 'spin': {
+        if (isCustomRegion(a.region)) {
+          const r = a.region!, theta = TAU * frac(u) * (dirY >= 0 ? 1 : -1);
+          state.warp = { mode: 'mesh', cols: 9, rows: 9, field: (uu, vv) => {
+            const m = regionMask2d(uu, vv, r), dx = (uu - r[0] - r[2] / 2) * w, dy = (vv - r[1] - r[3] / 2) * h;
+            return { dx: ((Math.cos(theta) - 1) * dx - Math.sin(theta) * dy) * m,
+              dy: (Math.sin(theta) * dx + (Math.cos(theta) - 1) * dy) * m };
+          } };
+        } else state.rotation = 360 * frac(u) * (dirY >= 0 ? 1 : -1);
         break;
+      }
 
-      case 'pulse':
-        state.scale = 1 + Math.sin(TAU * u) * 0.07 * amp;
+      case 'pulse': {
+        const pulse = Math.sin(TAU * u) * 0.07 * amp;
+        if (isCustomRegion(a.region)) {
+          const r = a.region!;
+          state.warp = { mode: 'mesh', cols: 9, rows: 9, field: (uu, vv) => {
+            const m = regionMask2d(uu, vv, r);
+            return { dx: (uu - r[0] - r[2] / 2) * w * pulse * m, dy: (vv - r[1] - r[3] / 2) * h * pulse * m };
+          } };
+        } else state.scale = 1 + pulse;
         state.alpha = 1 - (0.5 + 0.5 * Math.sin(TAU * u + Math.PI)) * 0.25 * amp;
         state.glow = (0.5 + 0.5 * Math.sin(TAU * u)) * amp * 0.6;
         break;
+      }
 
       case 'lantern-glow':
         state.glow = (0.55 + 0.45 * Math.sin(TAU * u)) * (0.35 + amp * 0.65);
@@ -340,7 +368,7 @@ export class AnimationEngine {
 
       case 'cloud-drift': {
         state.scroll = {
-          axis: 'x', region: [0, 0, 1, 0.42], cycles: 1, feather: 0.22, wobble: 0,
+          axis: 'x', region: a.region ?? [0, 0, 1, 0.42], cycles: 1, feather: 0.22, wobble: 0,
           direction: -1,   // clouds drift left; unchanged from before
         };
         break;
@@ -356,10 +384,18 @@ export class AnimationEngine {
         };
         break;
 
-      case 'parallax':
-        state.scale = 1 + Math.sin(TAU * u) * 0.012 * amp + 0.012 * amp;
-        state.offsetY = Math.sin(TAU * u) * h * 0.004 * amp;
+      case 'parallax': {
+        const scale = Math.sin(TAU * u) * 0.012 * amp + 0.012 * amp;
+        const offset = Math.sin(TAU * u) * h * 0.004 * amp;
+        if (isCustomRegion(a.region)) {
+          const r = a.region!;
+          state.warp = { mode: 'mesh', cols: 8, rows: 8, field: (uu, vv) => {
+            const m = regionMask2d(uu, vv, r);
+            return { dx: (uu - 0.5) * w * scale * m, dy: ((vv - 0.5) * h * scale + offset) * m };
+          } };
+        } else { state.scale = 1 + scale; state.offsetY = offset; }
         break;
+      }
 
       /* Animals. Three different problems, three different techniques.
          All of them are subtle on purpose: a creature that visibly pulses or
@@ -372,8 +408,10 @@ export class AnimationEngine {
         const rise = h * 0.011 * amp, lean = w * 0.007 * amp;
         const breath = Math.sin(TAU * u) * 0.75 + periodic(u, seed, 3) * turb * 0.35;
         const shift = Math.sin(TAU * u + 1.1) * 0.7 + periodic(u, seed + 5, 3) * turb * 0.4;
-        const field: FieldFn = (_uu, vv) => {
-          const up = (1 - vv) ** 1.6;   // 0 at the feet, 1 at the shoulders
+        const region = a.region ?? FULL_REGION;
+        const field: FieldFn = (uu, vv) => {
+          const localV = clamp((vv - region[1]) / region[3], 0, 1);
+          const up = (1 - localV) ** 1.6 * regionMask2d(uu, vv, region);
           return { dx: shift * lean * up, dy: -breath * rise * up };
         };
         state.warp = {
@@ -388,10 +426,21 @@ export class AnimationEngine {
          the whole group drifts together like a loose Swarm. */
       case 'flutter': {
         const beats = Math.max(2, Math.round(a.loop * 2.5));   // integer, so it loops
-        state.offsetX = (Math.sin(TAU * u) * 0.6 + periodic(u, seed, 3) * turb * 0.5) * w * 0.035 * amp;
-        state.offsetY = (Math.sin(TAU * 2 * u + 0.9) * 0.5 + periodic(u, seed + 7, 3) * turb * 0.5) * h * 0.05 * amp;
-        state.rotation = Math.sin(TAU * u + 0.3) * 3.5 * amp + periodic(u, seed + 3, 3) * turb * 2 * amp;
-        state.scale = 1 + Math.sin(TAU * beats * u) * 0.045 * amp;
+        const dx = (Math.sin(TAU * u) * 0.6 + periodic(u, seed, 3) * turb * 0.5) * w * 0.035 * amp;
+        const dy = (Math.sin(TAU * 2 * u + 0.9) * 0.5 + periodic(u, seed + 7, 3) * turb * 0.5) * h * 0.05 * amp;
+        const pulse = Math.sin(TAU * beats * u) * 0.045 * amp;
+        if (isCustomRegion(a.region)) {
+          const r = a.region!;
+          state.warp = { mode: 'mesh', cols: 8, rows: 8, field: (uu, vv) => {
+            const m = regionMask2d(uu, vv, r);
+            return { dx: dx * m + (uu - r[0] - r[2] / 2) * w * pulse * m,
+              dy: dy * m + (vv - r[1] - r[3] / 2) * h * pulse * m };
+          } };
+        } else {
+          state.offsetX = dx; state.offsetY = dy;
+          state.rotation = Math.sin(TAU * u + 0.3) * 3.5 * amp + periodic(u, seed + 3, 3) * turb * 2 * amp;
+          state.scale = 1 + pulse;
+        }
         break;
       }
 
@@ -400,18 +449,19 @@ export class AnimationEngine {
          over a school and as a gentle current under floating birds. */
       case 'swim': {
         const rx = w * 0.045 * amp, ry = h * 0.032 * amp;
-        state.offsetX = Math.sin(TAU * u) * rx + periodic(u, seed, 3) * rx * turb * 0.6;
-        state.offsetY = Math.sin(TAU * 2 * u + 0.7) * ry + periodic(u, seed + 4, 3) * ry * turb * 0.6;
-        state.rotation = Math.sin(TAU * u + 0.5) * 4.5 * amp;
-        const reach = w * 0.013 * amp;
-        const field: FieldFn = (uu, _vv) => ({
-          dx: Math.sin(TAU * (uu * 1.5 - u)) * reach,
-          dy: Math.cos(TAU * (uu * 1.5 - u)) * reach * 0.35,
-        });
-        state.warp = {
-          mode: 'mesh', cols: Math.max(8, Math.round(12 * detail)),
-          rows: Math.max(4, Math.round(6 * detail)), field, active: [0, 1],
+        const dx = Math.sin(TAU * u) * rx + periodic(u, seed, 3) * rx * turb * 0.6;
+        const dy = Math.sin(TAU * 2 * u + 0.7) * ry + periodic(u, seed + 4, 3) * ry * turb * 0.6;
+        const reach = w * 0.013 * amp, region = a.region ?? FULL_REGION;
+        const field: FieldFn = (uu, vv) => {
+          const m = regionMask2d(uu, vv, region);
+          return { dx: Math.sin(TAU * (uu * 1.5 - u)) * reach * m,
+            dy: Math.cos(TAU * (uu * 1.5 - u)) * reach * 0.35 * m };
         };
+        if (isCustomRegion(a.region)) state.warp = { mode: 'mesh', cols: 8, rows: 6, field };
+        else {
+          state.offsetX = dx; state.offsetY = dy; state.rotation = Math.sin(TAU * u + 0.5) * 4.5 * amp;
+          state.warp = { mode: 'mesh', cols: Math.max(8, Math.round(12 * detail)), rows: Math.max(4, Math.round(6 * detail)), field, active: [0, 1] };
+        }
         break;
       }
 

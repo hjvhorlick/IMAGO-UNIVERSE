@@ -18,7 +18,7 @@ import { on, qs } from './dom';
 type HandleId = 'nw' | 'n' | 'ne' | 'e' | 'se' | 's' | 'sw' | 'w' | 'rot';
 
 /** Corners read as diagonal (proportional); edges as single-axis (stretch). */
-const REGION_ANIMATION_TYPES = new Set(['canopy-sway', 'grass-wind', 'stem-bend', 'water-flow', 'water-shimmer', 'waterfall-flow', 'hearth-fire', 'coffee-steam', 'sparkle']);
+const REGION_ANIMATION_TYPES = new Set(['canopy-sway', 'grass-wind', 'stem-bend', 'water-flow', 'water-shimmer', 'waterfall-flow', 'hearth-fire', 'coffee-steam', 'sparkle', 'ripple', 'flag-wave', 'float', 'spin', 'pulse', 'lantern-glow', 'parallax', 'creature-breathe', 'flutter', 'swim', 'cloud-drift']);
 
 function handleCursor(h: HandleId): string {
   if (h === 'rot') return 'grab';

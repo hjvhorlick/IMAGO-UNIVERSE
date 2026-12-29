@@ -290,6 +290,16 @@ describe('animation engine', () => {
     expect(Math.abs(inside.dx)).toBeGreaterThan(0.1);
   });
 
+  it('localizes a generic animation to the user-sized region', () => {
+    const { scene, nodeId } = sceneWithAnim('float');
+    const node = scene.nodes.find((n) => n.id === nodeId)!;
+    node.animation!.region = [0.35, 0.25, 0.3, 0.4];
+    const s = engine.evaluate(scene, node, 1.5, loops, lib.get(node.assetId), 'export');
+    expect(s.warp).toBeTruthy();
+    expect(Math.abs(s.warp!.field(0.05, 0.45).dx)).toBeLessThan(0.001);
+    expect(Math.abs(s.warp!.field(0.5, 0.45).dx)).toBeGreaterThan(0.1);
+  });
+
   it('applies the movable area to fire, flowers and waterfall animations', () => {
     for (const type of ['hearth-fire', 'stem-bend', 'waterfall-flow'] as AnimationType[]) {
       const { scene, nodeId } = sceneWithAnim(type);

@@ -260,7 +260,7 @@ export class Inspector {
     const head = this.section(`Animate - ${node.name}`);
     if (!node.animation) node.animation = makeAnimation('none', Math.floor(Math.random() * 1e6));
     const anim = node.animation;
-    const hasEditableRegion = (type: AnimationType) => ['canopy-sway', 'grass-wind', 'stem-bend', 'water-flow', 'water-shimmer', 'waterfall-flow', 'hearth-fire', 'coffee-steam', 'sparkle'].includes(type);
+    const hasEditableRegion = (type: AnimationType) => type !== 'none';
     const defaultRegion = (type: AnimationType): [number, number, number, number] => {
       if (meta?.rig?.region) return [...meta.rig.region] as [number, number, number, number];
       if (type === 'water-shimmer') return [0, 0.55, 1, 0.45];
