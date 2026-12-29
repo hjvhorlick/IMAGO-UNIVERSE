@@ -208,6 +208,30 @@ describe('application shell', () => {
     app.dispose();
   }, 60_000);
 
+  it('filters the all-looks library by category across styles', async () => {
+    const app = await mountApp({ start: null });
+    const picker = document.querySelector('#category-picker') as HTMLSelectElement;
+    const categories = Array.from(picker.options).map((o) => o.value);
+    expect(categories).toContain('nature');
+    picker.value = 'nature';
+    picker.dispatchEvent(new Event('change', { bubbles: true }));
+    const cards = Array.from(document.querySelectorAll('#asset-grid .asset-card')) as HTMLElement[];
+    expect(cards.length).toBeGreaterThan(0);
+    expect(cards.every((card) => app.library.get(card.dataset.asset!)?.category === 'nature')).toBe(true);
+    app.dispose();
+  }, 60_000);
+
+  it('lets the user place an asset from another look without changing their chosen style', async () => {
+    const app = await mountApp({ start: null });
+    expect((document.querySelector('[aria-label="Season or look"]') as HTMLSelectElement).value).toBe('all');
+    const crossStyle = document.querySelector('[data-asset="realistic.background.clearwater-lake"]');
+    expect(crossStyle).toBeTruthy();
+    click(crossStyle);
+    expect(app.store.scene.styleId).toBe('enchanted');
+    expect(app.store.scene.nodes.some((node) => node.assetId === 'realistic.background.clearwater-lake')).toBe(true);
+    app.dispose();
+  }, 60_000);
+
   it('starts with a look and world, groups artwork across layers, and makes rooms easy to find', async () => {
     const app = await mountApp({ start: null });
     const choose = (selector: string, value: string) => {
@@ -571,9 +595,13 @@ describe('application shell', () => {
     toggle.checked = true;
     toggle.dispatchEvent(new Event('change', { bubbles: true }));
     expect(app.store.node(tree.id)!.animation!.enabled).toBe(true);
+    expect(app.store.node(tree.id)!.animation!.region).toEqual([0, 0, 1, 1]);
     const labels = Array.from(document.querySelectorAll('[data-body="animate"] .field-label')).map((n) => n.textContent ?? '');
     expect(labels.some((l) => l.includes('Cycle length'))).toBe(true);
     expect(labels.some((l) => l.includes('Organic variation'))).toBe(true);
+    expect(document.querySelector('[data-body="animate"]')?.textContent).toContain('Drag the gold outlined area');
+    click(Array.from(document.querySelectorAll('[data-body="animate"] button')).find((b) => b.textContent?.includes('Done adjusting area')) ?? null);
+    expect(app.store.primary).toBeFalsy();
     app.dispose();
   }, 60_000);
 

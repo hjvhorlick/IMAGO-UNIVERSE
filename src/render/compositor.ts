@@ -138,6 +138,12 @@ export class Compositor {
     const cy = node.y + state.offsetY;
 
     ctx.save();
+    // The scene compositor defaults to nearest-neighbour sampling to preserve
+    // static source pixels. During subpixel deformation that makes pixels snap
+    // between adjacent samples from frame to frame, producing visible shimmer,
+    // flicker and apparent dropouts. Smooth sampling is essential for motion.
+    ctx.imageSmoothingEnabled = state.animated || state.warp !== null;
+    if (ctx.imageSmoothingEnabled) ctx.imageSmoothingQuality = 'high';
     ctx.globalAlpha = clamp(node.opacity * state.alpha, 0, 1);
     ctx.globalCompositeOperation = (node.blend || 'source-over') as GlobalCompositeOperation;
 

@@ -279,6 +279,52 @@ describe('animation engine', () => {
     expect(Math.abs(tip.dx)).toBeGreaterThan(1);
   });
 
+  it('lets the user place and resize the grass motion zone', () => {
+    const { scene, nodeId } = sceneWithAnim('grass-wind');
+    const node = scene.nodes.find((n) => n.id === nodeId)!;
+    node.animation!.region = [0.4, 0.2, 0.2, 0.35];
+    const s = engine.evaluate(scene, node, 1.5, loops, lib.get(node.assetId), 'export');
+    const outside = s.warp!.field(0.1, 0.35);
+    const inside = s.warp!.field(0.5, 0.35);
+    expect(Math.abs(outside.dx)).toBeLessThan(0.001);
+    expect(Math.abs(inside.dx)).toBeGreaterThan(0.1);
+  });
+
+  it('offers faster seamless cycles for slow motion', () => {
+    const { scene, nodeId } = sceneWithAnim('water-flow');
+    const node = scene.nodes.find((n) => n.id === nodeId)!;
+    const meta = lib.get(node.assetId);
+    node.animation!.region = [0, 0, 1, 1];
+    node.animation!.speed = 1;
+    const normal = engine.evaluate(scene, node, 1, loops, meta, 'export');
+    node.animation!.speed = 2;
+    const faster = engine.evaluate(scene, node, 0.5, loops, meta, 'export');
+    expect(faster.warp!.field(0.42, 0.37).dx).toBeCloseTo(normal.warp!.field(0.42, 0.37).dx, 8);
+  });
+
+  it('localizes a generic animation to the user-sized region', () => {
+    const { scene, nodeId } = sceneWithAnim('float');
+    const node = scene.nodes.find((n) => n.id === nodeId)!;
+    node.animation!.region = [0.35, 0.25, 0.3, 0.4];
+    const s = engine.evaluate(scene, node, 1.5, loops, lib.get(node.assetId), 'export');
+    expect(s.warp).toBeTruthy();
+    expect(Math.abs(s.warp!.field(0.05, 0.45).dx)).toBeLessThan(0.001);
+    expect(Math.abs(s.warp!.field(0.5, 0.45).dx)).toBeGreaterThan(0.1);
+  });
+
+  it('applies the movable area to fire, flowers and waterfall animations', () => {
+    for (const type of ['hearth-fire', 'stem-bend', 'waterfall-flow'] as AnimationType[]) {
+      const { scene, nodeId } = sceneWithAnim(type);
+      const node = scene.nodes.find((n) => n.id === nodeId)!;
+      const region: [number, number, number, number] = [0.23, 0.31, 0.42, 0.37];
+      node.animation!.region = region;
+      const state = engine.evaluate(scene, node, 1.2, loops, lib.get(node.assetId), 'export');
+      if (type === 'hearth-fire') expect(state.flame?.region).toEqual(region);
+      if (type === 'waterfall-flow') expect(state.fall?.region).toEqual(region);
+      if (type === 'stem-bend') expect(Math.abs(state.warp!.field(0.05, 0.5).dx)).toBeLessThan(0.001);
+    }
+  });
+
   it('respects start and stop windows', () => {
     const { scene, nodeId } = sceneWithAnim('float');
     const node = scene.nodes.find((n) => n.id === nodeId)!;

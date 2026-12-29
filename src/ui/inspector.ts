@@ -260,6 +260,13 @@ export class Inspector {
     const head = this.section(`Animate - ${node.name}`);
     if (!node.animation) node.animation = makeAnimation('none', Math.floor(Math.random() * 1e6));
     const anim = node.animation;
+    const hasEditableRegion = (type: AnimationType) => type !== 'none';
+    const defaultRegion = (type: AnimationType): [number, number, number, number] => {
+      if (meta?.rig?.region) return [...meta.rig.region] as [number, number, number, number];
+      if (type === 'water-shimmer') return [0, 0.55, 1, 0.45];
+      return [0, 0, 1, 1];
+    };
+    if (anim.enabled && hasEditableRegion(anim.type) && !anim.region) anim.region = defaultRegion(anim.type);
 
     head.appendChild(toggleField('Animation enabled', anim.enabled, (v) => {
       this.store.mutate(() => {
@@ -268,6 +275,7 @@ export class Inspector {
           anim.type = (recommended[0] ?? 'float') as AnimationType;
           anim.loop = DEFAULT_LOOP[anim.type];
         }
+        if (v && hasEditableRegion(anim.type) && !anim.region) anim.region = defaultRegion(anim.type);
       }, v ? 'Enable animation' : 'Disable animation');
       this.render();
     }, 'Most objects start still. Switch motion on or off here; some water features start gently animated.'));
@@ -277,7 +285,10 @@ export class Inspector {
       (v) => this.store.mutate(() => {
         anim.type = v as AnimationType;
         anim.loop = DEFAULT_LOOP[anim.type];
-        if (v !== 'none') anim.enabled = true;
+        if (v !== 'none') {
+          anim.enabled = true;
+          if (hasEditableRegion(anim.type)) anim.region = defaultRegion(anim.type);
+        }
       }, 'Change animation'),
       techniqueHint(anim.type)));
     frag.appendChild(head);
@@ -290,6 +301,10 @@ export class Inspector {
     }
 
     const m = this.section('Movement');
+    m.appendChild(selectField('Motion speed', String(Math.max(1, Math.round(anim.speed || 1))), [
+      { value: '1', label: '1× · relaxed' }, { value: '2', label: '2× · lively' }, { value: '3', label: '3× · brisk' },
+    ], (v) => this.store.mutate(() => { anim.speed = Number(v); }, 'Change motion speed'),
+    'Faster speeds still loop seamlessly.'));
     this.slider(m, node, 'Strength', 'amplitude', 0, 1, 0.01, { target: 'animation', format: (v) => `${Math.round(v * 100)}%` });
     if (['canopy-sway', 'grass-wind', 'stem-bend', 'creature-breathe', 'flutter', 'swim'].includes(anim.type)) {
       this.slider(m, node, 'Organic variation', 'turbulence', 0, 1, 0.01, {
@@ -306,6 +321,14 @@ export class Inspector {
       this.slider(m, node, 'Direction', 'direction', 0, 360, 1, { target: 'animation', unit: 'deg' });
     }
     frag.appendChild(m);
+    if (hasEditableRegion(anim.type)) {
+      const area = this.section('Animation area');
+      area.appendChild(el(`<div class="field-hint">Drag the gold outlined area on the canvas to position this motion. Drag its corner dots to resize it. This area is saved with the project and affects the selected animation only.</div>`));
+      const done = el<HTMLButtonElement>('<button class="btn small block" style="margin-top:8px">Done adjusting area · deselect</button>');
+      on(done, 'click', () => this.store.select([]));
+      area.appendChild(done);
+      frag.appendChild(area);
+    }
 
     const l = this.section('Loop', `<span class="field-value">exact</span>`);
     l.appendChild(rangeField({

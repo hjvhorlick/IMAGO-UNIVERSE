@@ -1,8 +1,8 @@
 /**
  * RAIL / Assets - the artwork browser for whichever layer is active.
  *
- * Artwork is gated by the active artistic style, including Layer 4 rooms.
- * Layer 4 effects are universal and remain available in every style.
+ * Artwork can be browsed across all artistic styles; choosing a look never
+ * blocks placement. Layer 4 effects are universal and remain available in every style.
  *
  * Placement is by drag onto the canvas. Click is a convenience that places the
  * same object at a sensible default position - it still creates an object, it
@@ -29,6 +29,8 @@ export interface AssetPanelCallbacks {
 export class AssetPanel {
   layer: LayerId = 'background';
   query = '';
+  /** Browse entries from every style collection instead of the active look only. */
+  showAllStyles = true;
   category = 'all';
   subcategory = 'all';
   favouritesOnly = false;
@@ -82,10 +84,11 @@ export class AssetPanel {
       <div class="library-start">
         <div class="library-pickers">
           <label>Season / look<select aria-label="Season or look">
-            ${this.library.styles.map((s) => `<option value="${escapeHtml(s.id)}"${s.id === this.renderedStyle ? ' selected' : ''}>${escapeHtml(s.name)}</option>`).join('')}
+            <option value="all"${this.showAllStyles ? ' selected' : ''}>All looks · ${this.library.assets.length} assets</option>
+            ${this.library.styles.map((s) => `<option value="${escapeHtml(s.id)}"${!this.showAllStyles && s.id === this.renderedStyle ? ' selected' : ''}>${escapeHtml(s.name)}</option>`).join('')}
           </select></label>
           <label>World<select aria-label="World collection">
-            <option value="all">All worlds</option>
+            <option value="all"${this.showAllStyles ? ' selected' : ''}>All worlds</option>
             ${WORLD_COLLECTIONS.map((w) => `<option value="${w.id}"${w.id === this.renderedWorld ? ' selected' : ''}>${escapeHtml(w.label)}</option>`).join('')}
           </select></label>
           <button class="btn icon${this.favouritesOnly ? ' active' : ''}" data-fav title="Favourites only" aria-label="Favourites only">${icon('star', 13)}</button>
@@ -102,7 +105,18 @@ export class AssetPanel {
     `;
 
     const styleSelect = qs<HTMLSelectElement>('[aria-label="Season or look"]', this.root)!;
-    on(styleSelect, 'change', () => this.cb.onChooseStyle(styleSelect.value));
+    on(styleSelect, 'change', () => {
+      if (styleSelect.value === 'all') {
+        this.showAllStyles = true;
+        this.category = 'all';
+        this.subcategory = 'all';
+        worldSelect.value = 'all';
+        this.render();
+      } else {
+        this.showAllStyles = false;
+        this.cb.onChooseStyle(styleSelect.value);
+      }
+    });
     const worldSelect = qs<HTMLSelectElement>('[aria-label="World collection"]', this.root)!;
     on(worldSelect, 'change', () => { this.category = 'all'; this.cb.onChooseWorld(worldSelect.value); this.render(); });
     qsa<HTMLElement>('[data-library-tab]', this.root).forEach((tab) => on(tab, 'click', () => {
@@ -127,11 +141,14 @@ export class AssetPanel {
     const rooms = this.layer === 'atmosphere' && this.atmosphereTab === 'rooms';
     const cats = rooms ? ['room-views', 'furniture'] : effects
       ? Array.from(new Set(EFFECTS.map((e) => e.family)))
-      : this.library.categories(this.store.scene.styleId, this.layer).filter((c) => c !== 'interiors');
+      : this.showAllStyles
+        ? Array.from(new Set(this.library.assets.filter((a) => a.layer === this.layer && a.category !== 'interiors').map((a) => a.category))).sort()
+        : this.library.categories(this.store.scene.styleId, this.layer).filter((c) => c !== 'interiors');
     const label = (c: string) => rooms ? (c === 'room-views' ? 'Room views' : 'Furniture & props')
       : effects ? FAMILY_LABEL[c as keyof typeof FAMILY_LABEL] : c.charAt(0).toUpperCase() + c.slice(1);
-    this.categoryPicker.innerHTML = `<option value="all">All categories</option>`
+    const categoryOptions = `<option value="all">All categories</option>`
       + cats.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(label(c))}</option>`).join('');
+    this.categoryPicker.innerHTML = categoryOptions;
     this.categoryPicker.value = this.category;
     const subs = qs<HTMLElement>('#spiritual-subcategories', this.root);
     if (subs) {
@@ -168,9 +185,21 @@ export class AssetPanel {
       return;
     }
 
-    const list = this.library.search(this.store.scene.styleId, rooms ? 'foreground' : this.layer, {
-      query: this.query, category: rooms ? 'interiors' : this.category, favouritesOnly: this.favouritesOnly,
-    }).filter((asset) => inWorldCollection(asset, this.renderedWorld))
+    const activeQuery = this.query.trim().toLowerCase();
+    const list = (this.showAllStyles
+      ? this.library.assets.filter((asset) => {
+        const category = rooms ? 'interiors' : this.category;
+        return asset.layer === (rooms ? 'foreground' : this.layer)
+          && (category === 'all' || asset.category === category)
+          && (!this.favouritesOnly || this.library.favourites.has(asset.id))
+          && (!activeQuery || asset.name.toLowerCase().includes(activeQuery)
+            || asset.category.toLowerCase().includes(activeQuery)
+            || asset.tags.some((tag) => tag.toLowerCase().includes(activeQuery))
+            || asset.themes.some((theme) => theme.toLowerCase().includes(activeQuery)));
+      })
+      : this.library.search(this.store.scene.styleId, rooms ? 'foreground' : this.layer, {
+        query: this.query, category: rooms ? 'interiors' : this.category, favouritesOnly: this.favouritesOnly,
+      })).filter((asset) => this.showAllStyles || inWorldCollection(asset, this.renderedWorld))
       .filter((asset) => rooms || asset.category !== 'interiors')
       .filter((asset) => !rooms || this.category === 'all' ||
         (this.category === 'room-views' ? asset.rig?.type === 'window-overlay' : asset.rig?.type !== 'window-overlay'));
