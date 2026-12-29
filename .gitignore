@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Offline source artwork is intentionally kept outside the app repository
+assets-src/
+
 # Build output
 dist/
 dist-ssr/

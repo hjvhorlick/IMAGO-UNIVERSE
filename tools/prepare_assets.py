@@ -2,8 +2,8 @@
 """
 IMAGO UNIVERSE - asset preparation pipeline.
 
-Turns the painted source plates in `assets-src/` into a clean, metadata-rich,
-runtime-ready asset library in `public/library/`.
+Turns externally stored painted source plates into a clean, metadata-rich,
+runtime-ready asset library in `public/library/`. Source plates are not kept in this repository.
 
 Pipeline stages
 ---------------
@@ -21,18 +21,14 @@ runtime: this is a conventional, reproducible image-processing build step.
 
 Layout
 ------
-Source plates live in `assets-src/plates/<layer>/`, one folder per layer:
-
-    assets-src/plates/background/   bg-*.png   (layer 1)
-    assets-src/plates/middle/       mid-*.png  (layer 2)
-    assets-src/plates/foreground/   fg-*.png   (layer 3)
+Source plates are stored outside this repository. Supply their archive path with `--src`.
 
 Runtime output lives in `public/library/<style>/<layer>/`, with thumbnails in a
 `thumbs/` folder beside each layer. `docs/ASSET_CATALOG.md` is written on every
-run and lists every asset with a thumbnail, so you can find an image without
-opening folders.
+run and lists each retained runtime image with a thumbnail.
 
-Usage:  python3 tools/prepare_assets.py [--src assets-src] [--out public/library]
+Usage:  python3 tools/prepare_assets.py --src /path/to/source-art-archive
+                                       [--out public/library]
                                        [--catalog docs/ASSET_CATALOG.md]
 """
 from __future__ import annotations
@@ -56,6 +52,42 @@ KEY = np.array([255.0, 0.0, 255.0])
 
 # Plate filenames carry their layer as a prefix; the folder is derived from it.
 PLATE_LAYER_DIRS = {"bg": "background", "mid": "middle", "fg": "foreground"}
+
+# Curated app backgrounds: cap the runtime collection at 30 while keeping a
+# deliberate spread of forest, lake, mountain, coast, desert, cultural garden,
+# retreat and elevated-world scenes across the available looks.
+KEEP_BACKGROUND_IDS = {
+    "enchanted.background.enchanted-lake",
+    "enchanted.background.crystal-highlands",
+    "enchanted.background.forest-hollow",
+    "enchanted.background.chinese-mist-mountains",
+    "enchanted.background.lotus-sanctuary",
+    "enchanted.background.fairy-court",
+    "autumn.background.harvest-hollow",
+    "realistic.background.clearwater-lake",
+    "realistic.background.clearwater-waterfall",
+    "realistic.background.ocean-cove",
+    "realistic.background.forest-pond",
+    "realistic.background.desert-meditation-dawn",
+    "realistic.background.sunlit-yoga-studio",
+    "realistic.background.coastal-cliff-retreat",
+    "realistic.background.bamboo-pavilion-retreat",
+    "realistic.background.rainy-moss-garden",
+    "realistic.background.elevated-bamboo-courtyard-world",
+    "realistic.background.elevated-alpine-pond-world",
+    "realistic.background.elevated-desert-courtyard-world",
+    "realistic.background.elevated-maple-courtyard-world",
+    "realistic.background.elevated-creek-footbridge-world",
+    "realistic.background.elevated-lakeside-cabin-world",
+    "realistic.background.forest-stream",
+    "realistic.background.clearwater-river",
+    "realistic.background.woodland-waterfall",
+    "realistic.background.mountain-river",
+    "realistic.background.quiet-coastal-cove",
+    "realistic.background.elevated-stone-garden-world",
+    "winter.background.frostfall-valley",
+    "winter.background.frozen-lake",
+}
 
 
 def plate_path(src: str, name: str) -> str:
@@ -898,7 +930,10 @@ def write_catalog(entries: list[dict], styles: list[dict], out: str, catalog: st
     def rel_to_catalog(path: str) -> str:
         return os.path.relpath(os.path.join(os.path.abspath(out), path), base).replace(os.sep, "/")
 
-    style_names = {s["id"]: s["name"] for s in styles}
+    catalog_styles = list(styles)
+    if any(entry.get("style") == "universal" for entry in entries):
+        catalog_styles.append({"id": "universal", "name": "Universal room overlays"})
+    style_names = {s["id"]: s["name"] for s in catalog_styles}
     lines = [
         "# Asset catalog",
         "",
@@ -912,14 +947,14 @@ def write_catalog(entries: list[dict], styles: list[dict], out: str, catalog: st
         "| Style | Background | Middle | Foreground | Total |",
         "| --- | ---: | ---: | ---: | ---: |",
     ]
-    for s in styles:
+    for s in catalog_styles:
         counts = [sum(1 for e in entries if e["style"] == s["id"] and e["layer"] == layer)
                   for layer in LAYER_ORDER]
         lines.append(f"| {style_names.get(s['id'], s['id'])} (`{s['id']}`) | "
                      + " | ".join(str(c) for c in counts) + f" | {sum(counts)} |")
     lines.append("")
 
-    for s in styles:
+    for s in catalog_styles:
         lines += [f"## {style_names.get(s['id'], s['id'])} (`{s['id']}`)", ""]
         for layer in LAYER_ORDER:
             group = sorted((e for e in entries if e["style"] == s["id"] and e["layer"] == layer),
@@ -1586,24 +1621,6 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
             "complete": True,
         },
         {
-            "id": M,
-            "name": "Moonlit Reverie",
-            "subtitle": "Nocturnal fantasy",
-            "description": "The same painting technique art-directed for night: cool silver-blue "
-                           "key light, deep indigo shadows and reduced saturation. Every asset in "
-                           "this collection is graded identically so the scene stays coherent.",
-            "swatches": ["#0a1430", "#1d3a63", "#4f7fae", "#9fc4e8", "#e6f0ff"],
-            "lighting": "upper-right",
-            "reference": {
-                "background": f"{M}.background.moonlit-glade",
-                "tree": f"{M}.middle.silver-oak",
-                "structure": f"{M}.middle.night-pavilion",
-                "plant": f"{M}.foreground.night-fern",
-                "ground": f"{M}.foreground.night-grass",
-            },
-            "complete": True,
-        },
-        {
             "id": A,
             "name": "Harvest Season",
             "subtitle": "Autumnal fantasy",
@@ -1687,6 +1704,46 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
         except (OSError, json.JSONDecodeError, TypeError):
             print("warning: existing manifest could not be read; imported extras were not preserved")
 
+    # Keep the runtime library intentionally lean: backgrounds and complete
+    # room/window overlays only. Standalone plants, animals, furniture, props,
+    # and other scene overlays remain source material, but are not shipped in
+    # the app. Effects and animation techniques are implemented in code.
+    def keep_in_app(entry: dict) -> bool:
+        if entry.get("layer") == "background":
+            return entry.get("id") in KEEP_BACKGROUND_IDS
+        return (entry.get("category") == "interiors"
+                and (entry.get("rig") or {}).get("type") == "window-overlay")
+
+    p.entries = [entry for entry in p.entries if keep_in_app(entry)]
+    for entry in p.entries:
+        if entry.get("style") == "moonlit" and entry.get("layer") != "background":
+            entry["style"] = "universal"
+    by_style = {style["id"]: [entry for entry in p.entries if entry.get("style") == style["id"]]
+                for style in styles}
+    for style in styles:
+        entries = by_style.get(style["id"], [])
+        backgrounds = [entry for entry in entries if entry.get("layer") == "background"]
+        rooms = [entry for entry in entries if entry.get("layer") != "background"]
+        if backgrounds and rooms:
+            room_ids = [entry["id"] for entry in rooms[:4]]
+            style["reference"] = {
+                "background": backgrounds[0]["id"],
+                "tree": room_ids[0], "structure": room_ids[1 % len(room_ids)],
+                "plant": room_ids[2 % len(room_ids)], "ground": room_ids[3 % len(room_ids)],
+            }
+
+    # Remove stale and excluded runtime files, including their thumbnails.
+    keep_paths = {os.path.normpath(path) for entry in p.entries
+                  for path in (entry.get("file", ""), entry.get("thumb", ""))}
+    for root, _dirs, files in os.walk(out):
+        for filename in files:
+            if not filename.lower().endswith(".webp"):
+                continue
+            full_path = os.path.join(root, filename)
+            rel_path = os.path.normpath(os.path.relpath(full_path, out))
+            if rel_path not in keep_paths:
+                os.remove(full_path)
+
     manifest = {
         "schema": "imago.asset-library/1",
         "generatedBy": "tools/prepare_assets.py",
@@ -1712,4 +1769,6 @@ if __name__ == "__main__":
     ap.add_argument("--out", default="public/library")
     ap.add_argument("--catalog", default="docs/ASSET_CATALOG.md")
     args = ap.parse_args()
+    if not os.path.isdir(args.src):
+        raise SystemExit(f"Source artwork not found at {args.src!r}; provide the external archive with --src.")
     build(args.src, args.out, args.catalog)

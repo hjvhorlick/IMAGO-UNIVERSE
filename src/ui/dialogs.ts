@@ -221,9 +221,8 @@ export function newWorldDialog(library: AssetLibrary, opts: {
 export function changeStyleDialog(store: Store, library: AssetLibrary, onDone: () => void) {
   let style = store.scene.styleId;
   const body = el(`<div>
-    <div class="info-box">Changing style swaps the artwork in layers 1-3 for matching pieces from the
-      new collection and keeps every transform, animation and atmospheric effect. Objects with no
-      counterpart in the new style are removed rather than left as a style clash.</div>
+    <div class="info-box">Changing style switches the background and room artwork to the matching look.
+      Animations and atmospheric effects keep their settings. Room artwork with no counterpart is removed.</div>
     <div class="style-grid" id="style-grid"></div>
   </div>`);
   const grid = qs<HTMLElement>('#style-grid', body)!;

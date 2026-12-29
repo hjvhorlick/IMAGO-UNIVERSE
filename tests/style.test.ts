@@ -1,7 +1,7 @@
 /** Acceptance tests for style consistency across layers 1-3 and universality of layer 4. */
 import { describe, expect, it } from 'vitest';
 import { findStyleClashes, referenceCollection, styleStats, switchStyle } from '../src/scene/styleManager';
-import { createAssetNode, createScene } from '../src/scene/sceneModel';
+import { createScene } from '../src/scene/sceneModel';
 import { autoCompose, DEFAULT_COMPOSE } from '../src/scene/composition';
 import { makeEffectNode } from '../src/ui/inspector';
 import { EFFECTS, THEME_PRESETS, effectDefaults } from '../src/animation/effects';
@@ -169,7 +169,7 @@ describe('the published library', () => {
       expect(refs, `${style.id} reference collection`).toHaveLength(5);
       expect(refs.every((r) => r.style === style.id)).toBe(true);
       expect(refs.map((r) => r.layer)).toEqual(
-        ['background', 'middle', 'middle', 'foreground', 'foreground']);
+        ['background', 'foreground', 'foreground', 'foreground', 'foreground']);
       // Every declared reference id must resolve, and to the right style.
       for (const id of Object.values(style.reference)) {
         const asset = lib.get(id as string);
@@ -178,8 +178,8 @@ describe('the published library', () => {
       }
       const stats = styleStats(lib, style.id);
       expect(stats.background, `${style.id} backgrounds`).toBeGreaterThanOrEqual(1);
-      expect(stats.middle, `${style.id} middle-ground`).toBeGreaterThanOrEqual(3);
-      expect(stats.foreground, `${style.id} foreground`).toBeGreaterThanOrEqual(3);
+      expect(stats.middle, `${style.id} middle-ground is removed from the runtime catalog`).toBe(0);
+      expect(stats.foreground, `${style.id} retained room overlays`).toBeGreaterThanOrEqual(1);
     }
   });
 
@@ -187,19 +187,18 @@ describe('the published library', () => {
     const lib = shipped();
     const count = (layer: string) => lib.assets.filter((a) => a.layer === layer).length;
     expect(count('background')).toBeGreaterThanOrEqual(5);
-    expect(count('middle')).toBeGreaterThanOrEqual(8);
-    expect(count('foreground')).toBeGreaterThanOrEqual(8);
+    expect(count('middle')).toBe(0);
+    expect(count('foreground')).toBeGreaterThan(0);
     expect(EFFECTS.length).toBeGreaterThanOrEqual(10);
-    // Every look has to offer at least one room view whose window is a real
-    // opening onto the composed world, not a picture of a view.
+    // The runtime catalog intentionally keeps only backgrounds and room views.
     for (const style of lib.styles) {
-      const rooms = lib.forStyle(style.id).filter((a) => a.rig?.type === 'window-overlay');
+      const rooms = lib.forStyle(style.id).filter((a) => a.layer !== 'background');
       expect(rooms.length, `${style.id} has no room view`).toBeGreaterThan(0);
       for (const room of rooms) {
-        expect(room.alpha, `${room.id} is not keyed`).toBe(true);
-        expect(room.tags, `${room.id} is not tagged as a window`).toContain('window');
+        expect(room.rig?.type, `${room.id} is not a room overlay`).toBe('window-overlay');
       }
     }
+    expect(lib.assets.every((a) => a.layer === 'background' || a.rig?.type === 'window-overlay')).toBe(true);
   });
 
   it('every asset declares a known origin and points at a real file', () => {
@@ -215,87 +214,15 @@ describe('the published library', () => {
     }
   });
 
-  it('keeps detailed close-up flower varieties intact when switching palettes', () => {
+  it('ships only backgrounds and rooms, not standalone scene overlays', () => {
     const lib = shipped();
-    const scene = createScene('enchanted');
-    const ids = ['woodland-foxgloves', 'wild-roses', 'woodland-anemones',
-      'wild-poppies', 'rose-peonies', 'golden-irises', 'lotus-flowers',
-      'scarlet-dahlias', 'golden-sunflowers', 'white-orchids',
-      'tulips', 'daffodils', 'cosmos'];
-    for (const id of ids) {
-      const meta = lib.get(`enchanted.foreground.${id}`)!;
-      expect(meta.origin).toBe('painted');
-      expect(meta.width).toBeGreaterThan(600);
-      expect(meta.height).toBeGreaterThan(500);
-      expect(meta.animations).toContain('stem-bend');
-      const node = createAssetNode(meta, scene);
-      node.animation!.enabled = true;
-      scene.nodes.push(node);
-    }
-    for (const style of ['moonlit', 'autumn', 'enchanted']) {
-      switchStyle(scene, lib, style);
-      expect(findStyleClashes(scene, lib)).toEqual([]);
-      for (const id of ids) {
-        const node = scene.nodes.find((n) => n.assetId === `${style}.foreground.${id}`);
-        expect(node, `${style} ${id}`).toBeDefined();
-        expect(node!.animation?.enabled).toBe(true);
-        expect(node!.animation?.type).toBe('stem-bend');
-      }
-    }
-  });
-
-  it('keeps landmark sets paired with their story backdrops across palettes', () => {
-    const lib = shipped();
-    const stories = [
-      ['enchanted.background.fairy-court', 'fairy', 'enchanted.middle.fairy-tree', 'enchanted.foreground.fae-mushrooms'],
-      ['enchanted.background.norse-worldtree', 'norse', 'enchanted.middle.norse-rune-stones', 'enchanted.foreground.norse-frost-pine'],
-      ['enchanted.background.chinese-mist-mountains', 'chinese', 'enchanted.middle.chinese-pavilion', 'enchanted.foreground.chinese-peach-blossoms'],
-      ['enchanted.background.japanese-moon-garden', 'japanese', 'enchanted.middle.japanese-torii', 'enchanted.foreground.japanese-moon-moss'],
-      ['enchanted.background.celestial-observatory', 'observatory', 'enchanted.middle.celestial-arch', 'enchanted.foreground.starflowers'],
-      ['enchanted.background.mythic-waterside', 'waterside', 'enchanted.middle.lantern-bridge', 'enchanted.foreground.river-reeds'],
-      ['enchanted.background.lotus-sanctuary', 'lotus-sanctuary', 'enchanted.middle.lotus-pavilion', 'enchanted.foreground.lotus-flowers'],
-    ] as const;
-    for (const [backgroundId, story, expectedId, expectedForegroundId] of stories) {
-      const scene = createScene('enchanted');
-      const bg = lib.get(backgroundId)!;
-      const bgNode = createAssetNode(bg, scene);
-      bgNode.locked = true;
-      scene.nodes.push(bgNode);
-      autoCompose(scene, lib, { ...DEFAULT_COMPOSE, seed: 4242, setBackground: false });
-      expect(scene.nodes.some((node) => node.assetId === expectedId), `${story} landmark missing`).toBe(true);
-      expect(scene.nodes.some((node) => node.assetId === expectedForegroundId), `${story} foreground accent missing`).toBe(true);
-      expect(findStyleClashes(scene, lib)).toEqual([]);
-      if (story === 'waterside' || story === 'lotus-sanctuary') {
-        expect(bgNode.animation?.type).toBe('water-shimmer');
-        expect(bgNode.animation?.enabled).toBe(true);
-        expect(scene.nodes.some((node) => lib.get(node.assetId)?.rig?.type === 'fall')).toBe(false);
-        const landmark = scene.nodes.find((node) => node.assetId === expectedId)!;
-        if (story === 'waterside') expect(landmark.x / scene.canvas.width).toBeCloseTo(0.5, 1);
-        else {
-          expect(landmark.x / scene.canvas.width < 0.25 || landmark.x / scene.canvas.width > 0.75).toBe(true);
-          expect(scene.nodes.filter((node) => node.layer === 'foreground').every((node) =>
-            landmark.x < scene.canvas.width / 2 ? node.x > scene.canvas.width / 2 : node.x < scene.canvas.width / 2)).toBe(true);
-        }
-        expect(scene.nodes.filter((node) => node.layer === 'foreground').every((node) =>
-          node.x / scene.canvas.width < 0.25 || node.x / scene.canvas.width > 0.75)).toBe(true);
-      }
-      for (const targetStyle of ['moonlit', 'autumn', 'enchanted']) {
-        switchStyle(scene, lib, targetStyle);
-        expect(findStyleClashes(scene, lib), `${story} clashes in ${targetStyle}`).toEqual([]);
-        if (story === 'waterside' || story === 'lotus-sanctuary') {
-          const id = story === 'waterside' ? 'mythic-waterside' : 'lotus-sanctuary';
-          const fresh = createAssetNode(lib.get(`${targetStyle}.background.${id}`)!, scene);
-          expect(fresh.animation?.type).toBe('water-shimmer');
-          expect(fresh.animation?.enabled).toBe(true);
-          expect(bgNode.animation?.enabled).toBe(true);
-        }
-        for (const originalId of [backgroundId, expectedId, expectedForegroundId]) {
-          const counterpartId = originalId.replace('enchanted.', `${targetStyle}.`);
-          expect(scene.nodes.some((node) => node.assetId === counterpartId),
-            `${story} counterpart ${counterpartId} missing`).toBe(true);
-        }
-      }
-    }
+    const removedCategories = new Set(['flowers', 'plants', 'creatures', 'trees', 'grass', 'ground', 'rocks', 'wildlife', 'figures']);
+    expect(lib.assets.every((asset) => asset.layer === 'background' || asset.rig?.type === 'window-overlay')).toBe(true);
+    expect(lib.assets.some((asset) => removedCategories.has(asset.category))).toBe(false);
+    const backgrounds = lib.assets.filter((asset) => asset.layer === 'background');
+    expect(backgrounds).toHaveLength(30);
+    expect(lib.styles.every((style) => backgrounds.some((asset) => asset.style === style.id))).toBe(true);
+    expect(lib.assets.filter((asset) => asset.rig?.type === 'window-overlay').length).toBeGreaterThan(0);
   });
 
   it('auto-composes a coherent scene in every shipped style', () => {

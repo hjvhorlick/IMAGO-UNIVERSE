@@ -2,9 +2,8 @@
  * Worlds and world categories.
  *
  * A WORLD is a kind of place - a lake, a fairy court, an observatory garden.
- * Each world can appear in one or more LOOKS (the artistic styles: enchanted,
- * moonlit, autumn). The look only changes the palette and light; the place
- * stays the same.
+ * Each world can appear in one or more active looks (the artistic styles: enchanted,
+ * autumn, realistic and winter). Night-themed backgrounds are excluded from the runtime catalog.
  *
  * A world's background is the only thing a new world starts with. Everything
  * else is added by the designer, and may repeat.
@@ -28,18 +27,13 @@ export interface WorldCategory {
  */
 export const WORLD_CATEGORIES: WorldCategory[] = [
   { id: 'woodland', name: 'Woodland & lakes',
-    worlds: ['enchanted-lake', 'forest-hollow', 'fairy-court', 'autumn-river', 'harvest-hollow'] },
+    worlds: ['enchanted-lake', 'forest-hollow', 'fairy-court', 'harvest-hollow', 'forest-pond', 'rainy-moss-garden', 'forest-stream'] },
   { id: 'highlands', name: 'Highlands & mountains',
-    worlds: ['crystal-highlands', 'chinese-mist-mountains', 'norse-worldtree', 'frostfall-valley'] },
+    worlds: ['crystal-highlands', 'chinese-mist-mountains', 'frostfall-valley', 'frozen-lake', 'elevated-alpine-pond-world', 'mountain-river'] },
   { id: 'water', name: 'Water & shores',
-    worlds: ['mythic-waterside', 'lotus-sanctuary', 'frozen-lake'] },
-  { id: 'gardens', name: 'Gardens & skies',
-    worlds: ['japanese-moon-garden', 'celestial-observatory'] },
-  { id: 'night', name: 'Night',
-    worlds: ['moonlit-glade', 'night-valley'] },
-  { id: 'realistic', name: 'Realistic',
-    worlds: ['clearwater-lake', 'forest-stream', 'clearwater-waterfall', 'clearwater-bird', 'clearwater-river', 'alpine-lake', 'ocean-cove', 'woodland-waterfall', 'forest-pond', 'mountain-river', 'rocky-highland-lake', 'woodland-river-bend', 'quiet-coastal-cove', 'temple-garden-background', 'sunlit-yoga-studio', 'misty-mountain-yoga-retreat', 'desert-meditation-dawn', 'woodland-yoga-deck', 'autumn-zen-garden', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'mountain-lake-sanctuary', 'rainy-moss-garden', 'pine-forest-retreat', 'waterfall-garden-world', 'alpine-meadow-retreat', 'willow-river-marsh', 'misty-waterfall-basin', 'elevated-stone-garden-world', 'elevated-woodland-stream', 'elevated-bamboo-courtyard-world', 'elevated-alpine-pond-world', 'elevated-rain-garden-world', 'elevated-desert-courtyard-world', 'elevated-maple-courtyard-world', 'elevated-lakeside-cabin-world', 'elevated-creek-footbridge-world', 'elevated-rocky-cove-world'],
-    note: 'Photographic woodland and water worlds.' },
+    worlds: ['lotus-sanctuary', 'clearwater-lake', 'clearwater-waterfall', 'ocean-cove', 'clearwater-river', 'woodland-waterfall', 'quiet-coastal-cove', 'elevated-creek-footbridge-world', 'elevated-lakeside-cabin-world'] },
+  { id: 'gardens', name: 'Gardens, retreats & courtyards',
+    worlds: ['desert-meditation-dawn', 'sunlit-yoga-studio', 'coastal-cliff-retreat', 'bamboo-pavilion-retreat', 'elevated-bamboo-courtyard-world', 'elevated-desert-courtyard-world', 'elevated-maple-courtyard-world', 'elevated-stone-garden-world'] },
 ];
 
 export interface World {

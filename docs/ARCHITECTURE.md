@@ -191,8 +191,8 @@ rather than half-configured.
 
 | To add | Touch |
 | --- | --- |
-| A new artistic style | `assets-src/plates/<layer>/`, `tools/prepare_assets.py`, manifest `styles[]` |
-| A new asset | Drop a plate in `assets-src/plates/<layer>/`, re-run `npm run assets` |
+| A new artistic style | External source-art archive, `tools/prepare_assets.py`, manifest `styles[]` |
+| A new runtime asset | Add its source plate to an external archive, then run `npm run assets -- --src <archive>` |
 | A new animation technique | `AnimationType` in `types.ts`, a case in `animationEngine.evaluate` |
 | A new atmospheric effect | One entry in `EFFECTS` with a param schema and a pure `draw` |
 | A new theme preset | One entry in `THEME_PRESETS` |
