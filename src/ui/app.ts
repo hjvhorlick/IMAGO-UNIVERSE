@@ -58,7 +58,8 @@ const SHELL = `
     <input class="project-name" id="project-name" value="Untitled world" spellcheck="false" aria-label="Project name">
     <div class="layer-tabs" id="layer-tabs" role="tablist">
       ${LAYERS.map((id, i) => `<button class="layer-tab${i === 0 ? ' active' : ''}" data-layer="${id}"
-        role="tab" title="${escapeHtml(LAYER_LABEL[id])}">
+        role="tab" aria-label="Step ${i + 1} of 4: ${escapeHtml(LAYER_LABEL[id])}${i < 3 ? '. Continue to the next arrow to add the next layer.' : ''}"
+        title="Step ${i + 1} of 4 · ${escapeHtml(LAYER_LABEL[id])}${i < 3 ? ' · Next: ' + escapeHtml(LAYER_SHORT[i + 1]) : ' · Final layer'}">
         <span class="layer-num">${i + 1}</span><span class="layer-name">${LAYER_SHORT[i]}</span>
       </button>`).join('')}
     </div>
@@ -70,7 +71,8 @@ const SHELL = `
     <button class="btn icon" id="btn-play" title="Play / pause (Space)">${icon('play', 14)}</button>
     <button class="btn icon" id="btn-restart" title="Restart from the beginning">${icon('restart', 14)}</button>
     <button class="btn icon" id="btn-rail" title="Show / hide the side panel (\\)">${icon('right', 14)}</button>
-    <button class="btn primary" id="btn-export" title="Download or export">${icon('download', 13)} Download</button>
+    <button class="btn" id="btn-export" title="Export image or save the editable project">${icon('download', 13)} Download</button>
+    <button class="btn primary" id="btn-render-video" title="Next step: render and download your looping video">${icon('film', 13)} Render video</button>
   </header>
 
   <main class="workspace">
@@ -357,8 +359,8 @@ export class App {
     });
   }
 
-  private openExport() {
-    exportDialog(this.store, this.exports, this.shelf, () => this.preview.thumbnail(), () => this.preview.time);
+  private openExport(tab: 'still' | 'video' | 'project' = 'still') {
+    exportDialog(this.store, this.exports, this.shelf, () => this.preview.thumbnail(), () => this.preview.time, tab);
   }
 
   /* ---------------------------------------------------------------- stage */
@@ -406,6 +408,7 @@ export class App {
     on(qs('#btn-restart', root), 'click', () => this.preview.restart());
     on(qs('#btn-rail', root), 'click', () => this.toggleRail());
     on(qs('#btn-export', root), 'click', () => this.openExport());
+    on(qs('#btn-render-video', root), 'click', () => this.openExport('video'));
     on(qs('#loop-chip', root), 'click', () => {
       const r = this.loops.analyse(this.store.scene);
       this.store.status(r.animated

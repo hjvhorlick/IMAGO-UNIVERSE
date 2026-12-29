@@ -612,12 +612,13 @@ export function exportDialog(
   store: Store, manager: ExportManager, shelf: ProjectShelf,
   getPreview: () => Promise<Blob | undefined>,
   getTime: () => number,
+  initialTab: 'still' | 'video' | 'project' = 'still',
 ) {
   const scene = store.scene;
   const ex = scene.exportSettings;
   // Keep the saved/export resolution selected by the user; migrate only unknown values.
   if (!RESOLUTIONS.some((r) => r.height === ex.resolution)) ex.resolution = OUTPUT_HEIGHT;
-  let tab: 'still' | 'video' | 'project' = 'still';
+  let tab: 'still' | 'video' | 'project' = initialTab;
   let caps: Capabilities | null = null;
   let running = false;
   let directToFile = false;
@@ -626,15 +627,15 @@ export function exportDialog(
 
   const body = el(`<div>
     <div class="export-tabs">
-      <button class="export-tab active" data-tab="still">
+      <button class="export-tab${tab === 'still' ? ' active' : ''}" data-tab="still">
         <div class="export-tab-title">${icon('image', 13)} Still image</div>
         <div class="export-tab-desc">PNG, JPEG or WebP. Scene only - no editor controls.</div>
       </button>
-      <button class="export-tab" data-tab="video">
+      <button class="export-tab${tab === 'video' ? ' active' : ''}" data-tab="video">
         <div class="export-tab-title">${icon('film', 13)} Looping video</div>
         <div class="export-tab-desc">H.264 MP4 where supported, WebM fallback.</div>
       </button>
-      <button class="export-tab" data-tab="project">
+      <button class="export-tab${tab === 'project' ? ' active' : ''}" data-tab="project">
         <div class="export-tab-title">${icon('file', 13)} Editable project</div>
         <div class="export-tab-desc">.sceneproject - keeps every layer editable.</div>
       </button>
