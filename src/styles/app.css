@@ -320,7 +320,7 @@ button { cursor: pointer; border: none; background: none; }
 /* --------------------------------------------------------- collection chooser */
 .library-start { flex: 0 0 auto; padding: 7px 9px; background: rgba(94, 234, 212, 0.045); border-bottom: 1px solid var(--line); }
 .library-start-title { color: var(--text); font-weight: 700; font-size: 12px; margin-bottom: 8px; }
-.library-pickers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto auto auto; gap: 5px; align-items: end; }
+.library-pickers { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto auto; gap: 5px; align-items: end; }
 .library-pickers .btn.icon { width: 29px; height: 29px; padding: 5px; }
 .library-tabs { display: flex; flex: 0 0 auto; border-bottom: 1px solid var(--line); }
 .library-tabs button { flex: 1; padding: 7px 4px; font-size: 11px; color: var(--text-faint); border-bottom: 2px solid transparent; }

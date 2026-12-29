@@ -210,7 +210,7 @@ describe('application shell', () => {
 
   it('filters the all-looks library by category across styles', async () => {
     const app = await mountApp({ start: null });
-    const picker = document.querySelector('#asset-category-picker') as HTMLSelectElement;
+    const picker = document.querySelector('#category-picker') as HTMLSelectElement;
     const categories = Array.from(picker.options).map((o) => o.value);
     expect(categories).toContain('nature');
     picker.value = 'nature';
