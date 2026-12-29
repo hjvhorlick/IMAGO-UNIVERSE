@@ -144,7 +144,9 @@ export class AnimationEngine {
       return { ...IDENTITY };
     }
 
-    const u = loops.phaseAt(scene, node, time);
+    // Speed is an integer number of complete cycles per saved loop, so every
+    // option remains exactly seamless at the loop boundary.
+    const u = frac(loops.phaseAt(scene, node, time) * Math.max(1, Math.round(a.speed || 1)));
     const amp = clamp(a.amplitude, 0, 1);
     const turb = clamp(a.turbulence, 0, 1);
     const seed = a.seed || 1;
@@ -226,7 +228,7 @@ export class AnimationEngine {
       /* Water surfaces: travelling waves, not a sliding picture. */
       case 'water-flow':
       case 'water-shimmer': {
-        const reach = w * 0.012 * amp;
+        const reach = w * 0.024 * amp;
         const region = a.region ?? meta?.rig?.region;
         const field: FieldFn = (_uu, vv) => {
           let mask = 1;
@@ -242,8 +244,8 @@ export class AnimationEngine {
         // the surface never tears along a band edge.
         state.warp = {
           mode: 'mesh',
-          cols: Math.max(4, Math.round(7 * detail)),
-          rows: Math.max(10, Math.round(22 * detail)),
+          cols: Math.max(8, Math.round(14 * detail)),
+          rows: Math.max(20, Math.round(44 * detail)),
           field,
           breaks: region ? [region[1], region[1] + region[3]] : undefined,
           active: region ? [region[1], region[1] + region[3]] : [0.55, 1],
@@ -289,7 +291,7 @@ export class AnimationEngine {
           return { dx: wave * reach * (dx0 / (r || 1)), dy: wave * reach * (dy0 / (r || 1)) };
         };
         state.warp = {
-          mode: 'mesh', cols: Math.max(5, Math.round(9 * detail)), rows: Math.max(5, Math.round(9 * detail)), field,
+          mode: 'mesh', cols: Math.max(10, Math.round(16 * detail)), rows: Math.max(10, Math.round(16 * detail)), field,
         };
         break;
       }

@@ -301,6 +301,10 @@ export class Inspector {
     }
 
     const m = this.section('Movement');
+    m.appendChild(selectField('Motion speed', String(Math.max(1, Math.round(anim.speed || 1))), [
+      { value: '1', label: '1× · relaxed' }, { value: '2', label: '2× · lively' }, { value: '3', label: '3× · brisk' },
+    ], (v) => this.store.mutate(() => { anim.speed = Number(v); }, 'Change motion speed'),
+    'Faster speeds still loop seamlessly.'));
     this.slider(m, node, 'Strength', 'amplitude', 0, 1, 0.01, { target: 'animation', format: (v) => `${Math.round(v * 100)}%` });
     if (['canopy-sway', 'grass-wind', 'stem-bend', 'creature-breathe', 'flutter', 'swim'].includes(anim.type)) {
       this.slider(m, node, 'Organic variation', 'turbulence', 0, 1, 0.01, {

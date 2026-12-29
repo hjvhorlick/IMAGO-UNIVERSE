@@ -290,6 +290,18 @@ describe('animation engine', () => {
     expect(Math.abs(inside.dx)).toBeGreaterThan(0.1);
   });
 
+  it('offers faster seamless cycles for slow motion', () => {
+    const { scene, nodeId } = sceneWithAnim('water-flow');
+    const node = scene.nodes.find((n) => n.id === nodeId)!;
+    const meta = lib.get(node.assetId);
+    node.animation!.region = [0, 0, 1, 1];
+    node.animation!.speed = 1;
+    const normal = engine.evaluate(scene, node, 1, loops, meta, 'export');
+    node.animation!.speed = 2;
+    const faster = engine.evaluate(scene, node, 0.5, loops, meta, 'export');
+    expect(faster.warp!.field(0.42, 0.37).dx).toBeCloseTo(normal.warp!.field(0.42, 0.37).dx, 8);
+  });
+
   it('localizes a generic animation to the user-sized region', () => {
     const { scene, nodeId } = sceneWithAnim('float');
     const node = scene.nodes.find((n) => n.id === nodeId)!;
