@@ -56,6 +56,13 @@ PLATE_LAYER_DIRS = {"bg": "background", "mid": "middle", "fg": "foreground"}
 # Curated app backgrounds: cap the runtime collection at 30 while keeping a
 # deliberate spread of forest, lake, mountain, coast, desert, cultural garden,
 # retreat and elevated-world scenes across the available looks.
+KEEP_MEDITATION_FIGURE_IDS = {
+    "realistic.middle.seated-meditation",
+    "realistic.middle.seated-meditation-side",
+    "realistic.middle.meditation-kneeling-pose",
+    "realistic.middle.meditation-lotus-pose-man",
+}
+
 KEEP_BACKGROUND_IDS = {
     "enchanted.background.enchanted-lake",
     "enchanted.background.crystal-highlands",
@@ -1704,13 +1711,17 @@ def build(src: str, out: str, catalog: str = "docs/ASSET_CATALOG.md") -> dict:
         except (OSError, json.JSONDecodeError, TypeError):
             print("warning: existing manifest could not be read; imported extras were not preserved")
 
-    # Keep the runtime library intentionally lean: backgrounds and complete
-    # room/window overlays only. Standalone plants, animals, furniture, props,
-    # and other scene overlays remain source material, but are not shipped in
-    # the app. Effects and animation techniques are implemented in code.
+    # Keep the runtime library intentionally lean: selected backgrounds,
+    # complete room/window overlays, and four high-resolution meditation figures.
+    # Other standalone plants, animals, furniture, props and scene overlays are
+    # not shipped. Effects and animation techniques are implemented in code.
     def keep_in_app(entry: dict) -> bool:
         if entry.get("layer") == "background":
             return entry.get("id") in KEEP_BACKGROUND_IDS
+        if entry.get("id") in KEEP_MEDITATION_FIGURE_IDS:
+            return (entry.get("layer") == "middle" and entry.get("style") == "realistic"
+                    and "meditation" in entry.get("tags", [])
+                    and entry.get("width", 0) >= 750 and entry.get("height", 0) >= 1000)
         return (entry.get("category") == "interiors"
                 and (entry.get("rig") or {}).get("type") == "window-overlay")
 

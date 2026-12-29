@@ -93,6 +93,437 @@
  ],
  "assets": [
   {
+   "id": "autumn.background.harvest-hollow",
+   "name": "Harvest Woodland Hollow",
+   "style": "autumn",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "forest",
+    "autumn",
+    "day"
+   ],
+   "tags": [
+    "background",
+    "vista",
+    "forest"
+   ],
+   "origin": "graded",
+   "file": "autumn/background/harvest-hollow.webp",
+   "thumb": "autumn/background/thumbs/harvest-hollow.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#303010",
+    "#101010",
+    "#503010",
+    "#705030",
+    "#907030"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "water-shimmer",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0.26,
+     0.56,
+     0.54,
+     0.26
+    ]
+   },
+   "variants": [],
+   "notes": "",
+   "bytes": 1361156
+  },
+  {
+   "id": "autumn.foreground.oak-window-lounge",
+   "name": "Autumn Contemporary Oak Window Lounge",
+   "style": "autumn",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "oak beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "lounge"
+   ],
+   "origin": "graded",
+   "file": "autumn/foreground/oak-window-lounge.webp",
+   "thumb": "autumn/foreground/thumbs/oak-window-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b090",
+    "#d0b0b0",
+    "#b09090",
+    "#d0d0d0",
+    "#d0d0b0"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
+   "bytes": 797598
+  },
+  {
+   "id": "autumn.foreground.timber-great-room",
+   "name": "Autumn Contemporary Timber Great Room",
+   "style": "autumn",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "wood beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "fireplace"
+   ],
+   "origin": "graded",
+   "file": "autumn/foreground/2.7k/timber-great-room.webp",
+   "thumb": "autumn/foreground/thumbs/2.7k-timber-great-room.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b09070",
+    "#b0b090",
+    "#b09090",
+    "#907050",
+    "#905030"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.082,
+     0.68,
+     0.07,
+     0.1
+    ],
+    "autoplay": true
+   },
+   "variants": [],
+   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
+   "bytes": 1284462
+  },
+  {
+   "id": "autumn.foreground.modern-penthouse",
+   "name": "Autumn Modern Penthouse View",
+   "style": "autumn",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "modern",
+    "interior",
+    "window"
+   ],
+   "tags": [
+    "modern",
+    "penthouse",
+    "large windows",
+    "window",
+    "living room"
+   ],
+   "origin": "graded",
+   "file": "autumn/foreground/modern-penthouse.webp",
+   "thumb": "autumn/foreground/thumbs/modern-penthouse.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#d0b0b0",
+    "#b0b090",
+    "#909070",
+    "#b09090",
+    "#d0d0b0"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 762548
+  },
+  {
+   "id": "autumn.foreground.lounge-window",
+   "name": "Harvest Lounge Window View",
+   "style": "autumn",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window",
+    "autumn"
+   ],
+   "tags": [
+    "room",
+    "window",
+    "living room",
+    "view frame",
+    "autumn"
+   ],
+   "origin": "graded",
+   "file": "autumn/foreground/lounge-window.webp",
+   "thumb": "autumn/foreground/thumbs/lounge-window.webp",
+   "format": "image/webp",
+   "width": 1376,
+   "height": 768,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#503010",
+    "#705030",
+    "#703010",
+    "#907030",
+    "#905010"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
+   "bytes": 322490
+  },
+  {
+   "id": "enchanted.background.chinese-mist-mountains",
+   "name": "Chinese-Inspired Mist Mountains",
+   "style": "enchanted",
+   "layer": "background",
+   "category": "fantasy",
+   "themes": [
+    "chinese",
+    "mountains",
+    "mist"
+   ],
+   "tags": [
+    "background",
+    "vista"
+   ],
+   "origin": "imported",
+   "file": "enchanted/background/2.7k/chinese-mist-mountains.webp",
+   "thumb": "enchanted/background/thumbs/2.7k-chinese-mist-mountains.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#305030",
+    "#d0d0b0",
+    "#f0f0b0",
+    "#505030",
+    "#f0d0b0"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "water-shimmer",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background"
+   },
+   "variants": [],
+   "notes": "Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
+   "bytes": 810942
+  },
+  {
+   "id": "enchanted.background.enchanted-lake",
+   "name": "Enchanted Lake Valley",
+   "style": "enchanted",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "forest",
+    "water",
+    "day"
+   ],
+   "tags": [
+    "background",
+    "vista"
+   ],
+   "origin": "imported",
+   "file": "enchanted/background/2.7k/enchanted-lake.webp",
+   "thumb": "enchanted/background/thumbs/2.7k-enchanted-lake.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#d0d0b0",
+    "#103030",
+    "#f0f0b0",
+    "#f0d0b0",
+    "#305030"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "water-shimmer",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background"
+   },
+   "variants": [],
+   "notes": "Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
+   "bytes": 788998
+  },
+  {
+   "id": "enchanted.background.fairy-court",
+   "name": "Fairy Court Glade",
+   "style": "enchanted",
+   "layer": "background",
+   "category": "fantasy",
+   "themes": [
+    "fairy",
+    "forest",
+    "water"
+   ],
+   "tags": [
+    "background",
+    "vista"
+   ],
+   "origin": "painted",
+   "file": "enchanted/background/fairy-court.webp",
+   "thumb": "enchanted/background/thumbs/fairy-court.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#103030",
+    "#101010",
+    "#303010",
+    "#303030",
+    "#305050"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "water-shimmer",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0.0,
+     0.76,
+     1.0,
+     0.24
+    ]
+   },
+   "variants": [],
+   "notes": "",
+   "bytes": 1021648
+  },
+  {
    "id": "enchanted.background.lotus-sanctuary",
    "name": "Lotus Sanctuary Lake",
    "style": "enchanted",
@@ -153,6 +584,330 @@
    "variants": [],
    "notes": "",
    "bytes": 1000790
+  },
+  {
+   "id": "enchanted.background.forest-hollow",
+   "name": "Sunlit Forest Hollow",
+   "style": "enchanted",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "forest",
+    "water",
+    "day"
+   ],
+   "tags": [
+    "background",
+    "vista"
+   ],
+   "origin": "painted",
+   "file": "enchanted/background/forest-hollow.webp",
+   "thumb": "enchanted/background/thumbs/forest-hollow.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#303010",
+    "#103010",
+    "#305030",
+    "#303030"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "water-shimmer",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0.26,
+     0.56,
+     0.54,
+     0.26
+    ]
+   },
+   "variants": [],
+   "notes": "",
+   "bytes": 1081536
+  },
+  {
+   "id": "enchanted.background.crystal-highlands",
+   "name": "Sunrise Highlands",
+   "style": "enchanted",
+   "layer": "background",
+   "category": "fantasy",
+   "themes": [
+    "meadow",
+    "dawn",
+    "kingdom"
+   ],
+   "tags": [
+    "background",
+    "vista"
+   ],
+   "origin": "painted",
+   "file": "enchanted/background/crystal-highlands.webp",
+   "thumb": "enchanted/background/thumbs/crystal-highlands.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#105050",
+    "#f0d0b0",
+    "#103030",
+    "#107050",
+    "#105030"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "water-shimmer",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background"
+   },
+   "variants": [],
+   "notes": "",
+   "bytes": 796132
+  },
+  {
+   "id": "enchanted.foreground.brick-timber-corner-room",
+   "name": "Asymmetric Brick and Timber Room",
+   "style": "enchanted",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "brick",
+    "wood beams",
+    "slanted roof",
+    "corner windows",
+    "window",
+    "tile floor"
+   ],
+   "origin": "painted",
+   "file": "enchanted/foreground/brick-timber-corner-room.webp",
+   "thumb": "enchanted/foreground/thumbs/brick-timber-corner-room.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#705030",
+    "#503010",
+    "#705050",
+    "#503030",
+    "#703010"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
+   "bytes": 924928
+  },
+  {
+   "id": "enchanted.foreground.oak-window-lounge",
+   "name": "Contemporary Oak Window Lounge",
+   "style": "enchanted",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "oak beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "lounge"
+   ],
+   "origin": "painted",
+   "file": "enchanted/foreground/oak-window-lounge.webp",
+   "thumb": "enchanted/foreground/thumbs/oak-window-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b090",
+    "#d0d0d0",
+    "#b09090",
+    "#d0b0b0",
+    "#b0b0b0"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
+   "bytes": 797598
+  },
+  {
+   "id": "enchanted.foreground.timber-great-room",
+   "name": "Contemporary Timber Great Room",
+   "style": "enchanted",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "wood beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "fireplace"
+   ],
+   "origin": "painted",
+   "file": "enchanted/foreground/2.7k/timber-great-room.webp",
+   "thumb": "enchanted/foreground/thumbs/2.7k-timber-great-room.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b0b0",
+    "#b09070",
+    "#d0d0d0",
+    "#b09090",
+    "#907050"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.082,
+     0.68,
+     0.07,
+     0.1
+    ],
+    "autoplay": true
+   },
+   "variants": [],
+   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
+   "bytes": 1083902
+  },
+  {
+   "id": "enchanted.foreground.future-sky-lounge",
+   "name": "Futuristic Sky Lounge",
+   "style": "enchanted",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "futuristic",
+    "interior",
+    "window"
+   ],
+   "tags": [
+    "future",
+    "modern",
+    "large windows",
+    "window",
+    "lounge"
+   ],
+   "origin": "painted",
+   "file": "enchanted/foreground/future-sky-lounge.webp",
+   "thumb": "enchanted/foreground/thumbs/future-sky-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#909090",
+    "#b0b0b0",
+    "#707070",
+    "#505050",
+    "#507070"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 833042
   },
   {
    "id": "enchanted.foreground.hearth-reading-room",
@@ -220,6 +975,105 @@
    "bytes": 897688
   },
   {
+   "id": "enchanted.foreground.lounge-window",
+   "name": "Lounge Window View",
+   "style": "enchanted",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window"
+   ],
+   "tags": [
+    "room",
+    "window",
+    "living room",
+    "view frame"
+   ],
+   "origin": "painted",
+   "file": "enchanted/foreground/lounge-window.webp",
+   "thumb": "enchanted/foreground/thumbs/lounge-window.webp",
+   "format": "image/webp",
+   "width": 1376,
+   "height": 768,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#503010",
+    "#703010",
+    "#705030",
+    "#707030",
+    "#905010"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
+   "bytes": 332122
+  },
+  {
+   "id": "enchanted.foreground.modern-penthouse",
+   "name": "Modern Penthouse View",
+   "style": "enchanted",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "modern",
+    "interior",
+    "window"
+   ],
+   "tags": [
+    "modern",
+    "penthouse",
+    "large windows",
+    "window",
+    "living room"
+   ],
+   "origin": "painted",
+   "file": "enchanted/foreground/modern-penthouse.webp",
+   "thumb": "enchanted/foreground/thumbs/modern-penthouse.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b0b0",
+    "#d0d0d0",
+    "#d0b0b0",
+    "#909070",
+    "#b0b090"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 762548
+  },
+  {
    "id": "enchanted.foreground.window-seat-room",
    "name": "Window Seat Room",
    "style": "enchanted",
@@ -279,340 +1133,26 @@
    "bytes": 1021736
   },
   {
-   "id": "enchanted.foreground.modern-penthouse",
-   "name": "Modern Penthouse View",
-   "style": "enchanted",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "modern",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "modern",
-    "penthouse",
-    "large windows",
-    "window",
-    "living room"
-   ],
-   "origin": "painted",
-   "file": "enchanted/foreground/modern-penthouse.webp",
-   "thumb": "enchanted/foreground/thumbs/modern-penthouse.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0b0b0",
-    "#d0d0d0",
-    "#d0b0b0",
-    "#909070",
-    "#b0b090"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 762548
-  },
-  {
-   "id": "enchanted.foreground.future-sky-lounge",
-   "name": "Futuristic Sky Lounge",
-   "style": "enchanted",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "futuristic",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "future",
-    "modern",
-    "large windows",
-    "window",
-    "lounge"
-   ],
-   "origin": "painted",
-   "file": "enchanted/foreground/future-sky-lounge.webp",
-   "thumb": "enchanted/foreground/thumbs/future-sky-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#909090",
-    "#b0b0b0",
-    "#707070",
-    "#505050",
-    "#507070"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 833042
-  },
-  {
-   "id": "enchanted.foreground.timber-great-room",
-   "name": "Contemporary Timber Great Room",
-   "style": "enchanted",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "wood beams",
-    "wooden door",
-    "tile floor",
-    "window",
-    "fireplace"
-   ],
-   "origin": "painted",
-   "file": "enchanted/foreground/2.7k/timber-great-room.webp",
-   "thumb": "enchanted/foreground/thumbs/2.7k-timber-great-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0b0b0",
-    "#b09070",
-    "#d0d0d0",
-    "#b09090",
-    "#907050"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "hearth-fire"
-   ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.082,
-     0.68,
-     0.07,
-     0.1
-    ],
-    "autoplay": true
-   },
-   "variants": [],
-   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-   "bytes": 1083902
-  },
-  {
-   "id": "enchanted.foreground.oak-window-lounge",
-   "name": "Contemporary Oak Window Lounge",
-   "style": "enchanted",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "oak beams",
-    "wooden door",
-    "tile floor",
-    "window",
-    "lounge"
-   ],
-   "origin": "painted",
-   "file": "enchanted/foreground/oak-window-lounge.webp",
-   "thumb": "enchanted/foreground/thumbs/oak-window-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0b090",
-    "#d0d0d0",
-    "#b09090",
-    "#d0b0b0",
-    "#b0b0b0"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-   "bytes": 797598
-  },
-  {
-   "id": "enchanted.foreground.brick-timber-corner-room",
-   "name": "Asymmetric Brick and Timber Room",
-   "style": "enchanted",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "brick",
-    "wood beams",
-    "slanted roof",
-    "corner windows",
-    "window",
-    "tile floor"
-   ],
-   "origin": "painted",
-   "file": "enchanted/foreground/brick-timber-corner-room.webp",
-   "thumb": "enchanted/foreground/thumbs/brick-timber-corner-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#705030",
-    "#503010",
-    "#705050",
-    "#503030",
-    "#703010"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
-   "bytes": 924928
-  },
-  {
-   "id": "enchanted.background.enchanted-lake",
-   "name": "Enchanted Lake Valley",
-   "style": "enchanted",
+   "id": "realistic.background.bamboo-pavilion-retreat",
+   "name": "Bamboo Pavilion Retreat",
+   "style": "realistic",
    "layer": "background",
    "category": "nature",
    "themes": [
-    "forest",
     "water",
-    "day"
+    "forest",
+    "photoreal"
    ],
    "tags": [
     "background",
-    "vista"
+    "photoreal",
+    "bamboo",
+    "pavilion",
+    "stream"
    ],
    "origin": "imported",
-   "file": "enchanted/background/2.7k/enchanted-lake.webp",
-   "thumb": "enchanted/background/thumbs/2.7k-enchanted-lake.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#d0d0b0",
-    "#103030",
-    "#f0f0b0",
-    "#f0d0b0",
-    "#305030"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "water-shimmer",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background"
-   },
-   "variants": [],
-   "notes": "Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
-   "bytes": 788998
-  },
-  {
-   "id": "enchanted.background.crystal-highlands",
-   "name": "Sunrise Highlands",
-   "style": "enchanted",
-   "layer": "background",
-   "category": "fantasy",
-   "themes": [
-    "meadow",
-    "dawn",
-    "kingdom"
-   ],
-   "tags": [
-    "background",
-    "vista"
-   ],
-   "origin": "painted",
-   "file": "enchanted/background/crystal-highlands.webp",
-   "thumb": "enchanted/background/thumbs/crystal-highlands.webp",
+   "file": "realistic/background/bamboo-pavilion-retreat.webp",
+   "thumb": "realistic/background/thumbs/bamboo-pavilion-retreat.webp",
    "format": "image/webp",
    "width": 2720,
    "height": 1530,
@@ -622,11 +1162,11 @@
    "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#105050",
-    "#f0d0b0",
-    "#103030",
-    "#107050",
-    "#105030"
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
    ],
    "defaultScale": 1.0,
    "placement": {
@@ -636,91 +1176,37 @@
    },
    "animations": [
     "cloud-drift",
-    "water-shimmer",
     "parallax"
    ],
    "rig": {
     "type": "background"
    },
    "variants": [],
-   "notes": "",
-   "bytes": 796132
+   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
+   "bytes": 1491092
   },
   {
-   "id": "enchanted.background.forest-hollow",
-   "name": "Sunlit Forest Hollow",
-   "style": "enchanted",
+   "id": "realistic.background.clearwater-river",
+   "name": "Clearwater Forest River",
+   "style": "realistic",
    "layer": "background",
    "category": "nature",
    "themes": [
-    "forest",
     "water",
-    "day"
-   ],
-   "tags": [
-    "background",
-    "vista"
-   ],
-   "origin": "painted",
-   "file": "enchanted/background/forest-hollow.webp",
-   "thumb": "enchanted/background/thumbs/forest-hollow.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#303010",
-    "#103010",
-    "#305030",
-    "#303030"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "water-shimmer",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0.26,
-     0.56,
-     0.54,
-     0.26
-    ]
-   },
-   "variants": [],
-   "notes": "",
-   "bytes": 1081536
-  },
-  {
-   "id": "enchanted.background.fairy-court",
-   "name": "Fairy Court Glade",
-   "style": "enchanted",
-   "layer": "background",
-   "category": "fantasy",
-   "themes": [
-    "fairy",
     "forest",
-    "water"
+    "photoreal"
    ],
    "tags": [
     "background",
-    "vista"
+    "vista",
+    "river",
+    "forest",
+    "clear water",
+    "photoreal"
    ],
-   "origin": "painted",
-   "file": "enchanted/background/fairy-court.webp",
-   "thumb": "enchanted/background/thumbs/fairy-court.webp",
+   "origin": "imported",
+   "file": "realistic/background/clearwater-river.webp",
+   "thumb": "realistic/background/thumbs/clearwater-river.webp",
    "format": "image/webp",
    "width": 2720,
    "height": 1530,
@@ -730,11 +1216,11 @@
    "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#103030",
     "#101010",
-    "#303010",
+    "#90b0d0",
     "#303030",
-    "#305050"
+    "#505050",
+    "#707070"
    ],
    "defaultScale": 1.0,
    "placement": {
@@ -743,841 +1229,22 @@
     "maxDepth": 0.9
    },
    "animations": [
-    "cloud-drift",
     "water-shimmer",
+    "cloud-drift",
     "parallax"
    ],
    "rig": {
     "type": "background",
     "region": [
      0.0,
-     0.76,
+     0.52,
      1.0,
-     0.24
+     0.48
     ]
    },
    "variants": [],
-   "notes": "",
-   "bytes": 1021648
-  },
-  {
-   "id": "enchanted.background.chinese-mist-mountains",
-   "name": "Chinese-Inspired Mist Mountains",
-   "style": "enchanted",
-   "layer": "background",
-   "category": "fantasy",
-   "themes": [
-    "chinese",
-    "mountains",
-    "mist"
-   ],
-   "tags": [
-    "background",
-    "vista"
-   ],
-   "origin": "imported",
-   "file": "enchanted/background/2.7k/chinese-mist-mountains.webp",
-   "thumb": "enchanted/background/thumbs/2.7k-chinese-mist-mountains.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#305030",
-    "#d0d0b0",
-    "#f0f0b0",
-    "#505030",
-    "#f0d0b0"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "water-shimmer",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background"
-   },
-   "variants": [],
-   "notes": "Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
-   "bytes": 810942
-  },
-  {
-   "id": "enchanted.foreground.lounge-window",
-   "name": "Lounge Window View",
-   "style": "enchanted",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "lounge",
-    "window"
-   ],
-   "tags": [
-    "room",
-    "window",
-    "living room",
-    "view frame"
-   ],
-   "origin": "painted",
-   "file": "enchanted/foreground/lounge-window.webp",
-   "thumb": "enchanted/foreground/thumbs/lounge-window.webp",
-   "format": "image/webp",
-   "width": 1376,
-   "height": 768,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#503010",
-    "#703010",
-    "#705030",
-    "#707030",
-    "#905010"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
-   "bytes": 332122
-  },
-  {
-   "id": "moonlit.foreground.hearth-reading-room",
-   "name": "Moonlit Hearth Reading Room",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "lounge",
-    "window",
-    "fireplace"
-   ],
-   "tags": [
-    "room",
-    "window",
-    "living room",
-    "hearth"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/2.7k/hearth-reading-room.webp",
-   "thumb": "moonlit/foreground/thumbs/2.7k-hearth-reading-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#303030",
-    "#303050",
-    "#101030",
-    "#103030",
-    "#505050"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "hearth-fire"
-   ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.165,
-     0.66,
-     0.085,
-     0.14
-    ],
-    "steamRegion": [
-     0.91,
-     0.73,
-     0.045,
-     0.16
-    ],
-    "autoplay": true
-   },
-   "variants": [],
-   "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-   "bytes": 1012264
-  },
-  {
-   "id": "moonlit.foreground.window-seat-room",
-   "name": "Moonlit Window Seat Room",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "lounge",
-    "window",
-    "fireplace"
-   ],
-   "tags": [
-    "room",
-    "window",
-    "living room",
-    "hearth"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/2.7k/window-seat-room.webp",
-   "thumb": "moonlit/foreground/thumbs/2.7k-window-seat-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#303030",
-    "#101030",
-    "#303050",
-    "#103030",
-    "#305050"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "hearth-fire"
-   ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.755,
-     0.515,
-     0.1,
-     0.19
-    ],
-    "steamRegion": [
-     0.64,
-     0.77,
-     0.045,
-     0.16
-    ],
-    "autoplay": true
-   },
-   "variants": [],
-   "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
-   "bytes": 1050684
-  },
-  {
-   "id": "moonlit.foreground.modern-penthouse",
-   "name": "Moonlit Modern Penthouse View",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "modern",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "modern",
-    "penthouse",
-    "large windows",
-    "window",
-    "living room"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/modern-penthouse.webp",
-   "thumb": "moonlit/foreground/thumbs/modern-penthouse.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#507090",
-    "#305070",
-    "#505070",
-    "#5070b0",
-    "#505090"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 762548
-  },
-  {
-   "id": "moonlit.foreground.future-sky-lounge",
-   "name": "Moonlit Futuristic Sky Lounge",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "futuristic",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "future",
-    "modern",
-    "large windows",
-    "window",
-    "lounge"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/future-sky-lounge.webp",
-   "thumb": "moonlit/foreground/thumbs/future-sky-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#305070",
-    "#507090",
-    "#303050",
-    "#505090",
-    "#5070b0"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 833042
-  },
-  {
-   "id": "moonlit.foreground.timber-great-room",
-   "name": "Moonlit Contemporary Timber Great Room",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "wood beams",
-    "wooden door",
-    "tile floor",
-    "window",
-    "fireplace"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/2.7k/timber-great-room.webp",
-   "thumb": "moonlit/foreground/thumbs/2.7k-timber-great-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#505070",
-    "#507090",
-    "#303050",
-    "#303030",
-    "#101030"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "hearth-fire"
-   ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.082,
-     0.68,
-     0.07,
-     0.1
-    ],
-    "autoplay": true
-   },
-   "variants": [],
-   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-   "bytes": 1023424
-  },
-  {
-   "id": "moonlit.foreground.oak-window-lounge",
-   "name": "Moonlit Contemporary Oak Window Lounge",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "oak beams",
-    "wooden door",
-    "tile floor",
-    "window",
-    "lounge"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/oak-window-lounge.webp",
-   "thumb": "moonlit/foreground/thumbs/oak-window-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#507090",
-    "#505070",
-    "#5070b0",
-    "#505090",
-    "#303030"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-   "bytes": 797598
-  },
-  {
-   "id": "moonlit.foreground.brick-timber-corner-room",
-   "name": "Moonlit Asymmetric Brick and Timber Room",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "brick",
-    "wood beams",
-    "slanted roof",
-    "corner windows",
-    "window",
-    "tile floor"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/brick-timber-corner-room.webp",
-   "thumb": "moonlit/foreground/thumbs/brick-timber-corner-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#303050",
-    "#303030",
-    "#101030",
-    "#305050",
-    "#505070"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
-   "bytes": 924928
-  },
-  {
-   "id": "moonlit.foreground.lounge-window",
-   "name": "Moonlit Lounge Window View",
-   "style": "universal",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "lounge",
-    "window",
-    "night"
-   ],
-   "tags": [
-    "room",
-    "window",
-    "living room",
-    "view frame",
-    "night"
-   ],
-   "origin": "graded",
-   "file": "moonlit/foreground/lounge-window.webp",
-   "thumb": "moonlit/foreground/thumbs/lounge-window.webp",
-   "format": "image/webp",
-   "width": 1376,
-   "height": 768,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#303030",
-    "#303050",
-    "#505050",
-    "#103030",
-    "#305050"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
-   "bytes": 234188
-  },
-  {
-   "id": "autumn.foreground.modern-penthouse",
-   "name": "Autumn Modern Penthouse View",
-   "style": "autumn",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "modern",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "modern",
-    "penthouse",
-    "large windows",
-    "window",
-    "living room"
-   ],
-   "origin": "graded",
-   "file": "autumn/foreground/modern-penthouse.webp",
-   "thumb": "autumn/foreground/thumbs/modern-penthouse.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#d0b0b0",
-    "#b0b090",
-    "#909070",
-    "#b09090",
-    "#d0d0b0"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 762548
-  },
-  {
-   "id": "autumn.foreground.timber-great-room",
-   "name": "Autumn Contemporary Timber Great Room",
-   "style": "autumn",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "wood beams",
-    "wooden door",
-    "tile floor",
-    "window",
-    "fireplace"
-   ],
-   "origin": "graded",
-   "file": "autumn/foreground/2.7k/timber-great-room.webp",
-   "thumb": "autumn/foreground/thumbs/2.7k-timber-great-room.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#b09070",
-    "#b0b090",
-    "#b09090",
-    "#907050",
-    "#905030"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "hearth-fire"
-   ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.082,
-     0.68,
-     0.07,
-     0.1
-    ],
-    "autoplay": true
-   },
-   "variants": [],
-   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
-   "bytes": 1284462
-  },
-  {
-   "id": "autumn.foreground.oak-window-lounge",
-   "name": "Autumn Contemporary Oak Window Lounge",
-   "style": "autumn",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "window",
-    "contemporary",
-    "timber"
-   ],
-   "tags": [
-    "modern",
-    "oak beams",
-    "wooden door",
-    "tile floor",
-    "window",
-    "lounge"
-   ],
-   "origin": "graded",
-   "file": "autumn/foreground/oak-window-lounge.webp",
-   "thumb": "autumn/foreground/thumbs/oak-window-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0b090",
-    "#d0b0b0",
-    "#b09090",
-    "#d0d0d0",
-    "#d0d0b0"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
-   "bytes": 797598
-  },
-  {
-   "id": "autumn.background.harvest-hollow",
-   "name": "Harvest Woodland Hollow",
-   "style": "autumn",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "forest",
-    "autumn",
-    "day"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "forest"
-   ],
-   "origin": "graded",
-   "file": "autumn/background/harvest-hollow.webp",
-   "thumb": "autumn/background/thumbs/harvest-hollow.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#303010",
-    "#101010",
-    "#503010",
-    "#705030",
-    "#907030"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "water-shimmer",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0.26,
-     0.56,
-     0.54,
-     0.26
-    ]
-   },
-   "variants": [],
-   "notes": "",
-   "bytes": 1361156
-  },
-  {
-   "id": "autumn.foreground.lounge-window",
-   "name": "Harvest Lounge Window View",
-   "style": "autumn",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "lounge",
-    "window",
-    "autumn"
-   ],
-   "tags": [
-    "room",
-    "window",
-    "living room",
-    "view frame",
-    "autumn"
-   ],
-   "origin": "graded",
-   "file": "autumn/foreground/lounge-window.webp",
-   "thumb": "autumn/foreground/thumbs/lounge-window.webp",
-   "format": "image/webp",
-   "width": 1376,
-   "height": 768,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#503010",
-    "#705030",
-    "#703010",
-    "#907030",
-    "#905010"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
-   "bytes": 322490
+   "notes": "Photoreal clearwater river with forest reflections, visible stones and natural woodland detail.",
+   "bytes": 1489680
   },
   {
    "id": "realistic.background.clearwater-lake",
@@ -1641,6 +1308,554 @@
    "bytes": 742798
   },
   {
+   "id": "realistic.background.coastal-cliff-retreat",
+   "name": "Coastal Cliff Retreat",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "photoreal",
+    "coast",
+    "cliff",
+    "ocean",
+    "retreat"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/coastal-cliff-retreat.webp",
+   "thumb": "realistic/background/thumbs/coastal-cliff-retreat.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background"
+   },
+   "variants": [],
+   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
+   "bytes": 1464296
+  },
+  {
+   "id": "realistic.background.desert-meditation-dawn",
+   "name": "Desert Meditation Dawn",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "photoreal",
+    "desert",
+    "mesa",
+    "dawn"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/desert-meditation-dawn.webp",
+   "thumb": "realistic/background/thumbs/desert-meditation-dawn.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background"
+   },
+   "variants": [],
+   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
+   "bytes": 1248746
+  },
+  {
+   "id": "realistic.background.elevated-alpine-pond-world",
+   "name": "Elevated Alpine Pond Sanctuary",
+   "style": "realistic",
+   "layer": "background",
+   "category": "worlds",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "alpine",
+    "pond",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "elevated-45-60",
+    "alpine",
+    "pond",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-alpine-pond-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-alpine-pond-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "sparkle",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.4,
+     1,
+     0.6
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 mountain pond scene composed from elevated oblique camera.",
+   "bytes": 1798432
+  },
+  {
+   "id": "realistic.background.elevated-bamboo-courtyard-world",
+   "name": "Elevated Bamboo Courtyard",
+   "style": "realistic",
+   "layer": "background",
+   "category": "worlds",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "bamboo",
+    "courtyard",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "elevated-45-60",
+    "bamboo",
+    "courtyard",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-bamboo-courtyard-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-bamboo-courtyard-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "sparkle",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.4,
+     1,
+     0.6
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 photographic bamboo courtyard from elevated oblique view.",
+   "bytes": 1480898
+  },
+  {
+   "id": "realistic.background.elevated-creek-footbridge-world",
+   "name": "Elevated Creek Footbridge",
+   "style": "realistic",
+   "layer": "background",
+   "category": "worlds",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "creek",
+    "footbridge",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "elevated-50",
+    "creek",
+    "footbridge",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-creek-footbridge-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-creek-footbridge-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "sparkle",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.4,
+     1,
+     0.6
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 forest creek and footbridge from a moderately elevated oblique camera.",
+   "bytes": 1760182
+  },
+  {
+   "id": "realistic.background.elevated-desert-courtyard-world",
+   "name": "Elevated Desert Courtyard",
+   "style": "realistic",
+   "layer": "background",
+   "category": "worlds",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "desert",
+    "courtyard",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "elevated-45-60",
+    "desert",
+    "courtyard",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-desert-courtyard-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-desert-courtyard-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "sparkle",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.4,
+     1,
+     0.6
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 desert courtyard background with a receding ground plane.",
+   "bytes": 1153312
+  },
+  {
+   "id": "realistic.background.elevated-lakeside-cabin-world",
+   "name": "Elevated Lakeside Cabin",
+   "style": "realistic",
+   "layer": "background",
+   "category": "worlds",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "lakeside",
+    "cabin",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "elevated-50",
+    "lakeside",
+    "cabin",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-lakeside-cabin-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-lakeside-cabin-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "sparkle",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.4,
+     1,
+     0.6
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 lakeside cabin world from a lower elevated oblique view.",
+   "bytes": 1225684
+  },
+  {
+   "id": "realistic.background.elevated-maple-courtyard-world",
+   "name": "Elevated Maple Courtyard",
+   "style": "realistic",
+   "layer": "background",
+   "category": "worlds",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "maple",
+    "courtyard",
+    "autumn",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "elevated-50",
+    "maple",
+    "courtyard",
+    "autumn",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-maple-courtyard-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-maple-courtyard-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "sparkle",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.4,
+     1,
+     0.6
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 maple courtyard framed from a lower elevated view, pitched approximately 50\u00b0 downward.",
+   "bytes": 1582530
+  },
+  {
+   "id": "realistic.background.elevated-stone-garden-world",
+   "name": "Elevated Stone Garden",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "photoreal",
+    "garden",
+    "stone",
+    "pond",
+    "elevated-view"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/elevated-stone-garden-world.webp",
+   "thumb": "realistic/background/thumbs/elevated-stone-garden-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.5,
+     1,
+     0.5
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 stone meditation garden viewed from an elevated 45\u201360\u00b0 oblique camera.",
+   "bytes": 1640938
+  },
+  {
    "id": "realistic.background.forest-stream",
    "name": "Forest Stream",
    "style": "realistic",
@@ -1700,6 +1915,1486 @@
    "variants": [],
    "notes": "Native 2720\u00d71530 photoreal replacement master source: forest-stream-master.png.",
    "bytes": 1521752
+  },
+  {
+   "id": "realistic.background.mountain-river",
+   "name": "Highland River Valley",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "vista",
+    "river",
+    "mountains",
+    "forest",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/mountain-river-world.webp",
+   "thumb": "realistic/background/thumbs/mountain-river-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.55,
+     1,
+     0.45
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 mountain river environment plate with clear water and detailed alpine layers.",
+   "bytes": 1175674
+  },
+  {
+   "id": "realistic.background.forest-pond",
+   "name": "Mirror Forest Pond",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "vista",
+    "pond",
+    "forest",
+    "reflections",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/forest-pond-world.webp",
+   "thumb": "realistic/background/thumbs/forest-pond-world.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.43,
+     1,
+     0.57
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 forest pond environment plate with still reflections and lush detail.",
+   "bytes": 1400090
+  },
+  {
+   "id": "realistic.background.ocean-cove",
+   "name": "Pacific Ocean Cove",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "ocean",
+    "coast",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "vista",
+    "ocean",
+    "coast",
+    "waves",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/ocean-cove.webp",
+   "thumb": "realistic/background/thumbs/ocean-cove.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0.0,
+     0.48,
+     1.0,
+     0.52
+    ]
+   },
+   "variants": [],
+   "notes": "Photoreal ocean cove with natural waves, rocky headlands and sunset reflections.",
+   "bytes": 1052598
+  },
+  {
+   "id": "realistic.background.clearwater-waterfall",
+   "name": "Photoreal Forest Waterfall",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "vista",
+    "waterfall",
+    "cascade",
+    "forest",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/clearwater-waterfall.webp",
+   "thumb": "realistic/background/thumbs/clearwater-waterfall.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0.12,
+     0.51,
+     0.72,
+     0.47
+    ]
+   },
+   "variants": [],
+   "notes": "Photoreal waterfall with detailed flowing water, wet rock and layered rainforest.",
+   "bytes": 1332744
+  },
+  {
+   "id": "realistic.background.quiet-coastal-cove",
+   "name": "Quiet Coastal Cove",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "photoreal",
+    "coast",
+    "cove",
+    "sunrise",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/quiet-coastal-cove.webp",
+   "thumb": "realistic/background/thumbs/quiet-coastal-cove.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.5,
+     1,
+     0.5
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 photoreal rocky cove and calm sea at sunrise.",
+   "bytes": 730744
+  },
+  {
+   "id": "realistic.background.rainy-moss-garden",
+   "name": "Rainy Moss Garden",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "photoreal",
+    "rain",
+    "moss",
+    "garden",
+    "stream"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/rainy-moss-garden.webp",
+   "thumb": "realistic/background/thumbs/rainy-moss-garden.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background"
+   },
+   "variants": [],
+   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
+   "bytes": 1691888
+  },
+  {
+   "id": "realistic.background.sunlit-yoga-studio",
+   "name": "Sunlit Yoga Studio",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "water",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "photoreal",
+    "studio",
+    "interior",
+    "windows"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/sunlit-yoga-studio.webp",
+   "thumb": "realistic/background/thumbs/sunlit-yoga-studio.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0,
+     0.52,
+     1,
+     0.48
+    ]
+   },
+   "variants": [],
+   "notes": "Native 2720\u00d71530 photoreal sunlit timber yoga studio.",
+   "bytes": 688614
+  },
+  {
+   "id": "realistic.background.woodland-waterfall",
+   "name": "Woodland Pool Falls",
+   "style": "realistic",
+   "layer": "background",
+   "category": "nature",
+   "themes": [
+    "waterfall",
+    "forest",
+    "photoreal"
+   ],
+   "tags": [
+    "background",
+    "vista",
+    "waterfall",
+    "forest",
+    "pool",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/background/woodland-waterfall.webp",
+   "thumb": "realistic/background/thumbs/woodland-waterfall.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": false,
+   "depth": 0.0,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#101010",
+    "#90b0d0",
+    "#303030",
+    "#505050",
+    "#707070"
+   ],
+   "defaultScale": 1.0,
+   "placement": {
+    "grounded": false,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "water-shimmer",
+    "cloud-drift",
+    "parallax"
+   ],
+   "rig": {
+    "type": "background",
+    "region": [
+     0.0,
+     0.35,
+     0.5,
+     0.62
+    ]
+   },
+   "variants": [],
+   "notes": "Photoreal woodland waterfall and clear plunge pool with mossy basalt and ferns.",
+   "bytes": 1708984
+  },
+  {
+   "id": "realistic.foreground.elevated-studio-loft-overlay",
+   "name": "Elevated Artist Studio Loft",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "studio",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "studio",
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "loft",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-studio-loft-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-studio-loft-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Artist loft from an elevated camera with keyed window openings.",
+   "bytes": 872450
+  },
+  {
+   "id": "realistic.foreground.elevated-coastal-cottage-overlay",
+   "name": "Elevated Coastal Cottage Room",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "coastal",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "coastal",
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "cottage",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-coastal-cottage-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-coastal-cottage-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Bright coastal room viewed from above, with genuine keyed window openings.",
+   "bytes": 734062
+  },
+  {
+   "id": "realistic.foreground.elevated-conservatory-overlay",
+   "name": "Elevated Conservatory Interior",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "conservatory",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "conservatory",
+    "photoreal",
+    "elevated-50",
+    "elevated",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-conservatory-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-conservatory-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Glass conservatory viewed from the lower elevated 50\u00b0 target with transparent window openings.",
+   "bytes": 1420956
+  },
+  {
+   "id": "realistic.foreground.elevated-farmhouse-overlay",
+   "name": "Elevated Farmhouse Interior",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "farmhouse",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "farmhouse",
+    "photoreal",
+    "elevated-50",
+    "elevated",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-farmhouse-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-farmhouse-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Farmhouse room viewed from a lower elevated oblique angle, with real keyed window openings.",
+   "bytes": 808880
+  },
+  {
+   "id": "realistic.foreground.elevated-glass-pavilion-overlay",
+   "name": "Elevated Glass Pavilion",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view"
+   ],
+   "tags": [
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "glass",
+    "pavilion",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-glass-pavilion-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-glass-pavilion-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "High-angle pavilion room with transparent glass-wall openings.",
+   "bytes": 736736
+  },
+  {
+   "id": "realistic.foreground.elevated-greenhouse-room-overlay",
+   "name": "Elevated Glasshouse Interior",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "greenhouse",
+    "glass",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "greenhouse",
+    "glass",
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "room",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-greenhouse-room-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-greenhouse-room-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Elevated conservatory room with glazing openings keyed transparent.",
+   "bytes": 1429772
+  },
+  {
+   "id": "realistic.foreground.elevated-japanese-veranda-overlay",
+   "name": "Elevated Japanese Veranda",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "veranda",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "veranda",
+    "photoreal",
+    "elevated-50",
+    "elevated",
+    "japanese",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-japanese-veranda-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-japanese-veranda-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Japanese veranda room with clean transparent shoji openings, viewed around 50\u00b0 down.",
+   "bytes": 704850
+  },
+  {
+   "id": "realistic.foreground.elevated-mountain-retreat-overlay",
+   "name": "Elevated Mountain Retreat Room",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "mountain",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "mountain",
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "retreat",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-mountain-retreat-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-mountain-retreat-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Stone retreat interior seen from above with genuine transparent window openings.",
+   "bytes": 902268
+  },
+  {
+   "id": "realistic.foreground.elevated-rustic-cabin-overlay",
+   "name": "Elevated Rustic Cabin Room",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "cabin",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "cabin",
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "rustic",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-rustic-cabin-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-rustic-cabin-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Elevated oblique timber cabin room with transparent window openings.",
+   "bytes": 914800
+  },
+  {
+   "id": "realistic.foreground.elevated-stone-bathhouse-overlay",
+   "name": "Elevated Stone Bathhouse",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "stone",
+    "bathhouse",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "stone",
+    "bathhouse",
+    "photoreal",
+    "elevated-50",
+    "elevated",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-stone-bathhouse-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-bathhouse-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Stone bathhouse room with an arched transparent window opening from an elevated camera.",
+   "bytes": 962214
+  },
+  {
+   "id": "realistic.foreground.elevated-country-inn-overlay",
+   "name": "Elevated Stone Country Inn",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "country-inn",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "country-inn",
+    "photoreal",
+    "elevated-50",
+    "elevated",
+    "country",
+    "inn",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-country-inn-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-country-inn-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Stone country inn room, floor receding toward genuine transparent mullioned windows.",
+   "bytes": 1007790
+  },
+  {
+   "id": "realistic.foreground.elevated-stone-lodge-overlay",
+   "name": "Elevated Stone Lodge",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view"
+   ],
+   "tags": [
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "stone",
+    "lodge",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-stone-lodge-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-lodge-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Stone-and-oak room from an elevated oblique camera; keyed window panes.",
+   "bytes": 996318
+  },
+  {
+   "id": "realistic.foreground.elevated-tatami-room-overlay",
+   "name": "Elevated Tatami Room",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view"
+   ],
+   "tags": [
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "tatami",
+    "room",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-tatami-room-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-tatami-room-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Windowed room from a camera pitched down 45\u201360\u00b0.",
+   "bytes": 681496
+  },
+  {
+   "id": "realistic.foreground.elevated-tea-house-overlay",
+   "name": "Elevated Tea House Room",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "tea-house",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "tea-house",
+    "photoreal",
+    "elevated-45-60",
+    "elevated",
+    "tea",
+    "house",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-tea-house-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-tea-house-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-45-60",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Elevated oblique room view with keyed shoji window openings.",
+   "bytes": 724714
+  },
+  {
+   "id": "realistic.foreground.elevated-timber-atelier-overlay",
+   "name": "Elevated Timber Atelier",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "photoreal",
+    "elevated-view",
+    "interior",
+    "atelier",
+    "photoreal"
+   ],
+   "tags": [
+    "interior",
+    "atelier",
+    "photoreal",
+    "elevated-50",
+    "elevated",
+    "timber",
+    "overlay",
+    "window"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/elevated-timber-atelier-overlay.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-elevated-timber-atelier-overlay.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.94,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0d0d0",
+    "#90b0d0",
+    "#707070",
+    "#707050",
+    "#909090"
+   ],
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Timber studio room overlay with transparent window openings, viewed around 50\u00b0 down.",
+   "bytes": 951274
+  },
+  {
+   "id": "realistic.foreground.glass-pavilion-lounge",
+   "name": "Glass Pavilion Lounge",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window",
+    "photoreal"
+   ],
+   "tags": [
+    "pavilion",
+    "open plan",
+    "glass",
+    "corner",
+    "fireplace",
+    "room",
+    "window",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/foreground/2.7k/glass-pavilion-lounge.webp",
+   "thumb": "realistic/foreground/thumbs/2.7k-glass-pavilion-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#503030",
+    "#303010",
+    "#505030",
+    "#503010",
+    "#705030"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.095,
+     0.59,
+     0.085,
+     0.15
+    ]
+   },
+   "variants": [],
+   "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional. Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
+   "bytes": 729260
+  },
+  {
+   "id": "realistic.foreground.japanese-engawa-room",
+   "name": "Japanese Engawa Room",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window",
+    "photoreal"
+   ],
+   "tags": [
+    "japanese",
+    "engawa",
+    "tatami",
+    "sunken hearth",
+    "room",
+    "window",
+    "photoreal"
+   ],
+   "origin": "painted",
+   "file": "realistic/foreground/japanese-engawa-room.webp",
+   "thumb": "realistic/foreground/thumbs/japanese-engawa-room.webp",
+   "format": "image/webp",
+   "width": 1376,
+   "height": 768,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#907050",
+    "#b09070",
+    "#503010",
+    "#703010",
+    "#705030"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.788,
+     0.73,
+     0.11,
+     0.145
+    ]
+   },
+   "variants": [],
+   "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional.",
+   "bytes": 235962
+  },
+  {
+   "id": "realistic.foreground.minimal-glass-loft",
+   "name": "Minimal Glass Loft",
+   "style": "realistic",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window",
+    "photoreal"
+   ],
+   "tags": [
+    "loft",
+    "minimal",
+    "linear fireplace",
+    "concrete",
+    "room",
+    "window",
+    "photoreal"
+   ],
+   "origin": "painted",
+   "file": "realistic/foreground/minimal-glass-loft.webp",
+   "thumb": "realistic/foreground/thumbs/minimal-glass-loft.webp",
+   "format": "image/webp",
+   "width": 1376,
+   "height": 768,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#707070",
+    "#505050",
+    "#303030",
+    "#707050",
+    "#b0b0b0"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.81,
+     0.56,
+     0.15,
+     0.165
+    ]
+   },
+   "variants": [],
+   "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional.",
+   "bytes": 442226
   },
   {
    "id": "realistic.foreground.japanese-modern-room",
@@ -1765,68 +3460,6 @@
    "bytes": 689690
   },
   {
-   "id": "realistic.foreground.glass-pavilion-lounge",
-   "name": "Glass Pavilion Lounge",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "interior",
-    "lounge",
-    "window",
-    "photoreal"
-   ],
-   "tags": [
-    "pavilion",
-    "open plan",
-    "glass",
-    "corner",
-    "fireplace",
-    "room",
-    "window",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/glass-pavilion-lounge.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-glass-pavilion-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#503030",
-    "#303010",
-    "#505030",
-    "#503010",
-    "#705030"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "hearth-fire"
-   ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.095,
-     0.59,
-     0.085,
-     0.15
-    ]
-   },
-   "variants": [],
-   "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional. Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
-   "bytes": 729260
-  },
-  {
    "id": "realistic.foreground.woodstone-lounge",
    "name": "Wood and Stone Lounge",
    "style": "realistic",
@@ -1888,126 +3521,211 @@
    "bytes": 467780
   },
   {
-   "id": "realistic.foreground.minimal-glass-loft",
-   "name": "Minimal Glass Loft",
+   "id": "realistic.middle.meditation-kneeling-pose",
+   "name": "Meditation Kneeling Pose",
    "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
+   "layer": "middle",
+   "category": "Meditation, kneeling, yoga",
    "themes": [
-    "interior",
-    "lounge",
-    "window",
+    "meditation",
     "photoreal"
    ],
    "tags": [
-    "loft",
-    "minimal",
-    "linear fireplace",
-    "concrete",
-    "room",
-    "window",
-    "photoreal"
+    "photoreal",
+    "meditation",
+    "meditation",
+    "kneeling",
+    "pose"
    ],
-   "origin": "painted",
-   "file": "realistic/foreground/minimal-glass-loft.webp",
-   "thumb": "realistic/foreground/thumbs/minimal-glass-loft.webp",
+   "origin": "imported",
+   "file": "realistic/middle/2.7k/meditation-kneeling-pose.webp",
+   "thumb": "realistic/middle/thumbs/2.7k-meditation-kneeling-pose.webp",
    "format": "image/webp",
-   "width": 1376,
-   "height": 768,
+   "width": 792,
+   "height": 1397,
    "alpha": true,
-   "depth": 0.98,
+   "depth": 0.56,
    "groundContact": 1.0,
    "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#707070",
-    "#505050",
     "#303030",
-    "#707050",
-    "#b0b0b0"
+    "#101010",
+    "#505050",
+    "#909090",
+    "#b09070"
    ],
-   "defaultScale": 0.82,
+   "defaultScale": 0.46,
    "placement": {
     "grounded": true,
     "minDepth": 0.15,
     "maxDepth": 0.9
    },
-   "animations": [
-    "hearth-fire"
-   ],
+   "animations": [],
    "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.81,
-     0.56,
-     0.15,
-     0.165
-    ]
+    "type": "character"
    },
    "variants": [],
-   "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional.",
-   "bytes": 442226
+   "notes": "Photoreal kneeling meditation pose, full-body cutout keyed from native 2720\u00d71530 artwork.",
+   "bytes": 124400
   },
   {
-   "id": "realistic.foreground.japanese-engawa-room",
-   "name": "Japanese Engawa Room",
+   "id": "realistic.middle.meditation-lotus-pose-man",
+   "name": "Meditation Lotus Pose Man",
    "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
+   "layer": "middle",
+   "category": "Meditation, seated, yoga",
    "themes": [
-    "interior",
-    "lounge",
-    "window",
+    "meditation",
     "photoreal"
    ],
    "tags": [
-    "japanese",
-    "engawa",
-    "tatami",
-    "sunken hearth",
-    "room",
-    "window",
-    "photoreal"
+    "photoreal",
+    "meditation",
+    "meditation",
+    "lotus",
+    "pose",
+    "man"
    ],
-   "origin": "painted",
-   "file": "realistic/foreground/japanese-engawa-room.webp",
-   "thumb": "realistic/foreground/thumbs/japanese-engawa-room.webp",
+   "origin": "imported",
+   "file": "realistic/middle/2.7k/meditation-lotus-pose-man.webp",
+   "thumb": "realistic/middle/thumbs/2.7k-meditation-lotus-pose-man.webp",
    "format": "image/webp",
-   "width": 1376,
-   "height": 768,
+   "width": 1237,
+   "height": 1393,
    "alpha": true,
-   "depth": 0.98,
+   "depth": 0.56,
    "groundContact": 1.0,
    "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#907050",
-    "#b09070",
-    "#503010",
-    "#703010",
-    "#705030"
+    "#303030",
+    "#101010",
+    "#505050",
+    "#909090",
+    "#b09070"
    ],
-   "defaultScale": 0.82,
+   "defaultScale": 0.46,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "character"
+   },
+   "variants": [],
+   "notes": "Photoreal seated lotus meditation pose, cutout keyed from native 2720\u00d71530 artwork.",
+   "bytes": 185454
+  },
+  {
+   "id": "realistic.middle.seated-meditation",
+   "name": "Seated Meditation",
+   "style": "realistic",
+   "layer": "middle",
+   "category": "figures",
+   "themes": [
+    "meditation",
+    "forest",
+    "meadow",
+    "garden",
+    "water",
+    "photoreal"
+   ],
+   "tags": [
+    "figure",
+    "person",
+    "sitting",
+    "meditation",
+    "calm",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/middle/2.7k/meditation-seated-front.webp",
+   "thumb": "realistic/middle/thumbs/2.7k-meditation-seated-front.webp",
+   "format": "image/webp",
+   "width": 1176,
+   "height": 1339,
+   "alpha": true,
+   "depth": 0.62,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#d0b0b0",
+    "#b09090",
+    "#f0d0d0",
+    "#d0d0b0",
+    "#d0b090"
+   ],
+   "defaultScale": 0.3,
    "placement": {
     "grounded": true,
     "minDepth": 0.15,
     "maxDepth": 0.9
    },
    "animations": [
-    "hearth-fire"
+    "creature-breathe"
    ],
-   "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.788,
-     0.73,
-     0.11,
-     0.145
-    ]
-   },
+   "rig": {},
    "variants": [],
-   "notes": "Floor-to-roof glass keys out into a real opening; the fire is optional.",
-   "bytes": 235962
+   "notes": "Photoreal full-body seated meditation pose, keyed from a native 2.7K source plate.",
+   "bytes": 159036
+  },
+  {
+   "id": "realistic.middle.seated-meditation-side",
+   "name": "Seated Meditation (side)",
+   "style": "realistic",
+   "layer": "middle",
+   "category": "figures",
+   "themes": [
+    "meditation",
+    "forest",
+    "meadow",
+    "garden",
+    "water",
+    "photoreal"
+   ],
+   "tags": [
+    "figure",
+    "person",
+    "sitting",
+    "profile",
+    "meditation",
+    "photoreal"
+   ],
+   "origin": "imported",
+   "file": "realistic/middle/2.7k/meditation-seated-side.webp",
+   "thumb": "realistic/middle/thumbs/2.7k-meditation-seated-side.webp",
+   "format": "image/webp",
+   "width": 902,
+   "height": 1388,
+   "alpha": true,
+   "depth": 0.62,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#505050",
+    "#303030",
+    "#101010",
+    "#503030",
+    "#301010"
+   ],
+   "defaultScale": 0.3,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "creature-breathe"
+   ],
+   "rig": {},
+   "variants": [],
+   "notes": "Photoreal seated meditation profile, keyed from a native 2.7K source plate.",
+   "bytes": 164666
   },
   {
    "id": "winter.background.frostfall-valley",
@@ -2114,6 +3832,218 @@
    "bytes": 1211336
   },
   {
+   "id": "winter.foreground.oak-window-lounge",
+   "name": "Contemporary Oak Window Lounge",
+   "style": "winter",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "oak beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "lounge"
+   ],
+   "origin": "painted",
+   "file": "winter/foreground/oak-window-lounge.webp",
+   "thumb": "winter/foreground/thumbs/oak-window-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b090",
+    "#d0d0d0",
+    "#b09090",
+    "#d0b0b0",
+    "#b0b0b0"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Present-day oak-beam room with tiled floor and a transparent window onto the composed world.",
+   "bytes": 797598
+  },
+  {
+   "id": "winter.foreground.timber-great-room",
+   "name": "Contemporary Timber Great Room",
+   "style": "winter",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "wood beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "fireplace"
+   ],
+   "origin": "imported",
+   "file": "winter/foreground/2.7k/timber-great-room.webp",
+   "thumb": "winter/foreground/thumbs/2.7k-timber-great-room.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "elevated-50",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b0b0",
+    "#b09070",
+    "#d0d0d0",
+    "#b09090",
+    "#907050"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.28,
+     0.61,
+     0.11,
+     0.12
+    ],
+    "autoplay": true
+   },
+   "variants": [],
+   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window. Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
+   "bytes": 1204706
+  },
+  {
+   "id": "winter.foreground.lounge-window",
+   "name": "Frostfall Lounge Window View",
+   "style": "winter",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window"
+   ],
+   "tags": [
+    "room",
+    "window",
+    "living room",
+    "view frame"
+   ],
+   "origin": "painted",
+   "file": "winter/foreground/lounge-window.webp",
+   "thumb": "winter/foreground/thumbs/lounge-window.webp",
+   "format": "image/webp",
+   "width": 1376,
+   "height": 768,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#503010",
+    "#703010",
+    "#705030",
+    "#707030",
+    "#905010"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
+   "bytes": 332122
+  },
+  {
+   "id": "winter.foreground.future-sky-lounge",
+   "name": "Futuristic Sky Lounge",
+   "style": "winter",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "futuristic",
+    "interior",
+    "window"
+   ],
+   "tags": [
+    "future",
+    "modern",
+    "large windows",
+    "window",
+    "lounge"
+   ],
+   "origin": "painted",
+   "file": "winter/foreground/future-sky-lounge.webp",
+   "thumb": "winter/foreground/thumbs/future-sky-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#909090",
+    "#b0b0b0",
+    "#707070",
+    "#505050",
+    "#507070"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 833042
+  },
+  {
    "id": "winter.foreground.hearth-reading-room",
    "name": "Hearth Reading Room",
    "style": "winter",
@@ -2177,6 +4107,56 @@
    "variants": [],
    "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
    "bytes": 1086920
+  },
+  {
+   "id": "winter.foreground.modern-penthouse",
+   "name": "Modern Penthouse View",
+   "style": "winter",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "modern",
+    "interior",
+    "window"
+   ],
+   "tags": [
+    "modern",
+    "penthouse",
+    "large windows",
+    "window",
+    "living room"
+   ],
+   "origin": "painted",
+   "file": "winter/foreground/modern-penthouse.webp",
+   "thumb": "winter/foreground/thumbs/modern-penthouse.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#b0b0b0",
+    "#d0d0d0",
+    "#d0b0b0",
+    "#909070",
+    "#b0b090"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 762548
   },
   {
    "id": "winter.foreground.window-seat-room",
@@ -2244,109 +4224,9 @@
    "bytes": 968292
   },
   {
-   "id": "winter.foreground.modern-penthouse",
-   "name": "Modern Penthouse View",
-   "style": "winter",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "modern",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "modern",
-    "penthouse",
-    "large windows",
-    "window",
-    "living room"
-   ],
-   "origin": "painted",
-   "file": "winter/foreground/modern-penthouse.webp",
-   "thumb": "winter/foreground/thumbs/modern-penthouse.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0b0b0",
-    "#d0d0d0",
-    "#d0b0b0",
-    "#909070",
-    "#b0b090"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 762548
-  },
-  {
-   "id": "winter.foreground.future-sky-lounge",
-   "name": "Futuristic Sky Lounge",
-   "style": "winter",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "futuristic",
-    "interior",
-    "window"
-   ],
-   "tags": [
-    "future",
-    "modern",
-    "large windows",
-    "window",
-    "lounge"
-   ],
-   "origin": "painted",
-   "file": "winter/foreground/future-sky-lounge.webp",
-   "thumb": "winter/foreground/thumbs/future-sky-lounge.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.98,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#909090",
-    "#b0b0b0",
-    "#707070",
-    "#505050",
-    "#507070"
-   ],
-   "defaultScale": 0.82,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
-   "bytes": 833042
-  },
-  {
-   "id": "winter.foreground.timber-great-room",
-   "name": "Contemporary Timber Great Room",
-   "style": "winter",
+   "id": "moonlit.foreground.brick-timber-corner-room",
+   "name": "Moonlit Asymmetric Brick and Timber Room",
+   "style": "universal",
    "layer": "foreground",
    "category": "interiors",
    "themes": [
@@ -2357,29 +4237,30 @@
    ],
    "tags": [
     "modern",
+    "brick",
     "wood beams",
-    "wooden door",
-    "tile floor",
+    "slanted roof",
+    "corner windows",
     "window",
-    "fireplace"
+    "tile floor"
    ],
-   "origin": "imported",
-   "file": "winter/foreground/2.7k/timber-great-room.webp",
-   "thumb": "winter/foreground/thumbs/2.7k-timber-great-room.webp",
+   "origin": "graded",
+   "file": "moonlit/foreground/brick-timber-corner-room.webp",
+   "thumb": "moonlit/foreground/thumbs/brick-timber-corner-room.webp",
    "format": "image/webp",
    "width": 2720,
    "height": 1530,
    "alpha": true,
    "depth": 0.98,
    "groundContact": 1.0,
-   "perspective": "elevated-50",
+   "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#b0b0b0",
-    "#b09070",
-    "#d0d0d0",
-    "#b09090",
-    "#907050"
+    "#303050",
+    "#303030",
+    "#101030",
+    "#305050",
+    "#505070"
    ],
    "defaultScale": 0.82,
    "placement": {
@@ -2387,27 +4268,18 @@
     "minDepth": 0.15,
     "maxDepth": 0.9
    },
-   "animations": [
-    "hearth-fire"
-   ],
+   "animations": [],
    "rig": {
-    "type": "window-overlay",
-    "region": [
-     0.28,
-     0.61,
-     0.11,
-     0.12
-    ],
-    "autoplay": true
+    "type": "window-overlay"
    },
    "variants": [],
-   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window. Replaced legacy 1376\u00d7768 plate with native 2720\u00d71530 elevated-view master.",
-   "bytes": 1204706
+   "notes": "Asymmetric brick-and-wood room with a sloping roof and two transparent windows on adjacent walls.",
+   "bytes": 924928
   },
   {
-   "id": "winter.foreground.oak-window-lounge",
-   "name": "Contemporary Oak Window Lounge",
-   "style": "winter",
+   "id": "moonlit.foreground.oak-window-lounge",
+   "name": "Moonlit Contemporary Oak Window Lounge",
+   "style": "universal",
    "layer": "foreground",
    "category": "interiors",
    "themes": [
@@ -2424,9 +4296,9 @@
     "window",
     "lounge"
    ],
-   "origin": "painted",
-   "file": "winter/foreground/oak-window-lounge.webp",
-   "thumb": "winter/foreground/thumbs/oak-window-lounge.webp",
+   "origin": "graded",
+   "file": "moonlit/foreground/oak-window-lounge.webp",
+   "thumb": "moonlit/foreground/thumbs/oak-window-lounge.webp",
    "format": "image/webp",
    "width": 2720,
    "height": 1530,
@@ -2436,11 +4308,11 @@
    "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#b0b090",
-    "#d0d0d0",
-    "#b09090",
-    "#d0b0b0",
-    "#b0b0b0"
+    "#507090",
+    "#505070",
+    "#5070b0",
+    "#505090",
+    "#303030"
    ],
    "defaultScale": 0.82,
    "placement": {
@@ -2457,25 +4329,203 @@
    "bytes": 797598
   },
   {
-   "id": "winter.foreground.lounge-window",
-   "name": "Frostfall Lounge Window View",
-   "style": "winter",
+   "id": "moonlit.foreground.timber-great-room",
+   "name": "Moonlit Contemporary Timber Great Room",
+   "style": "universal",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "window",
+    "contemporary",
+    "timber"
+   ],
+   "tags": [
+    "modern",
+    "wood beams",
+    "wooden door",
+    "tile floor",
+    "window",
+    "fireplace"
+   ],
+   "origin": "graded",
+   "file": "moonlit/foreground/2.7k/timber-great-room.webp",
+   "thumb": "moonlit/foreground/thumbs/2.7k-timber-great-room.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#505070",
+    "#507090",
+    "#303050",
+    "#303030",
+    "#101030"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.082,
+     0.68,
+     0.07,
+     0.1
+    ],
+    "autoplay": true
+   },
+   "variants": [],
+   "notes": "Present-day tiled great room with varnished beams, an animated fireplace and a transparent window.",
+   "bytes": 1023424
+  },
+  {
+   "id": "moonlit.foreground.future-sky-lounge",
+   "name": "Moonlit Futuristic Sky Lounge",
+   "style": "universal",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "futuristic",
+    "interior",
+    "window"
+   ],
+   "tags": [
+    "future",
+    "modern",
+    "large windows",
+    "window",
+    "lounge"
+   ],
+   "origin": "graded",
+   "file": "moonlit/foreground/future-sky-lounge.webp",
+   "thumb": "moonlit/foreground/thumbs/future-sky-lounge.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#305070",
+    "#507090",
+    "#303050",
+    "#505090",
+    "#5070b0"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 833042
+  },
+  {
+   "id": "moonlit.foreground.hearth-reading-room",
+   "name": "Moonlit Hearth Reading Room",
+   "style": "universal",
    "layer": "foreground",
    "category": "interiors",
    "themes": [
     "interior",
     "lounge",
-    "window"
+    "window",
+    "fireplace"
    ],
    "tags": [
     "room",
     "window",
     "living room",
-    "view frame"
+    "hearth"
    ],
-   "origin": "painted",
-   "file": "winter/foreground/lounge-window.webp",
-   "thumb": "winter/foreground/thumbs/lounge-window.webp",
+   "origin": "graded",
+   "file": "moonlit/foreground/2.7k/hearth-reading-room.webp",
+   "thumb": "moonlit/foreground/thumbs/2.7k-hearth-reading-room.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#303030",
+    "#303050",
+    "#101030",
+    "#103030",
+    "#505050"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [
+    "hearth-fire"
+   ],
+   "rig": {
+    "type": "window-overlay",
+    "region": [
+     0.165,
+     0.66,
+     0.085,
+     0.14
+    ],
+    "steamRegion": [
+     0.91,
+     0.73,
+     0.045,
+     0.16
+    ],
+    "autoplay": true
+   },
+   "variants": [],
+   "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
+   "bytes": 1012264
+  },
+  {
+   "id": "moonlit.foreground.lounge-window",
+   "name": "Moonlit Lounge Window View",
+   "style": "universal",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window",
+    "night"
+   ],
+   "tags": [
+    "room",
+    "window",
+    "living room",
+    "view frame",
+    "night"
+   ],
+   "origin": "graded",
+   "file": "moonlit/foreground/lounge-window.webp",
+   "thumb": "moonlit/foreground/thumbs/lounge-window.webp",
    "format": "image/webp",
    "width": 1376,
    "height": 768,
@@ -2485,11 +4535,11 @@
    "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#503010",
-    "#703010",
-    "#705030",
-    "#707030",
-    "#905010"
+    "#303030",
+    "#303050",
+    "#505050",
+    "#103030",
+    "#305050"
    ],
    "defaultScale": 0.82,
    "placement": {
@@ -2503,1965 +4553,122 @@
    },
    "variants": [],
    "notes": "Transparent window opening reveals the current composed scene behind this foreground room overlay.",
-   "bytes": 332122
+   "bytes": 234188
   },
   {
-   "id": "realistic.background.clearwater-waterfall",
-   "name": "Photoreal Forest Waterfall",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "waterfall",
-    "cascade",
-    "forest",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/clearwater-waterfall.webp",
-   "thumb": "realistic/background/thumbs/clearwater-waterfall.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0.12,
-     0.51,
-     0.72,
-     0.47
-    ]
-   },
-   "variants": [],
-   "notes": "Photoreal waterfall with detailed flowing water, wet rock and layered rainforest.",
-   "bytes": 1332744
-  },
-  {
-   "id": "realistic.background.clearwater-river",
-   "name": "Clearwater Forest River",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "river",
-    "forest",
-    "clear water",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/clearwater-river.webp",
-   "thumb": "realistic/background/thumbs/clearwater-river.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0.0,
-     0.52,
-     1.0,
-     0.48
-    ]
-   },
-   "variants": [],
-   "notes": "Photoreal clearwater river with forest reflections, visible stones and natural woodland detail.",
-   "bytes": 1489680
-  },
-  {
-   "id": "realistic.background.ocean-cove",
-   "name": "Pacific Ocean Cove",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "ocean",
-    "coast",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "ocean",
-    "coast",
-    "waves",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/ocean-cove.webp",
-   "thumb": "realistic/background/thumbs/ocean-cove.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0.0,
-     0.48,
-     1.0,
-     0.52
-    ]
-   },
-   "variants": [],
-   "notes": "Photoreal ocean cove with natural waves, rocky headlands and sunset reflections.",
-   "bytes": 1052598
-  },
-  {
-   "id": "realistic.background.woodland-waterfall",
-   "name": "Woodland Pool Falls",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "waterfall",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "waterfall",
-    "forest",
-    "pool",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/woodland-waterfall.webp",
-   "thumb": "realistic/background/thumbs/woodland-waterfall.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0.0,
-     0.35,
-     0.5,
-     0.62
-    ]
-   },
-   "variants": [],
-   "notes": "Photoreal woodland waterfall and clear plunge pool with mossy basalt and ferns.",
-   "bytes": 1708984
-  },
-  {
-   "id": "realistic.background.forest-pond",
-   "name": "Mirror Forest Pond",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "pond",
-    "forest",
-    "reflections",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/forest-pond-world.webp",
-   "thumb": "realistic/background/thumbs/forest-pond-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.43,
-     1,
-     0.57
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 forest pond environment plate with still reflections and lush detail.",
-   "bytes": 1400090
-  },
-  {
-   "id": "realistic.background.mountain-river",
-   "name": "Highland River Valley",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "vista",
-    "river",
-    "mountains",
-    "forest",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/mountain-river-world.webp",
-   "thumb": "realistic/background/thumbs/mountain-river-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.55,
-     1,
-     0.45
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 mountain river environment plate with clear water and detailed alpine layers.",
-   "bytes": 1175674
-  },
-  {
-   "id": "realistic.background.quiet-coastal-cove",
-   "name": "Quiet Coastal Cove",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "coast",
-    "cove",
-    "sunrise",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/quiet-coastal-cove.webp",
-   "thumb": "realistic/background/thumbs/quiet-coastal-cove.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.5,
-     1,
-     0.5
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 photoreal rocky cove and calm sea at sunrise.",
-   "bytes": 730744
-  },
-  {
-   "id": "realistic.background.sunlit-yoga-studio",
-   "name": "Sunlit Yoga Studio",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "studio",
-    "interior",
-    "windows"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/sunlit-yoga-studio.webp",
-   "thumb": "realistic/background/thumbs/sunlit-yoga-studio.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.52,
-     1,
-     0.48
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 photoreal sunlit timber yoga studio.",
-   "bytes": 688614
-  },
-  {
-   "id": "realistic.background.desert-meditation-dawn",
-   "name": "Desert Meditation Dawn",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "desert",
-    "mesa",
-    "dawn"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/desert-meditation-dawn.webp",
-   "thumb": "realistic/background/thumbs/desert-meditation-dawn.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background"
-   },
-   "variants": [],
-   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
-   "bytes": 1248746
-  },
-  {
-   "id": "realistic.background.coastal-cliff-retreat",
-   "name": "Coastal Cliff Retreat",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "coast",
-    "cliff",
-    "ocean",
-    "retreat"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/coastal-cliff-retreat.webp",
-   "thumb": "realistic/background/thumbs/coastal-cliff-retreat.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background"
-   },
-   "variants": [],
-   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
-   "bytes": 1464296
-  },
-  {
-   "id": "realistic.background.bamboo-pavilion-retreat",
-   "name": "Bamboo Pavilion Retreat",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "bamboo",
-    "pavilion",
-    "stream"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/bamboo-pavilion-retreat.webp",
-   "thumb": "realistic/background/thumbs/bamboo-pavilion-retreat.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background"
-   },
-   "variants": [],
-   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
-   "bytes": 1491092
-  },
-  {
-   "id": "realistic.background.rainy-moss-garden",
-   "name": "Rainy Moss Garden",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "rain",
-    "moss",
-    "garden",
-    "stream"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/rainy-moss-garden.webp",
-   "thumb": "realistic/background/thumbs/rainy-moss-garden.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "eye-level",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background"
-   },
-   "variants": [],
-   "notes": "Close human-height meditation environment with a clear foreground area for a seated or standing figure.",
-   "bytes": 1691888
-  },
-  {
-   "id": "realistic.foreground.elevated-tatami-room-overlay",
-   "name": "Elevated Tatami Room",
-   "style": "realistic",
+   "id": "moonlit.foreground.modern-penthouse",
+   "name": "Moonlit Modern Penthouse View",
+   "style": "universal",
    "layer": "foreground",
    "category": "interiors",
    "themes": [
-    "photoreal",
-    "elevated-view"
+    "modern",
+    "interior",
+    "window"
    ],
    "tags": [
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "tatami",
+    "modern",
+    "penthouse",
+    "large windows",
+    "window",
+    "living room"
+   ],
+   "origin": "graded",
+   "file": "moonlit/foreground/modern-penthouse.webp",
+   "thumb": "moonlit/foreground/thumbs/modern-penthouse.webp",
+   "format": "image/webp",
+   "width": 2720,
+   "height": 1530,
+   "alpha": true,
+   "depth": 0.98,
+   "groundContact": 1.0,
+   "perspective": "eye-level",
+   "lighting": "upper-left",
+   "palette": [
+    "#507090",
+    "#305070",
+    "#505070",
+    "#5070b0",
+    "#505090"
+   ],
+   "defaultScale": 0.82,
+   "placement": {
+    "grounded": true,
+    "minDepth": 0.15,
+    "maxDepth": 0.9
+   },
+   "animations": [],
+   "rig": {
+    "type": "window-overlay"
+   },
+   "variants": [],
+   "notes": "A high-ceiling room overlay with a transparent panoramic window onto the composed world.",
+   "bytes": 762548
+  },
+  {
+   "id": "moonlit.foreground.window-seat-room",
+   "name": "Moonlit Window Seat Room",
+   "style": "universal",
+   "layer": "foreground",
+   "category": "interiors",
+   "themes": [
+    "interior",
+    "lounge",
+    "window",
+    "fireplace"
+   ],
+   "tags": [
     "room",
-    "overlay",
-    "window"
+    "window",
+    "living room",
+    "hearth"
    ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-tatami-room-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-tatami-room-overlay.webp",
+   "origin": "graded",
+   "file": "moonlit/foreground/2.7k/window-seat-room.webp",
+   "thumb": "moonlit/foreground/thumbs/2.7k-window-seat-room.webp",
    "format": "image/webp",
    "width": 2720,
    "height": 1530,
    "alpha": true,
-   "depth": 0.94,
+   "depth": 0.98,
    "groundContact": 1.0,
-   "perspective": "elevated-45-60",
+   "perspective": "eye-level",
    "lighting": "upper-left",
    "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Windowed room from a camera pitched down 45\u201360\u00b0.",
-   "bytes": 681496
-  },
-  {
-   "id": "realistic.foreground.elevated-stone-lodge-overlay",
-   "name": "Elevated Stone Lodge",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view"
-   ],
-   "tags": [
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "stone",
-    "lodge",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-stone-lodge-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-lodge-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Stone-and-oak room from an elevated oblique camera; keyed window panes.",
-   "bytes": 996318
-  },
-  {
-   "id": "realistic.foreground.elevated-glass-pavilion-overlay",
-   "name": "Elevated Glass Pavilion",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view"
-   ],
-   "tags": [
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "glass",
-    "pavilion",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-glass-pavilion-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-glass-pavilion-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "High-angle pavilion room with transparent glass-wall openings.",
-   "bytes": 736736
-  },
-  {
-   "id": "realistic.background.elevated-stone-garden-world",
-   "name": "Elevated Stone Garden",
-   "style": "realistic",
-   "layer": "background",
-   "category": "nature",
-   "themes": [
-    "water",
-    "forest",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "photoreal",
-    "garden",
-    "stone",
-    "pond",
-    "elevated-view"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-stone-garden-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-stone-garden-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
     "#303030",
-    "#505050",
-    "#707070"
+    "#101030",
+    "#303050",
+    "#103030",
+    "#305050"
    ],
-   "defaultScale": 1.0,
+   "defaultScale": 0.82,
    "placement": {
-    "grounded": false,
+    "grounded": true,
     "minDepth": 0.15,
     "maxDepth": 0.9
    },
    "animations": [
-    "water-shimmer",
-    "cloud-drift",
-    "parallax"
+    "hearth-fire"
    ],
    "rig": {
-    "type": "background",
+    "type": "window-overlay",
     "region": [
-     0,
-     0.5,
-     1,
-     0.5
-    ]
+     0.755,
+     0.515,
+     0.1,
+     0.19
+    ],
+    "steamRegion": [
+     0.64,
+     0.77,
+     0.045,
+     0.16
+    ],
+    "autoplay": true
    },
    "variants": [],
-   "notes": "Native 2720\u00d71530 stone meditation garden viewed from an elevated 45\u201360\u00b0 oblique camera.",
-   "bytes": 1640938
-  },
-  {
-   "id": "realistic.foreground.elevated-tea-house-overlay",
-   "name": "Elevated Tea House Room",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "tea-house",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "tea-house",
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "tea",
-    "house",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-tea-house-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-tea-house-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Elevated oblique room view with keyed shoji window openings.",
-   "bytes": 724714
-  },
-  {
-   "id": "realistic.foreground.elevated-mountain-retreat-overlay",
-   "name": "Elevated Mountain Retreat Room",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "mountain",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "mountain",
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "retreat",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-mountain-retreat-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-mountain-retreat-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Stone retreat interior seen from above with genuine transparent window openings.",
-   "bytes": 902268
-  },
-  {
-   "id": "realistic.foreground.elevated-greenhouse-room-overlay",
-   "name": "Elevated Glasshouse Interior",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "greenhouse",
-    "glass",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "greenhouse",
-    "glass",
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "room",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-greenhouse-room-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-greenhouse-room-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Elevated conservatory room with glazing openings keyed transparent.",
-   "bytes": 1429772
-  },
-  {
-   "id": "realistic.background.elevated-bamboo-courtyard-world",
-   "name": "Elevated Bamboo Courtyard",
-   "style": "realistic",
-   "layer": "background",
-   "category": "worlds",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "bamboo",
-    "courtyard",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "elevated-45-60",
-    "bamboo",
-    "courtyard",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-bamboo-courtyard-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-bamboo-courtyard-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "sparkle",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.4,
-     1,
-     0.6
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 photographic bamboo courtyard from elevated oblique view.",
-   "bytes": 1480898
-  },
-  {
-   "id": "realistic.background.elevated-alpine-pond-world",
-   "name": "Elevated Alpine Pond Sanctuary",
-   "style": "realistic",
-   "layer": "background",
-   "category": "worlds",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "alpine",
-    "pond",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "elevated-45-60",
-    "alpine",
-    "pond",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-alpine-pond-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-alpine-pond-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "sparkle",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.4,
-     1,
-     0.6
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 mountain pond scene composed from elevated oblique camera.",
-   "bytes": 1798432
-  },
-  {
-   "id": "realistic.foreground.elevated-rustic-cabin-overlay",
-   "name": "Elevated Rustic Cabin Room",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "cabin",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "cabin",
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "rustic",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-rustic-cabin-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-rustic-cabin-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Elevated oblique timber cabin room with transparent window openings.",
-   "bytes": 914800
-  },
-  {
-   "id": "realistic.foreground.elevated-coastal-cottage-overlay",
-   "name": "Elevated Coastal Cottage Room",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "coastal",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "coastal",
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "cottage",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-coastal-cottage-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-coastal-cottage-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Bright coastal room viewed from above, with genuine keyed window openings.",
-   "bytes": 734062
-  },
-  {
-   "id": "realistic.foreground.elevated-studio-loft-overlay",
-   "name": "Elevated Artist Studio Loft",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "studio",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "studio",
-    "photoreal",
-    "elevated-45-60",
-    "elevated",
-    "loft",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-studio-loft-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-studio-loft-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Artist loft from an elevated camera with keyed window openings.",
-   "bytes": 872450
-  },
-  {
-   "id": "realistic.background.elevated-desert-courtyard-world",
-   "name": "Elevated Desert Courtyard",
-   "style": "realistic",
-   "layer": "background",
-   "category": "worlds",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "desert",
-    "courtyard",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "elevated-45-60",
-    "desert",
-    "courtyard",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-desert-courtyard-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-desert-courtyard-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-45-60",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "sparkle",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.4,
-     1,
-     0.6
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 desert courtyard background with a receding ground plane.",
-   "bytes": 1153312
-  },
-  {
-   "id": "realistic.foreground.elevated-farmhouse-overlay",
-   "name": "Elevated Farmhouse Interior",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "farmhouse",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "farmhouse",
-    "photoreal",
-    "elevated-50",
-    "elevated",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-farmhouse-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-farmhouse-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Farmhouse room viewed from a lower elevated oblique angle, with real keyed window openings.",
-   "bytes": 808880
-  },
-  {
-   "id": "realistic.foreground.elevated-japanese-veranda-overlay",
-   "name": "Elevated Japanese Veranda",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "veranda",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "veranda",
-    "photoreal",
-    "elevated-50",
-    "elevated",
-    "japanese",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-japanese-veranda-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-japanese-veranda-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Japanese veranda room with clean transparent shoji openings, viewed around 50\u00b0 down.",
-   "bytes": 704850
-  },
-  {
-   "id": "realistic.foreground.elevated-stone-bathhouse-overlay",
-   "name": "Elevated Stone Bathhouse",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "stone",
-    "bathhouse",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "stone",
-    "bathhouse",
-    "photoreal",
-    "elevated-50",
-    "elevated",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-stone-bathhouse-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-stone-bathhouse-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Stone bathhouse room with an arched transparent window opening from an elevated camera.",
-   "bytes": 962214
-  },
-  {
-   "id": "realistic.background.elevated-maple-courtyard-world",
-   "name": "Elevated Maple Courtyard",
-   "style": "realistic",
-   "layer": "background",
-   "category": "worlds",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "maple",
-    "courtyard",
-    "autumn",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "elevated-50",
-    "maple",
-    "courtyard",
-    "autumn",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-maple-courtyard-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-maple-courtyard-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "sparkle",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.4,
-     1,
-     0.6
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 maple courtyard framed from a lower elevated view, pitched approximately 50\u00b0 downward.",
-   "bytes": 1582530
-  },
-  {
-   "id": "realistic.background.elevated-lakeside-cabin-world",
-   "name": "Elevated Lakeside Cabin",
-   "style": "realistic",
-   "layer": "background",
-   "category": "worlds",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "lakeside",
-    "cabin",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "elevated-50",
-    "lakeside",
-    "cabin",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-lakeside-cabin-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-lakeside-cabin-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "sparkle",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.4,
-     1,
-     0.6
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 lakeside cabin world from a lower elevated oblique view.",
-   "bytes": 1225684
-  },
-  {
-   "id": "realistic.foreground.elevated-conservatory-overlay",
-   "name": "Elevated Conservatory Interior",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "conservatory",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "conservatory",
-    "photoreal",
-    "elevated-50",
-    "elevated",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-conservatory-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-conservatory-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Glass conservatory viewed from the lower elevated 50\u00b0 target with transparent window openings.",
-   "bytes": 1420956
-  },
-  {
-   "id": "realistic.foreground.elevated-country-inn-overlay",
-   "name": "Elevated Stone Country Inn",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "country-inn",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "country-inn",
-    "photoreal",
-    "elevated-50",
-    "elevated",
-    "country",
-    "inn",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-country-inn-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-country-inn-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Stone country inn room, floor receding toward genuine transparent mullioned windows.",
-   "bytes": 1007790
-  },
-  {
-   "id": "realistic.foreground.elevated-timber-atelier-overlay",
-   "name": "Elevated Timber Atelier",
-   "style": "realistic",
-   "layer": "foreground",
-   "category": "interiors",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "interior",
-    "atelier",
-    "photoreal"
-   ],
-   "tags": [
-    "interior",
-    "atelier",
-    "photoreal",
-    "elevated-50",
-    "elevated",
-    "timber",
-    "overlay",
-    "window"
-   ],
-   "origin": "imported",
-   "file": "realistic/foreground/2.7k/elevated-timber-atelier-overlay.webp",
-   "thumb": "realistic/foreground/thumbs/2.7k-elevated-timber-atelier-overlay.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": true,
-   "depth": 0.94,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#b0d0d0",
-    "#90b0d0",
-    "#707070",
-    "#707050",
-    "#909090"
-   ],
-   "defaultScale": 0.46,
-   "placement": {
-    "grounded": true,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [],
-   "rig": {
-    "type": "window-overlay"
-   },
-   "variants": [],
-   "notes": "Timber studio room overlay with transparent window openings, viewed around 50\u00b0 down.",
-   "bytes": 951274
-  },
-  {
-   "id": "realistic.background.elevated-creek-footbridge-world",
-   "name": "Elevated Creek Footbridge",
-   "style": "realistic",
-   "layer": "background",
-   "category": "worlds",
-   "themes": [
-    "photoreal",
-    "elevated-view",
-    "creek",
-    "footbridge",
-    "photoreal"
-   ],
-   "tags": [
-    "background",
-    "elevated-50",
-    "creek",
-    "footbridge",
-    "photoreal"
-   ],
-   "origin": "imported",
-   "file": "realistic/background/elevated-creek-footbridge-world.webp",
-   "thumb": "realistic/background/thumbs/elevated-creek-footbridge-world.webp",
-   "format": "image/webp",
-   "width": 2720,
-   "height": 1530,
-   "alpha": false,
-   "depth": 0.0,
-   "groundContact": 1.0,
-   "perspective": "elevated-50",
-   "lighting": "upper-left",
-   "palette": [
-    "#101010",
-    "#90b0d0",
-    "#303030",
-    "#505050",
-    "#707070"
-   ],
-   "defaultScale": 1.0,
-   "placement": {
-    "grounded": false,
-    "minDepth": 0.15,
-    "maxDepth": 0.9
-   },
-   "animations": [
-    "water-shimmer",
-    "sparkle",
-    "cloud-drift",
-    "parallax"
-   ],
-   "rig": {
-    "type": "background",
-    "region": [
-     0,
-     0.4,
-     1,
-     0.6
-    ]
-   },
-   "variants": [],
-   "notes": "Native 2720\u00d71530 forest creek and footbridge from a moderately elevated oblique camera.",
-   "bytes": 1760182
+   "notes": "Transparent window reveals the world; the fireplace and coffee steam animate automatically.",
+   "bytes": 1050684
   }
  ]
 }

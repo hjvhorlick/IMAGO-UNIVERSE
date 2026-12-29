@@ -58,7 +58,7 @@ not shown in the library, while effects remain available with every look.
 
 ## What is implemented
 
-**Runtime artwork** — 77 assets: 30 curated non-night backgrounds and 47 room overlays, across four active looks (Enchanted, Autumn, Clearwater and Frostfall). The Moonlit look and all night backgrounds are removed. Its room artwork is retained as universal room overlays, available with any remaining look. Standalone plants, animals, furniture and other scene overlays are excluded. Animation techniques and atmospheric effects remain in the app code. Original/intermediate art sources are not stored in this repository; only the curated runtime images are included.
+**Runtime artwork** — 81 assets: 30 curated non-night backgrounds, 47 room overlays and four high-resolution meditation figures, across four active looks (Enchanted, Autumn, Clearwater and Frostfall). The Moonlit look and all night backgrounds are removed. Its room artwork is retained as universal room overlays, available with any remaining look. Other standalone plants, animals, furniture and scene overlays are excluded. Animation techniques and atmospheric effects remain in the app code. Original/intermediate art sources are not stored in this repository; only the curated runtime images are included.
 
 **Composition** — grounding to a depth-dependent ground line, depth scaling, occlusion ordering,
 contact shadows sheared to the light direction, distance haze and per-style colour grading.
